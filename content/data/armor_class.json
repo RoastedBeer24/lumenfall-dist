@@ -1,0 +1,70 @@
+{
+ "_rule": [
+  "방어구 분류 (장비 고르기 · 소지품 방어구 탭의 묶음 제목 · 거르기 칩). 위에서부터 처음 맞는 규칙을 쓴다.",
+  "set_cls = armor_sets.json 의 cls (가벼움 · 중간 · 무거움), parts_any = 한 벌 부위 이름에 들어 있는 낱말, set_foc_min = 한 벌 집중(foc) 합이 이 값 이상.",
+  "한 벌(set)이 없거나 armor_sets.json 에 없는 방어구는 마지막 규칙(의복)으로 간다. override 에 {한 벌 id 또는 아이템 id: 분류} 를 넣으면 규칙보다 먼저 쓴다."
+ ],
+ "order": [
+  [
+   "heavy",
+   "중갑"
+  ],
+  [
+   "light",
+   "경갑"
+  ],
+  [
+   "leather",
+   "가죽"
+  ],
+  [
+   "robe",
+   "로브"
+  ],
+  [
+   "cloth",
+   "의복"
+  ]
+ ],
+ "desc": {
+  "heavy": "판금 · 사슬 갑옷 (한 벌 무게 무거움)",
+  "light": "쇠 · 비늘을 덧댄 중간 무게 갑옷",
+  "leather": "가죽 · 털로 지은 옷",
+  "robe": "법복 · 망토 · 집중(빛먹힘 버티는 힘)이 높은 옷",
+  "cloth": "천으로 지은 가벼운 옷"
+ },
+ "rules": [
+  {
+   "cls": "heavy",
+   "set_cls": "무거움"
+  },
+  {
+   "cls": "leather",
+   "parts_any": [
+    "가죽",
+    "털모자"
+   ]
+  },
+  {
+   "cls": "robe",
+   "parts_any": [
+    "법복",
+    "겹옷",
+    "망토",
+    "로브"
+   ]
+  },
+  {
+   "cls": "robe",
+   "set_foc_min": 80
+  },
+  {
+   "cls": "light",
+   "set_cls": "중간"
+  },
+  {
+   "cls": "cloth"
+  }
+ ],
+ "override": {}
+}
