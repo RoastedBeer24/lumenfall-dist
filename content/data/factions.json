@@ -396,6 +396,14 @@
   "wolf": "beast",
   "worm": "vermin",
   "wyvern": "vermin",
-  "xbow": "order"
+  "xbow": "order",
+  "storm_hound": "beast",
+  "storm_knight": "order",
+  "storm_priest": "stargazer",
+  "sleep_moth": "swamp",
+  "dream_shroom": "bogfolk",
+  "frenzy_cultist": "pilgrim",
+  "rot_slug": "dead",
+  "rot_blob": "bogfolk"
  }
 }

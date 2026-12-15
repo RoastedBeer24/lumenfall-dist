@@ -1,0 +1,957 @@
+{
+ "_note": "tools/levelcurve.py 가 만든다 (손으로 고치지 말 것 — 손 지정은 area_levels.json native · fix). native = 그 종류 수치가 맞춰진 집 레벨, fix = 곡선에서 벗어난 것 고침(hp · dmg 배율).",
+ "native": {
+  "acolyte": 42.0,
+  "alpha": 20.0,
+  "arbel": 26.0,
+  "archer": 5.0,
+  "ash_alpha": 50.0,
+  "ash_beetle": 48.0,
+  "ash_boar": 44.0,
+  "ash_lizard": 44.0,
+  "ash_ogre": 54.0,
+  "ashfur_mother": 60.0,
+  "ashhound": 44.0,
+  "austern": 84.0,
+  "bandit": 5.0,
+  "bandit_archer": 5.0,
+  "bandit_chief": 18.0,
+  "barten": 14.0,
+  "bat_mother": 19.0,
+  "bear": 12.0,
+  "beast_brute": 44.0,
+  "beastman": 44.0,
+  "beetle_lord": 44.0,
+  "boar": 14.0,
+  "bog_jelly": 26.0,
+  "bog_moth": 26.0,
+  "bog_toad": 26.0,
+  "bog_witch": 26.0,
+  "bogshaman": 26.0,
+  "bone_crawler": 44.0,
+  "bone_mother": 52.0,
+  "boulder_crab": 26.0,
+  "brute": 22.0,
+  "brute_chief": 52.0,
+  "burning_pilgrim": 84.0,
+  "captain": 20.0,
+  "carrion": 44.0,
+  "carrion_crow": 9.0,
+  "caster": 22.0,
+  "castle_headsman": 28.0,
+  "cave_bat": 15.0,
+  "cave_spider": 28.0,
+  "chain_wraith": 44.0,
+  "chained": 28.0,
+  "chanter_lord": 74.0,
+  "chieftain": 40.0,
+  "clay_golem": 9.0,
+  "crab_tyrant": 34.0,
+  "croc": 26.0,
+  "crypt_frost": 64.0,
+  "crystal_colossus": 84.0,
+  "dark_moth": 56.0,
+  "den_shaman": 44.0,
+  "den_warden": 52.0,
+  "deserter": 10.0,
+  "dog": 5.0,
+  "dream_shroom": 26.0,
+  "drowned": 26.0,
+  "drowned_archer": 26.0,
+  "drowned_knight": 30.0,
+  "dune_beetle": 36.0,
+  "dune_spear": 36.0,
+  "eel": 26.0,
+  "elder_witch": 30.0,
+  "ember_bat": 44.0,
+  "ember_drake": 48.0,
+  "ember_spark": 84.0,
+  "ember_wisp": 48.0,
+  "executioner": 5.0,
+  "exiled_magus": 66.0,
+  "eyeless_mother": 76.0,
+  "fallen_knight": 84.0,
+  "fallen_mage": 84.0,
+  "field_slug": 9.0,
+  "field_treant": 58.0,
+  "first_awakened": 88.0,
+  "fr_apprentice": 58.0,
+  "fr_illusionist": 58.0,
+  "fr_mage": 58.0,
+  "fr_summoner": 58.0,
+  "frenzy_cultist": 44.0,
+  "frost_ape": 58.0,
+  "frost_bear": 12.0,
+  "frost_beast": 66.0,
+  "frost_giant": 68.0,
+  "frost_wyrm": 52.0,
+  "frozen_dead": 58.0,
+  "frozen_knight": 58.0,
+  "furnace_knight": 56.0,
+  "garmut": 40.0,
+  "ghoul": 7.0,
+  "glass_colossus": 46.0,
+  "glass_gate_l": 40.0,
+  "glass_gate_r": 40.0,
+  "glass_mantis": 40.0,
+  "glass_puppet": 40.0,
+  "glass_statue": 36.0,
+  "glassbeast": 40.0,
+  "golem": 30.0,
+  "graul": 14.0,
+  "grave_colossus": 15.0,
+  "grave_herald": 54.0,
+  "grave_puppet": 7.0,
+  "grave_slug": 32.0,
+  "grave_statue": 7.0,
+  "great_owl": 50.0,
+  "great_skelhound": 44.0,
+  "guard": 24.0,
+  "halkyon": 52.0,
+  "hollow_noble": 50.0,
+  "hound_skel": 5.0,
+  "hunter": 19.0,
+  "ice_crawler": 58.0,
+  "ice_golem": 64.0,
+  "ice_golem_s": 58.0,
+  "ice_wisp": 58.0,
+  "isolt": 76.0,
+  "iver": 76.0,
+  "jailer": 50.0,
+  "jailer_lord": 60.0,
+  "jelly_mother": 30.0,
+  "king_shadow": 64.0,
+  "knight": 10.0,
+  "knight_captain": 60.0,
+  "knight_statue": 50.0,
+  "lake_lurker": 66.0,
+  "lantern_eater": 30.0,
+  "leech": 26.0,
+  "leech_mother": 36.0,
+  "light_wraith": 84.0,
+  "lost_shard": 92.0,
+  "lumen_hound": 84.0,
+  "mad_pilgrim": 14.0,
+  "mantis_queen": 40.0,
+  "miner": 22.0,
+  "mirage": 36.0,
+  "mirage_knight": 40.0,
+  "mirror_a": 46.0,
+  "mirror_b": 46.0,
+  "mirror_knight": 36.0,
+  "moor_deer": 12.0,
+  "moravel": 30.0,
+  "mosq_queen": 30.0,
+  "mosquito": 26.0,
+  "moth_queen": 12.0,
+  "mud": 9.0,
+  "mud_crab": 16.0,
+  "mudgiant": 18.0,
+  "night_cultist": 14.0,
+  "night_rider": 16.0,
+  "night_rider_sand": 40.0,
+  "night_wisp": 5.0,
+  "noeline": 74.0,
+  "nt_bone_lead": 74.0,
+  "nt_candle": 68.0,
+  "nt_chain": 68.0,
+  "nt_chanter": 68.0,
+  "nt_crow": 68.0,
+  "nt_eyes": 68.0,
+  "nt_hound": 68.0,
+  "nt_knight": 68.0,
+  "nt_leech": 68.0,
+  "nt_leech_mother": 76.0,
+  "nt_monk": 68.0,
+  "nt_moth": 68.0,
+  "nt_penitent": 68.0,
+  "nt_pilgrim": 68.0,
+  "nt_quencher": 68.0,
+  "nt_singer": 68.0,
+  "nt_spider": 72.0,
+  "nt_stag": 74.0,
+  "odel": 38.0,
+  "old_tusk": 16.0,
+  "orrery": 50.0,
+  "palace_guard": 36.0,
+  "pale_beast": 26.0,
+  "pale_stag": 50.0,
+  "pale_wolf": 14.0,
+  "pilgrim": 9.0,
+  "poison_toad": 26.0,
+  "puppeteer": 60.0,
+  "raider": 36.0,
+  "rat": 9.0,
+  "reedman": 26.0,
+  "rite_binder": 78.0,
+  "rock_lizard": 5.0,
+  "root_spider": 32.0,
+  "rot_blob": 36.0,
+  "rot_slug": 32.0,
+  "royal_guard": 78.0,
+  "royal_hound": 50.0,
+  "royal_knight": 56.0,
+  "royal_puppet": 50.0,
+  "royal_xbow": 22.0,
+  "sand_crawler": 36.0,
+  "sand_lizard": 36.0,
+  "sand_wyrm": 40.0,
+  "scorp_queen": 44.0,
+  "scorpion": 36.0,
+  "sebart": 30.0,
+  "sentinel": 46.0,
+  "serendis": 42.0,
+  "serpent": 34.0,
+  "shard_hollow": 84.0,
+  "shardling": 40.0,
+  "shellback": 26.0,
+  "shield_soldier": 5.0,
+  "shroom_man": 26.0,
+  "silent_abbot": 76.0,
+  "skeleton": 11.0,
+  "sleep_moth": 12.0,
+  "snow_owl": 58.0,
+  "snow_wolf": 58.0,
+  "soldier": 5.0,
+  "spear_soldier": 5.0,
+  "spire_gate": 68.0,
+  "spire_guard": 58.0,
+  "spire_scholar": 64.0,
+  "spire_sentinel": 66.0,
+  "star_beast": 40.0,
+  "star_owl": 22.0,
+  "stone_turtle": 26.0,
+  "storm_hound": 14.0,
+  "storm_knight": 22.0,
+  "storm_priest": 22.0,
+  "storm_wraith": 62.0,
+  "sun_archer": 36.0,
+  "sun_giant": 46.0,
+  "sunpriest": 36.0,
+  "throne_statue": 54.0,
+  "tidepriest": 34.0,
+  "toad_king": 30.0,
+  "tomb_king": 44.0,
+  "tome_wisp": 64.0,
+  "torchbearer": 5.0,
+  "treant": 16.0,
+  "tusk_king": 52.0,
+  "twin_lea": 15.0,
+  "twin_roa": 15.0,
+  "veris": 70.0,
+  "vulture": 36.0,
+  "warden": 11.0,
+  "watch_captain": 66.0,
+  "water_snake": 26.0,
+  "wolf": 14.0,
+  "worm": 36.0,
+  "wyvern": 30.0,
+  "xbow": 14.0
+ },
+ "fix": {
+  "acolyte": {
+   "dmg": 1.144
+  },
+  "alpha": {
+   "dmg": 1.3
+  },
+  "arbel": {
+   "dmg": 1.3
+  },
+  "archer": {
+   "hp": 1.285
+  },
+  "ash_alpha": {
+   "dmg": 1.3
+  },
+  "ash_beetle": {
+   "dmg": 1.3,
+   "hp": 1.4
+  },
+  "ash_boar": {
+   "dmg": 1.211,
+   "hp": 1.378
+  },
+  "ash_lizard": {
+   "hp": 1.073,
+   "dmg": 1.211
+  },
+  "ashhound": {
+   "hp": 1.3,
+   "dmg": 1.211
+  },
+  "bandit": {
+   "hp": 1.058
+  },
+  "bandit_archer": {
+   "hp": 1.285
+  },
+  "bandit_chief": {
+   "dmg": 1.252
+  },
+  "bat_mother": {
+   "dmg": 1.3
+  },
+  "bear": {
+   "hp": 0.794
+  },
+  "beast_brute": {
+   "dmg": 1.211
+  },
+  "beastman": {
+   "dmg": 1.211
+  },
+  "boar": {
+   "dmg": 1.165
+  },
+  "bog_jelly": {
+   "hp": 1.3,
+   "dmg": 1.3
+  },
+  "bog_moth": {
+   "hp": 1.3,
+   "dmg": 1.3
+  },
+  "bog_toad": {
+   "hp": 1.3,
+   "dmg": 1.3
+  },
+  "bog_witch": {
+   "dmg": 1.3
+  },
+  "bogshaman": {
+   "hp": 1.3,
+   "dmg": 1.3
+  },
+  "bone_crawler": {
+   "hp": 1.3,
+   "dmg": 1.211
+  },
+  "bone_mother": {
+   "dmg": 1.263
+  },
+  "boulder_crab": {
+   "dmg": 1.3
+  },
+  "burning_pilgrim": {
+   "hp": 1.4
+  },
+  "carrion": {
+   "hp": 1.3,
+   "dmg": 1.211
+  },
+  "carrion_crow": {
+   "hp": 1.232,
+   "dmg": 1.174
+  },
+  "cave_spider": {
+   "dmg": 1.3
+  },
+  "chain_wraith": {
+   "hp": 1.3,
+   "dmg": 1.211
+  },
+  "chanter_lord": {
+   "dmg": 1.3
+  },
+  "clay_golem": {
+   "dmg": 1.174
+  },
+  "croc": {
+   "dmg": 1.3,
+   "hp": 1.161
+  },
+  "crypt_frost": {
+   "dmg": 1.3
+  },
+  "crystal_colossus": {
+   "hp": 0.838
+  },
+  "dark_moth": {
+   "hp": 1.135
+  },
+  "den_shaman": {
+   "hp": 1.3,
+   "dmg": 1.211
+  },
+  "den_warden": {
+   "dmg": 1.263
+  },
+  "dog": {
+   "hp": 1.285
+  },
+  "dream_shroom": {
+   "hp": 1.057,
+   "dmg": 1.3
+  },
+  "drowned": {
+   "dmg": 1.3,
+   "hp": 1.303
+  },
+  "drowned_archer": {
+   "hp": 1.132,
+   "dmg": 1.3
+  },
+  "dune_beetle": {
+   "hp": 1.4
+  },
+  "dune_spear": {
+   "hp": 1.3
+  },
+  "eel": {
+   "hp": 1.3,
+   "dmg": 1.3
+  },
+  "elder_witch": {
+   "dmg": 1.3
+  },
+  "ember_bat": {
+   "hp": 1.3,
+   "dmg": 1.211
+  },
+  "ember_drake": {
+   "dmg": 1.274
+  },
+  "ember_wisp": {
+   "hp": 1.3,
+   "dmg": 1.3
+  },
+  "executioner": {
+   "hp": 0.616
+  },
+  "exiled_magus": {
+   "dmg": 1.3
+  },
+  "eyeless_mother": {
+   "dmg": 1.3
+  },
+  "fallen_mage": {
+   "hp": 1.4
+  },
+  "field_slug": {
+   "dmg": 1.174
+  },
+  "field_treant": {
+   "dmg": 1.3,
+   "hp": 1.4
+  },
+  "fr_apprentice": {
+   "hp": 1.23,
+   "dmg": 1.3
+  },
+  "fr_illusionist": {
+   "hp": 1.23,
+   "dmg": 1.3
+  },
+  "fr_mage": {
+   "dmg": 1.3
+  },
+  "fr_summoner": {
+   "hp": 1.128,
+   "dmg": 1.3
+  },
+  "frenzy_cultist": {
+   "hp": 1.226,
+   "dmg": 1.211
+  },
+  "frost_ape": {
+   "dmg": 1.3,
+   "hp": 1.355
+  },
+  "frost_bear": {
+   "hp": 0.635
+  },
+  "frozen_dead": {
+   "hp": 1.23,
+   "dmg": 1.3
+  },
+  "frozen_knight": {
+   "dmg": 1.3,
+   "hp": 1.4
+  },
+  "furnace_knight": {
+   "hp": 1.4
+  },
+  "garmut": {
+   "dmg": 1.3
+  },
+  "ghoul": {
+   "hp": 1.3,
+   "dmg": 1.15
+  },
+  "glass_statue": {
+   "hp": 1.4
+  },
+  "golem": {
+   "dmg": 1.3
+  },
+  "graul": {
+   "dmg": 1.3
+  },
+  "grave_herald": {
+   "dmg": 1.3
+  },
+  "grave_puppet": {
+   "dmg": 1.15
+  },
+  "grave_slug": {
+   "dmg": 1.3
+  },
+  "grave_statue": {
+   "dmg": 1.15
+  },
+  "great_owl": {
+   "dmg": 1.3
+  },
+  "great_skelhound": {
+   "hp": 1.073,
+   "dmg": 1.211
+  },
+  "halkyon": {
+   "dmg": 1.249
+  },
+  "hollow_noble": {
+   "dmg": 1.295
+  },
+  "hound_skel": {
+   "hp": 1.285
+  },
+  "hunter": {
+   "dmg": 1.3
+  },
+  "ice_crawler": {
+   "hp": 1.23,
+   "dmg": 1.3
+  },
+  "ice_golem_s": {
+   "dmg": 1.3,
+   "hp": 1.324
+  },
+  "ice_wisp": {
+   "hp": 1.23,
+   "dmg": 1.3
+  },
+  "isolt": {
+   "dmg": 1.3
+  },
+  "jailer": {
+   "dmg": 1.295
+  },
+  "jailer_lord": {
+   "dmg": 1.3
+  },
+  "jelly_mother": {
+   "dmg": 1.3
+  },
+  "king_shadow": {
+   "dmg": 1.3
+  },
+  "knight_captain": {
+   "dmg": 1.248
+  },
+  "knight_statue": {
+   "dmg": 1.295
+  },
+  "lake_lurker": {
+   "dmg": 1.272
+  },
+  "lantern_eater": {
+   "dmg": 1.3
+  },
+  "leech_mother": {
+   "dmg": 1.3
+  },
+  "lost_shard": {
+   "hp": 0.787
+  },
+  "mad_pilgrim": {
+   "dmg": 1.165
+  },
+  "mantis_queen": {
+   "dmg": 1.22
+  },
+  "miner": {
+   "hp": 1.154
+  },
+  "mirage": {
+   "hp": 1.3
+  },
+  "mirror_a": {
+   "dmg": 1.3
+  },
+  "mirror_b": {
+   "dmg": 1.213
+  },
+  "mirror_knight": {
+   "hp": 1.4
+  },
+  "moravel": {
+   "dmg": 1.3
+  },
+  "mosq_queen": {
+   "dmg": 1.3
+  },
+  "moth_queen": {
+   "dmg": 1.3
+  },
+  "mud": {
+   "dmg": 1.174
+  },
+  "mud_crab": {
+   "dmg": 1.149
+  },
+  "mudgiant": {
+   "dmg": 1.3
+  },
+  "night_cultist": {
+   "hp": 1.112,
+   "dmg": 1.165
+  },
+  "night_wisp": {
+   "hp": 1.285
+  },
+  "noeline": {
+   "dmg": 1.206
+  },
+  "nt_candle": {
+   "hp": 1.17,
+   "dmg": 1.258
+  },
+  "nt_chain": {
+   "dmg": 1.258,
+   "hp": 1.4
+  },
+  "nt_chanter": {
+   "hp": 1.147,
+   "dmg": 1.258
+  },
+  "nt_crow": {
+   "hp": 1.17,
+   "dmg": 1.258
+  },
+  "nt_eyes": {
+   "hp": 1.17,
+   "dmg": 1.258
+  },
+  "nt_hound": {
+   "hp": 1.17,
+   "dmg": 1.258
+  },
+  "nt_knight": {
+   "dmg": 1.258
+  },
+  "nt_leech": {
+   "hp": 1.065,
+   "dmg": 1.258
+  },
+  "nt_leech_mother": {
+   "dmg": 1.3
+  },
+  "nt_monk": {
+   "dmg": 1.258
+  },
+  "nt_moth": {
+   "hp": 1.17,
+   "dmg": 1.258
+  },
+  "nt_penitent": {
+   "dmg": 1.258,
+   "hp": 1.202
+  },
+  "nt_pilgrim": {
+   "hp": 1.147,
+   "dmg": 1.258
+  },
+  "nt_quencher": {
+   "hp": 1.17,
+   "dmg": 1.258
+  },
+  "nt_singer": {
+   "hp": 1.17,
+   "dmg": 1.258
+  },
+  "nt_spider": {
+   "hp": 1.29,
+   "dmg": 1.3
+  },
+  "nt_stag": {
+   "dmg": 1.3
+  },
+  "orrery": {
+   "dmg": 1.239
+  },
+  "palace_guard": {
+   "dmg": 1.3
+  },
+  "pale_wolf": {
+   "dmg": 1.165
+  },
+  "pilgrim": {
+   "dmg": 1.174
+  },
+  "poison_toad": {
+   "dmg": 1.3
+  },
+  "puppeteer": {
+   "dmg": 1.3
+  },
+  "raider": {
+   "hp": 1.3
+  },
+  "reedman": {
+   "hp": 1.3,
+   "dmg": 1.3
+  },
+  "rock_lizard": {
+   "hp": 1.176
+  },
+  "root_spider": {
+   "dmg": 1.3
+  },
+  "rot_blob": {
+   "dmg": 1.3
+  },
+  "rot_slug": {
+   "dmg": 1.3
+  },
+  "royal_hound": {
+   "dmg": 1.295
+  },
+  "royal_knight": {
+   "hp": 1.4
+  },
+  "royal_puppet": {
+   "dmg": 1.295
+  },
+  "sand_lizard": {
+   "hp": 1.3
+  },
+  "scorpion": {
+   "hp": 1.3
+  },
+  "sentinel": {
+   "hp": 1.4
+  },
+  "serendis": {
+   "dmg": 1.27
+  },
+  "serpent": {
+   "dmg": 1.259
+  },
+  "shard_hollow": {
+   "hp": 1.4
+  },
+  "shellback": {
+   "dmg": 1.3,
+   "hp": 1.4
+  },
+  "shroom_man": {
+   "hp": 1.057,
+   "dmg": 1.3
+  },
+  "skeleton": {
+   "hp": 1.3,
+   "dmg": 1.245
+  },
+  "sleep_moth": {
+   "hp": 1.138
+  },
+  "snow_owl": {
+   "hp": 1.23,
+   "dmg": 1.3
+  },
+  "snow_wolf": {
+   "hp": 1.23,
+   "dmg": 1.3
+  },
+  "soldier": {
+   "hp": 1.124
+  },
+  "spire_guard": {
+   "dmg": 1.3,
+   "hp": 1.4
+  },
+  "spire_scholar": {
+   "dmg": 1.3
+  },
+  "spire_sentinel": {
+   "dmg": 1.3
+  },
+  "stone_turtle": {
+   "dmg": 1.3
+  },
+  "storm_hound": {
+   "hp": 1.112,
+   "dmg": 1.165
+  },
+  "storm_priest": {
+   "hp": 1.143
+  },
+  "sun_archer": {
+   "hp": 1.3
+  },
+  "sunpriest": {
+   "hp": 1.3
+  },
+  "tidepriest": {
+   "dmg": 1.3
+  },
+  "tome_wisp": {
+   "hp": 1.3,
+   "dmg": 1.3
+  },
+  "torchbearer": {
+   "hp": 1.058
+  },
+  "tusk_king": {
+   "dmg": 1.193
+  },
+  "twin_lea": {
+   "dmg": 1.3
+  },
+  "twin_roa": {
+   "dmg": 1.3
+  },
+  "veris": {
+   "dmg": 1.3
+  },
+  "vulture": {
+   "hp": 1.3
+  },
+  "watch_captain": {
+   "dmg": 1.3
+  },
+  "water_snake": {
+   "hp": 1.3,
+   "dmg": 1.3
+  },
+  "wolf": {
+   "hp": 1.112,
+   "dmg": 1.165
+  },
+  "worm": {
+   "hp": 1.4
+  },
+  "wyvern": {
+   "dmg": 1.255
+  },
+  "xbow": {
+   "hp": 1.112,
+   "dmg": 1.165
+  }
+ },
+ "boss_lv": {
+  "alpha": 20.0,
+  "arbel": 26.0,
+  "ash_alpha": 50.0,
+  "ash_ogre": 54.0,
+  "ashfur_mother": 60.0,
+  "austern": 84.0,
+  "bandit_chief": 18.0,
+  "barten": 14.0,
+  "bat_mother": 19.0,
+  "beetle_lord": 44.0,
+  "bone_mother": 52.0,
+  "brute_chief": 52.0,
+  "captain": 20.0,
+  "castle_headsman": 28.0,
+  "chained": 28.0,
+  "chanter_lord": 74.0,
+  "chieftain": 40.0,
+  "crab_tyrant": 34.0,
+  "crypt_frost": 64.0,
+  "den_warden": 52.0,
+  "drowned_knight": 30.0,
+  "elder_witch": 30.0,
+  "ember_drake": 48.0,
+  "exiled_magus": 66.0,
+  "eyeless_mother": 76.0,
+  "first_awakened": 88.0,
+  "frost_beast": 66.0,
+  "frost_giant": 68.0,
+  "frost_wyrm": 52.0,
+  "garmut": 40.0,
+  "glass_colossus": 46.0,
+  "glass_gate_l": 40.0,
+  "glass_gate_r": 40.0,
+  "golem": 30.0,
+  "graul": 14.0,
+  "grave_colossus": 15.0,
+  "grave_herald": 54.0,
+  "great_owl": 50.0,
+  "halkyon": 52.0,
+  "hunter": 19.0,
+  "ice_golem": 64.0,
+  "isolt": 76.0,
+  "iver": 76.0,
+  "jailer_lord": 60.0,
+  "jelly_mother": 30.0,
+  "king_shadow": 64.0,
+  "knight_captain": 60.0,
+  "lake_lurker": 66.0,
+  "lantern_eater": 30.0,
+  "leech_mother": 36.0,
+  "lost_shard": 92.0,
+  "mantis_queen": 40.0,
+  "mirage_knight": 40.0,
+  "mirror_a": 46.0,
+  "mirror_b": 46.0,
+  "moravel": 30.0,
+  "mosq_queen": 30.0,
+  "moth_queen": 12.0,
+  "mudgiant": 18.0,
+  "night_rider": 16.0,
+  "night_rider_sand": 40.0,
+  "noeline": 74.0,
+  "nt_bone_lead": 74.0,
+  "nt_leech_mother": 76.0,
+  "nt_stag": 74.0,
+  "odel": 38.0,
+  "old_tusk": 16.0,
+  "orrery": 50.0,
+  "pale_beast": 26.0,
+  "pale_stag": 50.0,
+  "puppeteer": 60.0,
+  "root_spider": 32.0,
+  "sand_wyrm": 40.0,
+  "scorp_queen": 44.0,
+  "sebart": 30.0,
+  "serendis": 42.0,
+  "serpent": 34.0,
+  "silent_abbot": 76.0,
+  "spire_gate": 68.0,
+  "star_beast": 40.0,
+  "storm_wraith": 62.0,
+  "sun_giant": 46.0,
+  "throne_statue": 54.0,
+  "toad_king": 30.0,
+  "tomb_king": 44.0,
+  "treant": 16.0,
+  "tusk_king": 52.0,
+  "twin_lea": 15.0,
+  "twin_roa": 15.0,
+  "veris": 70.0,
+  "warden": 11.0,
+  "watch_captain": 66.0,
+  "wyvern": 30.0
+ },
+ "area_hp": {
+  "castle": 1.082,
+  "cata_lake": 1.132,
+  "cata_sleep": 1.117,
+  "cave_ice": 1.22,
+  "deep": 1.447,
+  "den": 1.45,
+  "fall": 1.209,
+  "night": 1.108,
+  "observatory": 1.45,
+  "over:ashvale": 1.179,
+  "over:frost": 1.45,
+  "over:glass": 1.366,
+  "over:sunken": 1.109,
+  "spire_1": 1.45,
+  "spire_2": 1.256,
+  "tower_frost": 1.45,
+  "well_sunk": 1.104
+ }
+}

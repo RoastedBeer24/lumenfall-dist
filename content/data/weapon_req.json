@@ -22,8 +22,8 @@
  },
  "gcut": {
   "look": {
-   "round": {"_": 0.9}, "kite": {"_": 0.88}, "tower": {"_": 0.86},
-   "torch": {"_": 0.9, "fire": 1.15}, "weapon": {"_": 0.75}
+   "round": {"_": 0.9, "lightning": 0.82}, "kite": {"_": 0.88, "lightning": 0.8}, "tower": {"_": 0.86, "lightning": 0.78},
+   "torch": {"_": 0.9, "fire": 1.15}, "weapon": {"_": 0.75, "lightning": 0.62}
   },
   "items": {
    "shield_lamp": {"holy": 0.1}, "shield_mirror": {"star": 0.15, "holy": 0.1},
