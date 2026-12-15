@@ -1,0 +1,39 @@
+{
+	"cata_bog": {
+		"ghoul@1854@3768": [
+			"l_cata_bog"
+		],
+		"ghoul@2918@2868": [
+			"l_cata_bog_b"
+		],
+		"leech@2866@2950": [
+			"l_cata_bog_b"
+		]
+	},
+	"cata_pilgrim": {
+		"skeleton@3625@3817": [
+			"l_cata_pilgrim"
+		]
+	},
+	"sun_tomb": {
+		"mirage@3660@647": [
+			"l_sun_tomb_b"
+		],
+		"skeleton@3668@854": [
+			"l_sun_tomb_b"
+		]
+	},
+	"tower_frost": {
+		"fr_apprentice@1659@1587": [
+			"l_tower_frost_b"
+		],
+		"spire_guard@1709@1524": [
+			"l_tower_frost_b"
+		]
+	},
+	"tower_star": {
+		"royal_xbow@1589@2662": [
+			"l_tower_star_b"
+		]
+	}
+}
