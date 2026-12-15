@@ -1,0 +1,35 @@
+{
+ "_note": [
+  "요구 능력치 (엘든 링식). game/combat/wreq.gd 가 읽음.",
+  "cls: 무기 계열(moves)마다 [힘, 기량] 기준값. 무기마다 보정(scale) 힘 · 기량 비율로 ×0.8~1.2 (힘 보정 쪽이 크면 힘 요구가 큼).",
+  "지력 · 신앙: 보정이 있으면 5 + 보정 × 14. 방패: 힘만, 2 + 무게 × 1.2.",
+  "items: 무기 · 방패 하나만 손으로 고침 (위 셈을 덮어씀). 0 = 요구 없음.",
+  "못 채우면: 공격력 ×0.6, 못 채운 능력치의 보정은 0 (주문 위력도 ×0.6). 방패는 가드 컷 ×0.85 · 막을 때 스태미나 ×1.25. 양손이면 힘 ×1.5 로 셈.",
+  "gcut: 막을 때 속성별 가드 컷 = 물리 가드 컷 × look 배율 + 방패 abs(속성) + items 덤. 물리는 그대로."
+ ],
+ "cls": {
+  "dagger": [5, 9], "sword": [10, 10], "curved": [8, 12], "spear": [11, 11], "axe": [12, 8], "hammer": [11, 6],
+  "halberd": [15, 12], "great": [14, 10], "greataxe": [20, 8], "bow": [8, 12], "lightbow": [6, 11], "greatbow": [18, 14],
+  "crossbow": [10, 8], "staff": [5, 0], "seal": [4, 0], "greathammer": [22, 6], "claw": [7, 12], "flail": [10, 12],
+  "whip": [7, 11], "ultragreat": [24, 10], "colossal": [27, 8], "rapier": [7, 11], "twinblade": [12, 14], "greatspear": [18, 13],
+  "fist": [8, 8], "torch": [6, 6], "lightgreat": [12, 14], "katana": [11, 13], "curvedgreat": [18, 13], "reaper": [12, 15],
+  "beast": [12, 10], "thurible": [8, 6], "heavythrust": [14, 14], "greatkatana": [17, 18], "backhand": [9, 13],
+  "martial": [10, 10], "throwing": [6, 11]
+ },
+ "items": {
+  "sword_ash": {"str": 8},
+  "club_wood": {"str": 10}
+ },
+ "gcut": {
+  "look": {
+   "round": {"_": 0.9}, "kite": {"_": 0.88}, "tower": {"_": 0.86},
+   "torch": {"_": 0.9, "fire": 1.15}, "weapon": {"_": 0.75}
+  },
+  "items": {
+   "shield_lamp": {"holy": 0.1}, "shield_mirror": {"star": 0.15, "holy": 0.1},
+   "sh_glass": {"star": 0.12}, "sh_great_glass": {"star": 0.12}, "sh_star": {"star": 0.12}, "sh_star2": {"star": 0.12},
+   "sh_sun": {"fire": 0.1, "holy": 0.1}, "sh_drowned": {"frost": 0.12}, "sh_great_drowned": {"frost": 0.12},
+   "sh_great_furnace": {"fire": 0.15}, "sh_great_coffin": {"holy": 0.1}, "sh_glass_gate": {"star": 0.1}
+  }
+ }
+}
