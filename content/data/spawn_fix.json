@@ -545,6 +545,28 @@
 			"y": 984.0
 		}
 	],
+	"ember_forge": [
+		{
+			"k": "ash_beetle",
+			"to": [
+				1840.0,
+				3664.0
+			],
+			"why": "lamp",
+			"x": 1896.0,
+			"y": 3816.0
+		},
+		{
+			"k": "furnace_knight",
+			"to": [
+				3408.0,
+				544.0
+			],
+			"why": "fog_heavy",
+			"x": 3144.0,
+			"y": 552.0
+		}
+	],
 	"fall": [
 		{
 			"k": "ember_spark",

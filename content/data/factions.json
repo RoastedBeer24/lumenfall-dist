@@ -410,6 +410,8 @@
   "dream_monk": "pilgrim",
   "lull_abbess": "pilgrim",
   "md_prophet": "pilgrim",
-  "md_eye_brazier": "pilgrim"
+  "md_eye_brazier": "pilgrim",
+  "ef_forgemaster": "crown",
+  "ef_slag_golem": "construct"
  }
 }
