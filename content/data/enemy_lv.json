@@ -196,6 +196,7 @@
   "royal_knight": 56.0,
   "royal_puppet": 50.0,
   "royal_xbow": 22.0,
+  "rv_skaldir": 58.0,
   "sand_crawler": 36.0,
   "sand_lizard": 36.0,
   "sand_wyrm": 40.0,
@@ -737,6 +738,9 @@
   "royal_puppet": {
    "dmg": 1.295
   },
+  "rv_skaldir": {
+   "dmg": 1.3
+  },
   "sand_lizard": {
    "hp": 1.3
   },
@@ -933,6 +937,7 @@
   "pale_stag": 50.0,
   "puppeteer": 60.0,
   "root_spider": 32.0,
+  "rv_skaldir": 58.0,
   "sand_wyrm": 40.0,
   "scarlet_tree": 38.0,
   "scorp_queen": 44.0,
