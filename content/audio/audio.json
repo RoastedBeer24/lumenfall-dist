@@ -493,6 +493,34 @@
    "lufs_src": -19.7,
    "lufs_p1": -24.3,
    "lufs_p2": -18.7
+  },
+  "boss_nemriel": {
+   "kind": "boss",
+   "src_sec": 97.9,
+   "file": "audio/music/boss_nemriel.ogg",
+   "p2": "audio/music/boss_nemriel_p2.ogg",
+   "loop": true,
+   "sec": 53.3,
+   "p2_sec": 40.5,
+   "split_at": 55.3,
+   "split_jump_db": 5.2,
+   "lufs_src": -18.7,
+   "lufs_p1": -23.4,
+   "lufs_p2": -18.9
+  },
+  "boss_sarven": {
+   "kind": "boss",
+   "src_sec": 99.3,
+   "file": "audio/music/boss_sarven.ogg",
+   "p2": "audio/music/boss_sarven_p2.ogg",
+   "loop": true,
+   "sec": 59.6,
+   "p2_sec": 35.6,
+   "split_at": 61.6,
+   "split_jump_db": 1.7,
+   "lufs_src": -17.7,
+   "lufs_p1": -23.5,
+   "lufs_p2": -19.2
   }
  },
  "sfx": {

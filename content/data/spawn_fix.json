@@ -533,6 +533,18 @@
 			"y": 5800.0
 		}
 	],
+	"dream_abbey": [
+		{
+			"k": "dream_monk",
+			"to": [
+				2640.0,
+				992.0
+			],
+			"why": "fog_heavy",
+			"x": 2568.0,
+			"y": 984.0
+		}
+	],
 	"fall": [
 		{
 			"k": "ember_spark",
@@ -573,6 +585,18 @@
 			"why": "lamp",
 			"x": 1100.0,
 			"y": 4600.0
+		}
+	],
+	"mad_sanctum": [
+		{
+			"k": "nt_knight",
+			"to": [
+				3120.0,
+				1280.0
+			],
+			"why": "fog_heavy",
+			"x": 2904.0,
+			"y": 1080.0
 		}
 	],
 	"mine_glass": [

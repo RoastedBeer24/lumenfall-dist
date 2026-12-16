@@ -130,9 +130,11 @@
   "leech_mother": 36.0,
   "light_wraith": 84.0,
   "lost_shard": 92.0,
+  "lull_abbess": 24.0,
   "lumen_hound": 84.0,
   "mad_pilgrim": 14.0,
   "mantis_queen": 40.0,
+  "md_prophet": 56.0,
   "miner": 22.0,
   "mirage": 36.0,
   "mirage_knight": 40.0,
@@ -566,11 +568,17 @@
   "lost_shard": {
    "hp": 0.787
   },
+  "lull_abbess": {
+   "dmg": 1.3
+  },
   "mad_pilgrim": {
    "dmg": 1.165
   },
   "mantis_queen": {
    "dmg": 1.22
+  },
+  "md_prophet": {
+   "dmg": 1.3
   },
   "miner": {
    "hp": 1.154
@@ -897,7 +905,9 @@
   "lantern_eater": 30.0,
   "leech_mother": 36.0,
   "lost_shard": 92.0,
+  "lull_abbess": 24.0,
   "mantis_queen": 40.0,
+  "md_prophet": 56.0,
   "mirage_knight": 40.0,
   "mirror_a": 46.0,
   "mirror_b": 46.0,

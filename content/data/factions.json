@@ -406,6 +406,10 @@
   "rot_slug": "dead",
   "rot_blob": "bogfolk",
   "storm_captain": "order",
-  "scarlet_tree": "bogfolk"
+  "scarlet_tree": "bogfolk",
+  "dream_monk": "pilgrim",
+  "lull_abbess": "pilgrim",
+  "md_prophet": "pilgrim",
+  "md_eye_brazier": "pilgrim"
  }
 }
