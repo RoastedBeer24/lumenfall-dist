@@ -405,6 +405,7 @@
   "frenzy_cultist": "pilgrim",
   "rot_slug": "dead",
   "rot_blob": "bogfolk",
-  "storm_captain": "order"
+  "storm_captain": "order",
+  "scarlet_tree": "bogfolk"
  }
 }

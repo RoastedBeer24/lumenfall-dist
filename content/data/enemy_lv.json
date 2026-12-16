@@ -196,6 +196,7 @@
   "sand_crawler": 36.0,
   "sand_lizard": 36.0,
   "sand_wyrm": 40.0,
+  "scarlet_tree": 38.0,
   "scorp_queen": 44.0,
   "scorpion": 36.0,
   "sebart": 30.0,
@@ -727,6 +728,9 @@
   "sand_lizard": {
    "hp": 1.3
   },
+  "scarlet_tree": {
+   "dmg": 1.3
+  },
   "scorpion": {
    "hp": 1.3
   },
@@ -915,6 +919,7 @@
   "puppeteer": 60.0,
   "root_spider": 32.0,
   "sand_wyrm": 40.0,
+  "scarlet_tree": 38.0,
   "scorp_queen": 44.0,
   "sebart": 30.0,
   "serendis": 42.0,
