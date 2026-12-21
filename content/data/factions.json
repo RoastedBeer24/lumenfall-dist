@@ -414,6 +414,10 @@
   "ef_forgemaster": "crown",
   "ef_slag_golem": "construct",
   "rv_skaldir": "dead",
-  "rv_rime_monk": "dead"
+  "rv_rime_monk": "dead",
+  "es_wander_treant": "construct",
+  "es_mire_turtle": "vermin",
+  "es_karnas_whelp": "vermin",
+  "es_shard_warden": "stargazer"
  }
 }
