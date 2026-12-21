@@ -1,0 +1,1221 @@
+{
+"_doc": "tools/drops_build.py 가 만듦 (손으로 고치지 말 것). normal: 보통 적 종류 → [{item|set, p 확률, n 개수(정수 또는 [최소,최대]), cat, once, why}]. boss: 보스 종류 → 쓰러뜨리면 drop 처럼 바로 받는 것. 게임: game/world/drops.gd",
+"normal": {
+"soldier": [
+{
+"p": 0.02,
+"cat": "set",
+"why": "잿빛 병사 갑옷을 입은 병사",
+"set": "soldier",
+"once": true,
+"n": 1
+}
+],
+"spear_soldier": [
+{
+"p": 0.02,
+"cat": "set",
+"why": "잿빛 병사 갑옷",
+"set": "soldier",
+"once": true,
+"n": 1
+}
+],
+"shield_soldier": [
+{
+"p": 0.02,
+"cat": "set",
+"why": "잿빛 병사 갑옷",
+"set": "soldier",
+"once": true,
+"n": 1
+}
+],
+"knight": [
+{
+"p": 0.04,
+"cat": "gear",
+"why": "기사단 부관의 경대검 — 다른 곳에서 못 얻음",
+"item": "lg_knight",
+"once": true,
+"n": 1
+},
+{
+"p": 0.015,
+"cat": "set",
+"why": "잿빛 기사단 갑옷",
+"set": "knight",
+"once": true,
+"n": 1
+}
+],
+"guard": [
+{
+"p": 0.08,
+"cat": "gear",
+"why": "근위대 찌르개 — 성채에만 5명",
+"item": "est_guard",
+"once": true,
+"n": 1
+},
+{
+"p": 0.06,
+"cat": "gear",
+"why": "성벽 대창",
+"item": "gs_wall",
+"once": true,
+"n": 1
+},
+{
+"p": 0.02,
+"cat": "set",
+"why": "성채 근위병 갑옷",
+"set": "guard",
+"once": true,
+"n": 1
+}
+],
+"xbow": [
+{
+"p": 0.03,
+"cat": "gear",
+"why": "성채 무거운 석궁 — 석궁병 20명",
+"item": "xb_heavy",
+"once": true,
+"n": 1
+}
+],
+"archer": [
+{
+"p": 0.15,
+"cat": "mat",
+"why": "화살깃이 까마귀 깃털(도감 글)",
+"item": "crow_feather",
+"n": 1
+},
+{
+"p": 0.04,
+"cat": "gear",
+"why": "성벽 대궁",
+"item": "gb_wall",
+"once": true,
+"n": 1
+}
+],
+"brute": [
+{
+"p": 0.06,
+"cat": "gear",
+"why": "거구의 망령이 든 기둥",
+"item": "col_pillar",
+"once": true,
+"n": 1
+}
+],
+"torchbearer": [
+{
+"p": 0.05,
+"cat": "use",
+"why": "횃불지기의 불씨 기름",
+"item": "oil",
+"n": 1
+}
+],
+"executioner": [
+{
+"p": 0.5,
+"cat": "stone",
+"why": "들판에 하나뿐인 강한 적 — 대장장이 돌 2",
+"item": "stone2",
+"n": [
+1,
+2
+]
+}
+],
+"bandit": [
+{
+"p": 0.1,
+"cat": "use",
+"why": "노상강도의 던지는 단검",
+"item": "dagger",
+"n": [
+1,
+2
+]
+}
+],
+"bandit_archer": [
+{
+"p": 0.1,
+"cat": "ammo",
+"why": "강도 궁수의 화살",
+"item": "arrow_heavy",
+"n": 2
+}
+],
+"raider": [
+{
+"p": 0.06,
+"cat": "use",
+"why": "약탈자의 피 가시",
+"item": "dart_blood",
+"n": 1
+},
+{
+"p": 0.05,
+"cat": "gear",
+"why": "맞물린 두 날",
+"item": "tb_twin",
+"once": true,
+"n": 1
+},
+{
+"p": 0.04,
+"cat": "gear",
+"why": "모래폭풍 대도(사막 전사장)",
+"item": "gk_storm",
+"once": true,
+"n": 1
+},
+{
+"p": 0.02,
+"cat": "set",
+"why": "유리 유랑민 옷",
+"set": "nomad",
+"once": true,
+"n": 1
+}
+],
+"wolf": [
+{
+"p": 0.12,
+"cat": "mat",
+"why": "짐승 뼈",
+"item": "bone_shard",
+"n": 1
+}
+],
+"snow_wolf": [
+{
+"p": 0.12,
+"cat": "mat",
+"why": "짐승 뼈",
+"item": "bone_shard",
+"n": 1
+}
+],
+"pale_wolf": [
+{
+"p": 0.15,
+"cat": "mat",
+"why": "짐승 뼈",
+"item": "bone_shard",
+"n": 1
+}
+],
+"bear": [
+{
+"p": 0.4,
+"cat": "mat",
+"why": "큰 짐승 뼈",
+"item": "bone_shard",
+"n": 2
+},
+{
+"p": 0.06,
+"cat": "gear",
+"why": "잿털 곰의 앞발",
+"item": "beast_bear",
+"once": true,
+"n": 1
+}
+],
+"frost_bear": [
+{
+"p": 0.5,
+"cat": "mat",
+"why": "큰 짐승 뼈(들판에 하나)",
+"item": "bone_shard",
+"n": [
+2,
+3
+]
+}
+],
+"boar": [
+{
+"p": 0.3,
+"cat": "mat",
+"why": "짐승 뼈",
+"item": "bone_shard",
+"n": 1
+}
+],
+"ash_boar": [
+{
+"p": 0.3,
+"cat": "mat",
+"why": "짐승 뼈",
+"item": "bone_shard",
+"n": 1
+},
+{
+"p": 0.12,
+"cat": "mat",
+"why": "잿불 굴에 뒹군 털",
+"item": "ember_cap",
+"n": 1
+}
+],
+"moor_deer": [
+{
+"p": 0.3,
+"cat": "mat",
+"why": "사슴 뼈",
+"item": "bone_shard",
+"n": 1
+}
+],
+"frost_ape": [
+{
+"p": 0.3,
+"cat": "mat",
+"why": "짐승 뼈",
+"item": "bone_shard",
+"n": 1
+},
+{
+"p": 0.08,
+"cat": "gear",
+"why": "서리 갈고리(얼음 첨탑에서 내려온 자의 손톱)",
+"item": "claw_frost",
+"once": true,
+"n": 1
+}
+],
+"croc": [
+{
+"p": 0.25,
+"cat": "mat",
+"why": "악어 뼈",
+"item": "bone_shard",
+"n": 1
+}
+],
+"beastman": [
+{
+"p": 0.05,
+"cat": "gear",
+"why": "짐승이 된 자의 손",
+"item": "beast_man",
+"once": true,
+"n": 1
+},
+{
+"p": 0.02,
+"cat": "set",
+"why": "짐승 가죽 옷",
+"set": "beast",
+"once": true,
+"n": 1
+}
+],
+"den_shaman": [
+{
+"p": 0.1,
+"cat": "gear",
+"why": "재 무당의 잿불 향로",
+"item": "th_ember",
+"once": true,
+"n": 1
+}
+],
+"royal_hound": [
+{
+"p": 0.06,
+"cat": "gear",
+"why": "사냥개 갈고리",
+"item": "claw_hound",
+"once": true,
+"n": 1
+}
+],
+"vulture": [
+{
+"p": 0.4,
+"cat": "mat",
+"why": "깃털",
+"item": "crow_feather",
+"n": [
+1,
+2
+]
+}
+],
+"carrion_crow": [
+{
+"p": 0.35,
+"cat": "mat",
+"why": "깃털",
+"item": "crow_feather",
+"n": 1
+}
+],
+"snow_owl": [
+{
+"p": 0.3,
+"cat": "mat",
+"why": "깃털",
+"item": "crow_feather",
+"n": [
+1,
+2
+]
+}
+],
+"nt_crow": [
+{
+"p": 0.35,
+"cat": "mat",
+"why": "깃털",
+"item": "crow_feather",
+"n": 1
+}
+],
+"star_owl": [
+{
+"p": 0.12,
+"cat": "use",
+"why": "별빛을 머금은 조약돌",
+"item": "pebble_star",
+"n": 1
+}
+],
+"skeleton": [
+{
+"p": 0.025,
+"cat": "gear",
+"why": "묘지의 큰 낫 — 해골 33마리, 아주 드물게",
+"item": "rp_grave",
+"once": true,
+"n": 1
+}
+],
+"ghoul": [
+{
+"p": 0.03,
+"cat": "gear",
+"why": "묘지기의 쇠공",
+"item": "fl_censer",
+"once": true,
+"n": 1
+}
+],
+"miner": [
+{
+"p": 0.08,
+"cat": "stone",
+"why": "갱도 망령 — 캐던 돌",
+"item": "stone1",
+"n": 1
+},
+{
+"p": 0.05,
+"cat": "gear",
+"why": "갱도의 큰 곡괭이 망치",
+"item": "gh_miner",
+"once": true,
+"n": 1
+}
+],
+"frozen_dead": [
+{
+"p": 0.08,
+"cat": "mat",
+"why": "얼어붙은 시체에 핀 서리꽃",
+"item": "frost_bloom",
+"n": 1
+}
+],
+"rv_rime_monk": [
+{
+"p": 0.025,
+"cat": "set",
+"why": "성물지기 옷",
+"set": "rv_keeper",
+"once": true,
+"n": 1
+}
+],
+"mud": [
+{
+"p": 0.15,
+"cat": "mat",
+"why": "진흙에 난 버섯",
+"item": "rot_cap",
+"n": 1
+}
+],
+"shroom_man": [
+{
+"p": 0.3,
+"cat": "mat",
+"why": "버섯 사람",
+"item": "rot_cap",
+"n": 1
+}
+],
+"reedman": [
+{
+"p": 0.08,
+"cat": "use",
+"why": "갈대 사냥꾼의 독 칼",
+"item": "knife_poison",
+"n": 1
+},
+{
+"p": 0.05,
+"cat": "gear",
+"why": "갈대 사냥꾼의 칼",
+"item": "kat_reed",
+"once": true,
+"n": 1
+}
+],
+"bogshaman": [
+{
+"p": 0.15,
+"cat": "mat",
+"why": "늪 주술 재료",
+"item": "rot_cap",
+"n": 1
+},
+{
+"p": 0.025,
+"cat": "set",
+"why": "늪 사람 옷",
+"set": "bog",
+"once": true,
+"n": 1
+}
+],
+"bog_witch": [
+{
+"p": 0.1,
+"cat": "use",
+"why": "독을 다루는 자의 해독 경단",
+"item": "moss_cure",
+"n": 1
+}
+],
+"poison_toad": [
+{
+"p": 0.2,
+"cat": "use",
+"why": "독 두꺼비 — 해독 경단",
+"item": "moss_cure",
+"n": 1
+}
+],
+"mosquito": [
+{
+"p": 0.15,
+"cat": "mat",
+"why": "피를 빤 모기 — 피 백합(들판 19곳뿐)",
+"item": "blood_lily",
+"n": 1
+}
+],
+"leech": [
+{
+"p": 0.06,
+"cat": "mat",
+"why": "거머리 — 피 백합",
+"item": "blood_lily",
+"n": 1
+}
+],
+"nt_leech": [
+{
+"p": 0.15,
+"cat": "mat",
+"why": "검은 거머리 — 피 백합",
+"item": "blood_lily",
+"n": 1
+}
+],
+"drowned_archer": [
+{
+"p": 0.08,
+"cat": "ammo",
+"why": "잠긴 궁수의 화살",
+"item": "arrow_heavy",
+"n": 2
+}
+],
+"palace_guard": [
+{
+"p": 0.1,
+"cat": "gear",
+"why": "왕궁 파수병의 펼치는 도끼",
+"item": "trick_axe",
+"once": true,
+"n": 1
+}
+],
+"field_treant": [
+{
+"p": 0.25,
+"cat": "mat",
+"why": "고목에 난 버섯",
+"item": "rot_cap",
+"n": [
+1,
+2
+]
+},
+{
+"p": 0.15,
+"cat": "gear",
+"why": "떠도는 고목의 가지(채찍 글)",
+"item": "whip_thorn",
+"once": true,
+"n": 1
+}
+],
+"shardling": [
+{
+"p": 0.12,
+"cat": "mat",
+"why": "결정 — 잔광 가루(재료 글)",
+"item": "lumen_dust",
+"n": 1
+}
+],
+"glass_puppet": [
+{
+"p": 0.12,
+"cat": "mat",
+"why": "결정 — 잔광 가루",
+"item": "lumen_dust",
+"n": 1
+}
+],
+"glassbeast": [
+{
+"p": 0.2,
+"cat": "mat",
+"why": "결정 짐승",
+"item": "lumen_dust",
+"n": 1
+},
+{
+"p": 0.08,
+"cat": "gear",
+"why": "유리 덧주먹",
+"item": "fist_glass",
+"once": true,
+"n": 1
+}
+],
+"glass_statue": [
+{
+"p": 0.25,
+"cat": "mat",
+"why": "결정",
+"item": "lumen_dust",
+"n": 1
+},
+{
+"p": 0.15,
+"cat": "stone",
+"why": "석상",
+"item": "stone2",
+"n": 1
+}
+],
+"sentinel": [
+{
+"p": 0.35,
+"cat": "mat",
+"why": "별 파수꾼",
+"item": "lumen_dust",
+"n": [
+1,
+2
+]
+},
+{
+"p": 0.08,
+"cat": "gear",
+"why": "초승달 곡대검(회랑 문지기)",
+"item": "cg_moon",
+"once": true,
+"n": 1
+}
+],
+"caster": [
+{
+"p": 0.12,
+"cat": "mat",
+"why": "별지기 망령(재료 글)",
+"item": "lumen_dust",
+"n": 1
+},
+{
+"p": 0.05,
+"cat": "gear",
+"why": "별지기 수도원 문지기의 손싸개",
+"item": "mar_monk",
+"once": true,
+"n": 1
+},
+{
+"p": 0.02,
+"cat": "set",
+"why": "별지기 옷",
+"set": "star",
+"once": true,
+"n": 1
+}
+],
+"acolyte": [
+{
+"p": 0.12,
+"cat": "mat",
+"why": "별지기 수련자",
+"item": "lumen_dust",
+"n": 1
+},
+{
+"p": 0.02,
+"cat": "set",
+"why": "관측소 옷",
+"set": "observer",
+"once": true,
+"n": 1
+}
+],
+"mirror_knight": [
+{
+"p": 0.06,
+"cat": "gear",
+"why": "거울 기사의 찌르개",
+"item": "est_mirror",
+"once": true,
+"n": 1
+}
+],
+"sun_archer": [
+{
+"p": 0.08,
+"cat": "ammo",
+"why": "태양 궁수의 불화살",
+"item": "arrow_fire",
+"n": 2
+},
+{
+"p": 0.08,
+"cat": "gear",
+"why": "태양 사제의 대궁",
+"item": "gb_sun",
+"once": true,
+"n": 1
+}
+],
+"night_wisp": [
+{
+"p": 0.12,
+"cat": "use",
+"why": "밤 불빛 — 별 조약돌",
+"item": "pebble_star",
+"n": 1
+}
+],
+"hollow_noble": [
+{
+"p": 0.06,
+"cat": "use",
+"why": "빈 귀족의 피 가시",
+"item": "dart_blood",
+"n": 1
+},
+{
+"p": 0.03,
+"cat": "set",
+"why": "빈 귀족 옷",
+"set": "noble",
+"once": true,
+"n": 1
+}
+],
+"jailer": [
+{
+"p": 0.1,
+"cat": "gear",
+"why": "간수의 갈고리 칼",
+"item": "bh_jailer",
+"once": true,
+"n": 1
+},
+{
+"p": 0.03,
+"cat": "set",
+"why": "깊은 곳의 간수 갑옷",
+"set": "jailer",
+"once": true,
+"n": 1
+}
+],
+"royal_knight": [
+{
+"p": 0.1,
+"cat": "gear",
+"why": "그림자 칼(왕의 그림자를 섬기던 자)",
+"item": "bh_shadow",
+"once": true,
+"n": 1
+}
+],
+"furnace_knight": [
+{
+"p": 0.08,
+"cat": "gear",
+"why": "용광로 망치",
+"item": "gh_furnace",
+"once": true,
+"n": 1
+},
+{
+"p": 0.06,
+"cat": "gear",
+"why": "잿불 대도",
+"item": "gk_ash",
+"once": true,
+"n": 1
+}
+],
+"chain_wraith": [
+{
+"p": 0.1,
+"cat": "gear",
+"why": "사슬 망령의 도리깨",
+"item": "fl_chain",
+"once": true,
+"n": 1
+}
+],
+"royal_guard": [
+{
+"p": 0.1,
+"cat": "stone",
+"why": "왕의 마지막 근위병",
+"item": "stone3",
+"n": 1
+}
+],
+"knight_statue": [
+{
+"p": 0.35,
+"cat": "stone",
+"why": "기사 석상(하나뿐)",
+"item": "stone2",
+"n": 1
+}
+],
+"ember_bat": [
+{
+"p": 0.1,
+"cat": "mat",
+"why": "불씨",
+"item": "ember_cap",
+"n": 1
+}
+],
+"ash_lizard": [
+{
+"p": 0.2,
+"cat": "mat",
+"why": "불씨",
+"item": "ember_cap",
+"n": 1
+}
+],
+"ash_beetle": [
+{
+"p": 0.2,
+"cat": "mat",
+"why": "불씨",
+"item": "ember_cap",
+"n": 1
+}
+],
+"ember_wisp": [
+{
+"p": 0.2,
+"cat": "mat",
+"why": "불씨 혼",
+"item": "ember_cap",
+"n": 1
+}
+],
+"ef_slag_golem": [
+{
+"p": 0.2,
+"cat": "gear",
+"why": "대장간 모루 몽둥이(주조장)",
+"item": "col_anvil",
+"once": true,
+"n": 1
+},
+{
+"p": 0.1,
+"cat": "stone",
+"why": "슬래그 인형",
+"item": "stone2",
+"n": 1
+}
+],
+"grave_statue": [
+{
+"p": 0.3,
+"cat": "stone",
+"why": "묘지 석상",
+"item": "stone1",
+"n": 1
+}
+],
+"clay_golem": [
+{
+"p": 0.2,
+"cat": "stone",
+"why": "진흙 인형",
+"item": "stone1",
+"n": 1
+}
+],
+"boulder_crab": [
+{
+"p": 0.5,
+"cat": "stone",
+"why": "큰 바위 게(하나뿐)",
+"item": "stone1",
+"n": 2
+}
+],
+"stone_turtle": [
+{
+"p": 0.3,
+"cat": "stone",
+"why": "바위거북(하나뿐)",
+"item": "stone2",
+"n": 1
+}
+],
+"ice_wisp": [
+{
+"p": 0.12,
+"cat": "mat",
+"why": "서리꽃",
+"item": "frost_bloom",
+"n": 1
+}
+],
+"ice_golem_s": [
+{
+"p": 0.3,
+"cat": "mat",
+"why": "얼음 골렘",
+"item": "frost_bloom",
+"n": [
+1,
+2
+]
+},
+{
+"p": 0.08,
+"cat": "stone",
+"why": "골렘",
+"item": "stone3",
+"n": 1
+}
+],
+"fr_apprentice": [
+{
+"p": 0.08,
+"cat": "mat",
+"why": "첨탑 견습생의 재료",
+"item": "frost_bloom",
+"n": 1
+}
+],
+"fr_mage": [
+{
+"p": 0.025,
+"cat": "set",
+"why": "서리 마법사 옷",
+"set": "frostmage",
+"once": true,
+"n": 1
+}
+],
+"fr_summoner": [
+{
+"p": 0.12,
+"cat": "gear",
+"why": "부름의 방울",
+"item": "tl_fr_bell",
+"once": true,
+"n": 1
+}
+],
+"spire_guard": [
+{
+"p": 0.02,
+"cat": "set",
+"why": "첨탑 호위병 갑옷",
+"set": "spireguard",
+"once": true,
+"n": 1
+}
+],
+"frozen_knight": [
+{
+"p": 0.06,
+"cat": "gear",
+"why": "얼음 갇힌 연꼴방패",
+"item": "fr_ice_kite",
+"once": true,
+"n": 1
+},
+{
+"p": 0.04,
+"cat": "stone",
+"why": "기사",
+"item": "stone3",
+"n": 1
+}
+],
+"spire_sentinel": [
+{
+"p": 0.4,
+"cat": "stone",
+"why": "첨탑 파수 석상(둘뿐)",
+"item": "stone3",
+"n": 1
+}
+],
+"pilgrim": [
+{
+"p": 0.08,
+"cat": "gear",
+"why": "순례자의 무거운 칼",
+"item": "ug_pilgrim",
+"once": true,
+"n": 1
+},
+{
+"p": 0.025,
+"cat": "set",
+"why": "순례자 옷",
+"set": "pilgrim",
+"once": true,
+"n": 1
+}
+],
+"nt_pilgrim": [
+{
+"p": 0.06,
+"cat": "use",
+"why": "등불 밀랍",
+"item": "wax_lamp",
+"n": 1
+},
+{
+"p": 0.025,
+"cat": "set",
+"why": "밤의 순례자 옷",
+"set": "nightpilgrim",
+"once": true,
+"n": 1
+}
+],
+"nt_knight": [
+{
+"p": 0.06,
+"cat": "gear",
+"why": "밤의 기사 방패",
+"item": "nt_knight_shield",
+"once": true,
+"n": 1
+},
+{
+"p": 0.02,
+"cat": "set",
+"why": "밤의 기사 갑옷",
+"set": "nightknight",
+"once": true,
+"n": 1
+}
+],
+"nt_candle": [
+{
+"p": 0.2,
+"cat": "use",
+"why": "촛불 든 자",
+"item": "wax_lamp",
+"n": 1
+}
+],
+"nt_singer": [
+{
+"p": 0.1,
+"cat": "use",
+"why": "찬송하는 자",
+"item": "wax_lamp",
+"n": 1
+}
+],
+"dream_monk": [
+{
+"p": 0.025,
+"cat": "set",
+"why": "꿈지기 옷",
+"set": "dreamkeeper",
+"once": true,
+"n": 1
+}
+],
+"fallen_knight": [
+{
+"p": 0.08,
+"cat": "stone",
+"why": "빛 먹은 기사",
+"item": "stone3",
+"n": 1
+}
+],
+"fallen_mage": [
+{
+"p": 0.3,
+"cat": "mat",
+"why": "빛 먹은 별지기",
+"item": "lumen_dust",
+"n": 1
+}
+],
+"shard_hollow": [
+{
+"p": 0.3,
+"cat": "mat",
+"why": "조각 껍데기",
+"item": "lumen_dust",
+"n": 1
+}
+],
+"crystal_colossus": [
+{
+"p": 0.5,
+"cat": "stone",
+"why": "빛 결정 거상(둘뿐)",
+"item": "stone3",
+"n": 1
+}
+],
+"rot_slug": [
+{
+"p": 0.1,
+"cat": "use",
+"why": "붉은 꽃 민달팽이 — 부패 연고",
+"item": "cure_rot",
+"n": 1
+}
+],
+"rot_blob": [
+{
+"p": 0.12,
+"cat": "use",
+"why": "부패 덩이 — 부패 연고",
+"item": "cure_rot",
+"n": 1
+}
+],
+"sleep_moth": [
+{
+"p": 0.06,
+"cat": "use",
+"why": "잠 가루 나방 — 맑은 박하",
+"item": "herb_clear",
+"n": 1
+}
+],
+"dream_shroom": [
+{
+"p": 0.12,
+"cat": "use",
+"why": "꿈버섯 — 맑은 박하",
+"item": "herb_clear",
+"n": 1
+}
+],
+"frenzy_cultist": [
+{
+"p": 0.08,
+"cat": "use",
+"why": "광란의 숭배자 — 맑은 박하",
+"item": "herb_clear",
+"n": 1
+}
+]
+},
+"boss": {
+"graul": [
+{
+"item": "tl_chalice",
+"n": 1,
+"once": true
+}
+],
+"night_rider": [
+{
+"item": "tl_night",
+"n": 1,
+"once": true
+}
+],
+"treant": [
+{
+"item": "tl_bark",
+"n": 1,
+"once": true
+}
+],
+"mudgiant": [
+{
+"item": "ug_slab",
+"n": 1,
+"once": true
+},
+{
+"item": "tl_bog_heart",
+"n": 1,
+"once": true
+}
+],
+"pale_stag": [
+{
+"item": "gs_stag",
+"n": 1,
+"once": true
+}
+],
+"inv_selia": [
+{
+"item": "thr_red",
+"n": 1,
+"once": true
+}
+]
+}
+}

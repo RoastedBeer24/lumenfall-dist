@@ -1,0 +1,1162 @@
+{
+ "_rule": [
+  "갑옷 부위 효과 · 한 벌 효과 (tools/armor_perks_build.py 가 만듦 — 여기를 직접 고치지 말 것). 규칙: godot/game/core/aperk.gd",
+  "piece: 조각마다 늘 켜짐. set: 같은 한 벌 2 · 4 조각이면 t2 · t4 (4 조각이면 둘 다). 같은 열쇠는 부적과도 더함. 장판 줄임 합 상한 0.8."
+ ],
+ "piece": {
+  "ar_pilgrim_head": {
+   "fx": {
+    "drink": 0.1
+   },
+   "txt": "물약 마시는 시간 −10%"
+  },
+  "ar_pilgrim_chest": {
+   "fx": {
+    "load": 0.04
+   },
+   "txt": "최대 장비 무게 +4%"
+  },
+  "ar_pilgrim_hands": {
+   "fx": {
+    "atkSt": 0.05
+   },
+   "txt": "공격 스태미나 소모 −5%"
+  },
+  "ar_pilgrim_legs": {
+   "fx": {
+    "sprintSt": 0.1
+   },
+   "txt": "달리기 스태미나 소모 −10%"
+  },
+  "ar_soldier_head": {
+   "fx": {
+    "guard": 0.05
+   },
+   "txt": "막을 때 스태미나 소모 −5% · 막는 양 +2%p"
+  },
+  "ar_soldier_chest": {
+   "fx": {
+    "poise": 3
+   },
+   "txt": "강인도 +3"
+  },
+  "ar_soldier_hands": {
+   "fx": {
+    "gc": 0.08
+   },
+   "txt": "막은 뒤 반격 피해 +8%"
+  },
+  "ar_soldier_legs": {
+   "fx": {
+    "sprintSt": 0.08
+   },
+   "txt": "달리기 스태미나 소모 −8%"
+  },
+  "ar_knight_head": {
+   "fx": {
+    "stance": 0.05
+   },
+   "txt": "적 자세 무너뜨림 +5%"
+  },
+  "ar_knight_chest": {
+   "fx": {
+    "guard": 0.06
+   },
+   "txt": "막을 때 스태미나 소모 −6% · 막는 양 +3%p"
+  },
+  "ar_knight_hands": {
+   "fx": {
+    "heavy": 0.05
+   },
+   "txt": "강공격 피해 +5%"
+  },
+  "ar_knight_legs": {
+   "fx": {
+    "poise": 4
+   },
+   "txt": "강인도 +4"
+  },
+  "ar_keeper_head": {
+   "fx": {
+    "light": 110
+   },
+   "txt": "허리에서 은은한 빛 (반경 110)"
+  },
+  "ar_keeper_chest": {
+   "fx": {
+    "holy": 0.05
+   },
+   "txt": "빛 속성 피해 +5%"
+  },
+  "ar_keeper_hands": {
+   "fx": {
+    "flask": 0.05
+   },
+   "txt": "물약 회복량 +5%"
+  },
+  "ar_keeper_legs": {
+   "fx": {
+    "haz_fire": 0.25
+   },
+   "txt": "불 · 쇳물 바닥 피해 −25%"
+  },
+  "ar_star_head": {
+   "fx": {
+    "star": 0.05
+   },
+   "txt": "별빛 속성 피해 +5%"
+  },
+  "ar_star_chest": {
+   "fx": {
+    "fpRegen": 0.25
+   },
+   "txt": "마력이 1초마다 +0.25 회복"
+  },
+  "ar_star_hands": {
+   "fx": {
+    "castSpeed": 0.06
+   },
+   "txt": "주문 외는 시간 −6%"
+  },
+  "ar_star_legs": {
+   "fx": {
+    "fpCost": 0.05
+   },
+   "txt": "주문 마력 소모 −5%"
+  },
+  "ar_hunter_head": {
+   "fx": {
+    "stealth": 0.12
+   },
+   "txt": "적이 알아채는 거리 −7%"
+  },
+  "ar_hunter_chest": {
+   "fx": {
+    "backstab": 0.08
+   },
+   "txt": "뒤잡기 · 잠든 적 치명타 피해 +8%"
+  },
+  "ar_hunter_hands": {
+   "fx": {
+    "arrow": 0.06
+   },
+   "txt": "화살 피해 +6%"
+  },
+  "ar_hunter_legs": {
+   "fx": {
+    "quiet": 0.2
+   },
+   "txt": "발소리 −20%"
+  },
+  "ar_hill_head": {
+   "fx": {
+    "res": {
+     "frost": 20
+    }
+   },
+   "txt": "동상 버티는 힘 +20"
+  },
+  "ar_hill_chest": {
+   "fx": {
+    "haz_frost": 0.2
+   },
+   "txt": "얼음 · 눈보라 피해 −20%"
+  },
+  "ar_hill_hands": {
+   "fx": {
+    "jump": 0.06
+   },
+   "txt": "점프 공격 피해 +6%"
+  },
+  "ar_hill_legs": {
+   "fx": {
+    "stRegen": 0.05
+   },
+   "txt": "스태미나 회복 속도 +5%"
+  },
+  "ar_guard_head": {
+   "fx": {
+    "poise": 4
+   },
+   "txt": "강인도 +4"
+  },
+  "ar_guard_chest": {
+   "fx": {
+    "absPhys": 0.02
+   },
+   "txt": "받는 물리 피해 −2%p"
+  },
+  "ar_guard_hands": {
+   "fx": {
+    "gc": 0.1
+   },
+   "txt": "막은 뒤 반격 피해 +10%"
+  },
+  "ar_guard_legs": {
+   "fx": {
+    "guard": 0.05
+   },
+   "txt": "막을 때 스태미나 소모 −5% · 막는 양 +2%p"
+  },
+  "ar_bog_head": {
+   "fx": {
+    "res": {
+     "poison": 30
+    }
+   },
+   "txt": "독 버티는 힘 +30"
+  },
+  "ar_bog_chest": {
+   "fx": {
+    "haz_poison": 0.3
+   },
+   "txt": "독 늪 · 독 장판 피해 −30%"
+  },
+  "ar_bog_hands": {
+   "fx": {
+    "st_poison": 0.12
+   },
+   "txt": "무기 독 축적 +12%"
+  },
+  "ar_bog_legs": {
+   "fx": {
+    "quiet": 0.1
+   },
+   "txt": "발소리 −10%"
+  },
+  "ar_nomad_head": {
+   "fx": {
+    "res": {
+     "eat": 20
+    }
+   },
+   "txt": "빛먹힘 버티는 힘 +20"
+  },
+  "ar_nomad_chest": {
+   "fx": {
+    "abs_fire": 0.03
+   },
+   "txt": "받는 불 피해 −3%p"
+  },
+  "ar_nomad_hands": {
+   "fx": {
+    "throw": 0.08
+   },
+   "txt": "던지기 피해 +8%"
+  },
+  "ar_nomad_legs": {
+   "fx": {
+    "move": 0.03
+   },
+   "txt": "이동 속도 +3%"
+  },
+  "ar_observer_head": {
+   "fx": {
+    "star": 0.04
+   },
+   "txt": "별빛 속성 피해 +4%"
+  },
+  "ar_observer_chest": {
+   "fx": {
+    "res": {
+     "mad": 25
+    }
+   },
+   "txt": "광기 버티는 힘 +25"
+  },
+  "ar_observer_hands": {
+   "fx": {
+    "spell": 0.03
+   },
+   "txt": "주문 위력 +3%"
+  },
+  "ar_observer_legs": {
+   "fx": {
+    "fp": 0.03
+   },
+   "txt": "최대 마력 +3%"
+  },
+  "ar_beast_head": {
+   "fx": {
+    "heavy": 0.05
+   },
+   "txt": "강공격 피해 +5%"
+  },
+  "ar_beast_chest": {
+   "fx": {
+    "poise": 4
+   },
+   "txt": "강인도 +4"
+  },
+  "ar_beast_hands": {
+   "fx": {
+    "st_bleed": 0.12
+   },
+   "txt": "무기 출혈 축적 +12%"
+  },
+  "ar_beast_legs": {
+   "fx": {
+    "jump": 0.05
+   },
+   "txt": "점프 공격 피해 +5%"
+  },
+  "ar_ashhunter_head": {
+   "fx": {
+    "res": {
+     "frost": 25
+    }
+   },
+   "txt": "동상 버티는 힘 +25"
+  },
+  "ar_ashhunter_chest": {
+   "fx": {
+    "abs_fire": 0.03
+   },
+   "txt": "받는 불 피해 −3%p"
+  },
+  "ar_ashhunter_hands": {
+   "fx": {
+    "arrow": 0.06
+   },
+   "txt": "화살 피해 +6%"
+  },
+  "ar_ashhunter_legs": {
+   "fx": {
+    "quiet": 0.15
+   },
+   "txt": "발소리 −15%"
+  },
+  "ar_jailer_head": {
+   "fx": {
+    "res": {
+     "mad": 30
+    }
+   },
+   "txt": "광기 버티는 힘 +30"
+  },
+  "ar_jailer_chest": {
+   "fx": {
+    "poise": 4
+   },
+   "txt": "강인도 +4"
+  },
+  "ar_jailer_hands": {
+   "fx": {
+    "riposte": 0.06
+   },
+   "txt": "치명타(뒤잡기 · 반격) 피해 +6%"
+  },
+  "ar_jailer_legs": {
+   "fx": {
+    "quiet": 0.15
+   },
+   "txt": "발소리 −15%"
+  },
+  "ar_noble_head": {
+   "fx": {
+    "runes": 0.05
+   },
+   "txt": "얻는 잔광 +5%"
+  },
+  "ar_noble_chest": {
+   "fx": {
+    "fp": 0.04
+   },
+   "txt": "최대 마력 +4%"
+  },
+  "ar_noble_hands": {
+   "fx": {
+    "parry": 0.02
+   },
+   "txt": "쳐내기 판정 +0.02초"
+  },
+  "ar_noble_legs": {
+   "fx": {
+    "roll": 0.05
+   },
+   "txt": "구르기 스태미나 소모 −5%"
+  },
+  "ar_frostmage_head": {
+   "fx": {
+    "frost": 0.05
+   },
+   "txt": "냉기 속성 피해 +5%"
+  },
+  "ar_frostmage_chest": {
+   "fx": {
+    "res": {
+     "frost": 30
+    }
+   },
+   "txt": "동상 버티는 힘 +30"
+  },
+  "ar_frostmage_hands": {
+   "fx": {
+    "school_frost": 0.05
+   },
+   "txt": "「서리」 주문 위력 +5%"
+  },
+  "ar_frostmage_legs": {
+   "fx": {
+    "haz_frost": 0.25
+   },
+   "txt": "얼음 · 눈보라 피해 −25%"
+  },
+  "ar_spireguard_head": {
+   "fx": {
+    "poise": 3
+   },
+   "txt": "강인도 +3"
+  },
+  "ar_spireguard_chest": {
+   "fx": {
+    "abs_frost": 0.03
+   },
+   "txt": "받는 냉기 피해 −3%p"
+  },
+  "ar_spireguard_hands": {
+   "fx": {
+    "frost": 0.05
+   },
+   "txt": "냉기 속성 피해 +5%"
+  },
+  "ar_spireguard_legs": {
+   "fx": {
+    "haz_frost": 0.2
+   },
+   "txt": "얼음 · 눈보라 피해 −20%"
+  },
+  "ar_nightpilgrim_head": {
+   "fx": {
+    "night": 0.05
+   },
+   "txt": "밤의 들판에서 피해 +5%"
+  },
+  "ar_nightpilgrim_chest": {
+   "fx": {
+    "res": {
+     "eat": 30
+    }
+   },
+   "txt": "빛먹힘 버티는 힘 +30"
+  },
+  "ar_nightpilgrim_hands": {
+   "fx": {
+    "pray": 0.04
+   },
+   "txt": "기도 위력 +4%"
+  },
+  "ar_nightpilgrim_legs": {
+   "fx": {
+    "stealth": 0.1
+   },
+   "txt": "적이 알아채는 거리 −6%"
+  },
+  "ar_nightknight_head": {
+   "fx": {
+    "holy": 0.04
+   },
+   "txt": "빛 속성 피해 +4%"
+  },
+  "ar_nightknight_chest": {
+   "fx": {
+    "poise": 4
+   },
+   "txt": "강인도 +4"
+  },
+  "ar_nightknight_hands": {
+   "fx": {
+    "charged": 0.06
+   },
+   "txt": "모아 친 강공격 피해 +6%"
+  },
+  "ar_nightknight_legs": {
+   "fx": {
+    "night": 0.04
+   },
+   "txt": "밤의 들판에서 피해 +4%"
+  },
+  "ar_gardener_head": {
+   "fx": {
+    "res": {
+     "rot": 30
+    }
+   },
+   "txt": "부패 버티는 힘 +30"
+  },
+  "ar_gardener_chest": {
+   "fx": {
+    "hpRegen": 0.3
+   },
+   "txt": "체력이 1초마다 +0.3 회복"
+  },
+  "ar_gardener_hands": {
+   "fx": {
+    "st_rot": 0.12
+   },
+   "txt": "무기 부패 축적 +12%"
+  },
+  "ar_gardener_legs": {
+   "fx": {
+    "quiet": 0.1
+   },
+   "txt": "발소리 −10%"
+  },
+  "ar_dreamkeeper_head": {
+   "fx": {
+    "res": {
+     "sleep": 30
+    }
+   },
+   "txt": "수면 버티는 힘 +30"
+  },
+  "ar_dreamkeeper_chest": {
+   "fx": {
+    "fpRegen": 0.25
+   },
+   "txt": "마력이 1초마다 +0.25 회복"
+  },
+  "ar_dreamkeeper_hands": {
+   "fx": {
+    "st_sleep": 0.12
+   },
+   "txt": "무기 수면 축적 +12%"
+  },
+  "ar_dreamkeeper_legs": {
+   "fx": {
+    "quiet": 0.15
+   },
+   "txt": "발소리 −15%"
+  },
+  "ar_md_seer_head": {
+   "fx": {
+    "res": {
+     "mad": 35
+    }
+   },
+   "txt": "광기 버티는 힘 +35"
+  },
+  "ar_md_seer_chest": {
+   "fx": {
+    "fire": 0.05
+   },
+   "txt": "불 속성 피해 +5%"
+  },
+  "ar_md_seer_hands": {
+   "fx": {
+    "st_mad": 0.12
+   },
+   "txt": "무기 광기 축적 +12%"
+  },
+  "ar_md_seer_legs": {
+   "fx": {
+    "castSpeed": 0.05
+   },
+   "txt": "주문 외는 시간 −5%"
+  },
+  "ar_ef_smith_head": {
+   "fx": {
+    "abs_fire": 0.03
+   },
+   "txt": "받는 불 피해 −3%p"
+  },
+  "ar_ef_smith_chest": {
+   "fx": {
+    "haz_fire": 0.3
+   },
+   "txt": "불 · 쇳물 바닥 피해 −30%"
+  },
+  "ar_ef_smith_hands": {
+   "fx": {
+    "charged": 0.06
+   },
+   "txt": "모아 친 강공격 피해 +6%"
+  },
+  "ar_ef_smith_legs": {
+   "fx": {
+    "poise": 3
+   },
+   "txt": "강인도 +3"
+  },
+  "ar_rv_keeper_head": {
+   "fx": {
+    "res": {
+     "frost": 30
+    }
+   },
+   "txt": "동상 버티는 힘 +30"
+  },
+  "ar_rv_keeper_chest": {
+   "fx": {
+    "abs_frost": 0.03
+   },
+   "txt": "받는 냉기 피해 −3%p"
+  },
+  "ar_rv_keeper_hands": {
+   "fx": {
+    "guard": 0.05
+   },
+   "txt": "막을 때 스태미나 소모 −5% · 막는 양 +2%p"
+  },
+  "ar_rv_keeper_legs": {
+   "fx": {
+    "haz_frost": 0.25
+   },
+   "txt": "얼음 · 눈보라 피해 −25%"
+  }
+ },
+ "set": {
+  "pilgrim": {
+   "name": "순례자",
+   "t2": {
+    "name": "먼 길",
+    "fx": {
+     "move": 0.03
+    },
+    "txt": "이동 속도 +3%"
+   },
+   "t4": {
+    "name": "순례의 걸음",
+    "ev": [
+     {
+      "on": "flask",
+      "buff": {
+       "t": 8,
+       "fx": {
+        "stRegen": 0.3
+       }
+      }
+     }
+    ],
+    "txt": "물약을 마시면 8초 동안 스태미나 회복 속도 +30%"
+   }
+  },
+  "soldier": {
+   "name": "잿빛 병사",
+   "t2": {
+    "name": "대열",
+    "fx": {
+     "atkSt": 0.06
+    },
+    "txt": "공격 스태미나 소모 −6%"
+   },
+   "t4": {
+    "name": "방패벽 숨 고르기",
+    "ev": [
+     {
+      "on": "block",
+      "cd": 0.5,
+      "stam": 8
+     }
+    ],
+    "txt": "막아 내면 스태미나 +8"
+   }
+  },
+  "knight": {
+   "name": "잿빛 기사단",
+   "t2": {
+    "name": "기사단의 무게",
+    "fx": {
+     "absPhys": 0.03
+    },
+    "txt": "받는 물리 피해 −3%p"
+   },
+   "t4": {
+    "name": "지운 문장",
+    "ev": [
+     {
+      "on": "low",
+      "cd": 60,
+      "buff": {
+       "t": 8,
+       "fx": {
+        "absorb": 0.12
+       }
+      }
+     }
+    ],
+    "txt": "체력이 30% 아래로 떨어지면 8초 동안 받는 피해 −12%p (다시 60초)"
+   }
+  },
+  "keeper": {
+   "name": "등불지기",
+   "t2": {
+    "name": "기름 냄새",
+    "fx": {
+     "res": {
+      "eat": 40
+     }
+    },
+    "txt": "빛먹힘 버티는 힘 +40"
+   },
+   "t4": {
+    "name": "등불 나눔",
+    "ev": [
+     {
+      "on": "flask",
+      "buff": {
+       "t": 10,
+       "fx": {
+        "holy": 0.12,
+        "fpRegen": 1.0
+       }
+      }
+     }
+    ],
+    "txt": "물약을 마시면 10초 동안 빛 속성 피해 +12% · 마력이 1초마다 +1 회복"
+   }
+  },
+  "star": {
+   "name": "별지기",
+   "t2": {
+    "name": "별 읽기",
+    "fx": {
+     "school_star": 0.08
+    },
+    "txt": "「별」 주문 위력 +8%"
+   },
+   "t4": {
+    "name": "별이 차오름",
+    "ev": [
+     {
+      "on": "kill",
+      "fp": 6
+     }
+    ],
+    "txt": "적을 쓰러뜨리면 마력 +6"
+   }
+  },
+  "hunter": {
+   "name": "숲 사냥꾼",
+   "t2": {
+    "name": "덫 놓는 법",
+    "fx": {
+     "ambush": 0.1
+    },
+    "txt": "알아채지 못한 적에게 주는 피해 +10%"
+   },
+   "t4": {
+    "name": "흔적 없는 사냥",
+    "ev": [
+     {
+      "on": "kill",
+      "buff": {
+       "t": 6,
+       "fx": {
+        "move": 0.08,
+        "stealth": 0.3
+       }
+      }
+     }
+    ],
+    "txt": "적을 쓰러뜨리면 6초 동안 이동 속도 +8% · 적이 알아채는 거리 −18%"
+   }
+  },
+  "hill": {
+   "name": "언덕지기",
+   "t2": {
+    "name": "겹친 비늘",
+    "fx": {
+     "abs_frost": 0.03
+    },
+    "txt": "받는 냉기 피해 −3%p"
+   },
+   "t4": {
+    "name": "언덕을 뛰는 다리",
+    "fx": {
+     "jump": 0.1,
+     "stRegen": 0.1
+    },
+    "txt": "점프 공격 피해 +10% · 스태미나 회복 속도 +10%"
+   }
+  },
+  "guard": {
+   "name": "성채 근위병",
+   "t2": {
+    "name": "근위병의 자세",
+    "fx": {
+     "stance": 0.08
+    },
+    "txt": "적 자세 무너뜨림 +8%"
+   },
+   "t4": {
+    "name": "흔들리지 않는 벽",
+    "ev": [
+     {
+      "on": "block",
+      "buff": {
+       "t": 4,
+       "fx": {
+        "poise": 15
+       }
+      }
+     }
+    ],
+    "txt": "막아 내면 4초 동안 강인도 +15"
+   }
+  },
+  "bog": {
+   "name": "늪 사람",
+   "t2": {
+    "name": "진흙 묻은 손",
+    "ev": [
+     {
+      "on": "hurt",
+      "cd": 2,
+      "aura": {
+       "r": 0,
+       "st": {
+        "poison": 30
+       }
+      }
+     }
+    ],
+    "txt": "맞으면 때린 적에게 독 30 축적 (다시 2초)"
+   },
+   "t4": {
+    "name": "늪의 끈기",
+    "fx": {
+     "res": {
+      "poison": 60
+     },
+     "hpRegen": 0.6
+    },
+    "txt": "독 버티는 힘 +60 · 체력이 1초마다 +0.6 회복"
+   }
+  },
+  "nomad": {
+   "name": "유리 유랑민",
+   "t2": {
+    "name": "사막의 발",
+    "fx": {
+     "haz_fire": 0.25
+    },
+    "txt": "불 · 쇳물 바닥 피해 −25%"
+   },
+   "t4": {
+    "name": "한낮을 견딘 몸",
+    "fx": {
+     "fullHp": 0.08
+    },
+    "txt": "체력이 가득할 때 피해 +8%"
+   }
+  },
+  "observer": {
+   "name": "관측소",
+   "t2": {
+    "name": "관측자의 눈",
+    "fx": {
+     "castSpeed": 0.08
+    },
+    "txt": "주문 외는 시간 −8%"
+   },
+   "t4": {
+    "name": "맑은 밤하늘",
+    "cond": "fullFp",
+    "fx": {
+     "spell": 0.1
+    },
+    "txt": "마력이 가득할 때 주문 위력 +10%"
+   }
+  },
+  "beast": {
+   "name": "짐승 가죽",
+   "t2": {
+    "name": "짐승의 힘",
+    "fx": {
+     "stance": 0.06
+    },
+    "txt": "적 자세 무너뜨림 +6%"
+   },
+   "t4": {
+    "name": "피 냄새",
+    "ev": [
+     {
+      "on": "kill",
+      "buff": {
+       "t": 8,
+       "fx": {
+        "dmg": 0.08
+       }
+      }
+     }
+    ],
+    "txt": "적을 쓰러뜨리면 8초 동안 주는 피해 +8%"
+   }
+  },
+  "ashhunter": {
+   "name": "잿털 사냥꾼",
+   "t2": {
+    "name": "골짜기의 매복",
+    "fx": {
+     "ambush": 0.12
+    },
+    "txt": "알아채지 못한 적에게 주는 피해 +12%"
+   },
+   "t4": {
+    "name": "대장의 사냥법",
+    "fx": {
+     "backstab": 0.15,
+     "stealth": 0.15
+    },
+    "txt": "뒤잡기 · 잠든 적 치명타 피해 +15% · 적이 알아채는 거리 −9%"
+   }
+  },
+  "jailer": {
+   "name": "깊은 곳의 간수",
+   "t2": {
+    "name": "깊은 곳의 인내",
+    "fx": {
+     "low": 0.08
+    },
+    "txt": "체력 25% 아래일 때 피해 +8%"
+   },
+   "t4": {
+    "name": "간수의 처형",
+    "ev": [
+     {
+      "on": "crit",
+      "heal": 0.08
+     }
+    ],
+    "txt": "치명타를 넣으면 체력 8% 회복"
+   }
+  },
+  "noble": {
+   "name": "빈 귀족",
+   "t2": {
+    "name": "결투 예법",
+    "fx": {
+     "riposte": 0.08
+    },
+    "txt": "치명타(뒤잡기 · 반격) 피해 +8%"
+   },
+   "t4": {
+    "name": "귀족의 결투",
+    "ev": [
+     {
+      "on": "parry",
+      "buff": {
+       "t": 5,
+       "fx": {
+        "dmg": 0.1
+       }
+      }
+     }
+    ],
+    "txt": "쳐내면 5초 동안 주는 피해 +10%"
+   }
+  },
+  "frostmage": {
+   "name": "서리 마법사",
+   "t2": {
+    "name": "서리 겹옷",
+    "fx": {
+     "abs_frost": 0.04
+    },
+    "txt": "받는 냉기 피해 −4%p"
+   },
+   "t4": {
+    "name": "냉기 두른 몸",
+    "ev": [
+     {
+      "on": "hurt",
+      "cd": 5,
+      "aura": {
+       "r": 110,
+       "dmg": 12,
+       "el": "frost",
+       "st": {
+        "frost": 45
+       }
+      }
+     }
+    ],
+    "txt": "맞으면 둘레(반경 110) 적에게 냉기 피해 12 · 동상 45 축적 (다시 5초)"
+   }
+  },
+  "spireguard": {
+   "name": "첨탑 호위병",
+   "t2": {
+    "name": "첨탑 수비",
+    "fx": {
+     "guard": 0.06
+    },
+    "txt": "막을 때 스태미나 소모 −6% · 막는 양 +3%p"
+   },
+   "t4": {
+    "name": "서리 방패",
+    "ev": [
+     {
+      "on": "block",
+      "cd": 1.5,
+      "aura": {
+       "r": 0,
+       "st": {
+        "frost": 30
+       }
+      }
+     }
+    ],
+    "txt": "막아 내면 때린 적에게 동상 30 축적"
+   }
+  },
+  "nightpilgrim": {
+   "name": "밤의 순례자",
+   "t2": {
+    "name": "등불 기름",
+    "fx": {
+     "holy": 0.06
+    },
+    "txt": "빛 속성 피해 +6%"
+   },
+   "t4": {
+    "name": "밤길",
+    "fx": {
+     "night": 0.08,
+     "stealth": 0.15
+    },
+    "txt": "밤의 들판에서 피해 +8% · 적이 알아채는 거리 −9%"
+   }
+  },
+  "nightknight": {
+   "name": "밤의 기사",
+   "t2": {
+    "name": "그을린 갑옷",
+    "fx": {
+     "stance": 0.06
+    },
+    "txt": "적 자세 무너뜨림 +6%"
+   },
+   "t4": {
+    "name": "밤을 기다린 칼",
+    "ev": [
+     {
+      "on": "crit",
+      "buff": {
+       "t": 10,
+       "fx": {
+        "holy": 0.12
+       }
+      }
+     }
+    ],
+    "txt": "치명타를 넣으면 10초 동안 빛 속성 피해 +12%"
+   }
+  },
+  "gardener": {
+   "name": "붉은 꽃 정원지기",
+   "t2": {
+    "name": "꽃물 먹은 옷",
+    "fx": {
+     "haz_poison": 0.3,
+     "haz_rot": 0.3
+    },
+    "txt": "독 늪 · 독 장판 피해 −30% · 부패 장판 피해 −30%"
+   },
+   "t4": {
+    "name": "가시 꽃",
+    "ev": [
+     {
+      "on": "hurt",
+      "cd": 3,
+      "aura": {
+       "r": 0,
+       "st": {
+        "rot": 35
+       }
+      }
+     }
+    ],
+    "txt": "맞으면 때린 적에게 부패 35 축적 (다시 3초)"
+   }
+  },
+  "dreamkeeper": {
+   "name": "꿈지기",
+   "t2": {
+    "name": "머리맡의 발걸음",
+    "fx": {
+     "backstab": 0.1
+    },
+    "txt": "뒤잡기 · 잠든 적 치명타 피해 +10%"
+   },
+   "t4": {
+    "name": "자장가",
+    "ev": [
+     {
+      "on": "block",
+      "cd": 5,
+      "aura": {
+       "r": 90,
+       "st": {
+        "sleep": 45
+       }
+      }
+     }
+    ],
+    "txt": "막아 내면 둘레(반경 90) 적에게 수면 45 축적 (다시 5초)"
+   }
+  },
+  "md_seer": {
+   "name": "눈뜬 자의 예복",
+   "t2": {
+    "name": "누런 불의 제자",
+    "fx": {
+     "pray": 0.06
+    },
+    "txt": "기도 위력 +6%"
+   },
+   "t4": {
+    "name": "눈을 뜬 자의 시선",
+    "ev": [
+     {
+      "on": "hurt",
+      "cd": 8,
+      "aura": {
+       "r": 100,
+       "st": {
+        "mad": 35
+       }
+      }
+     }
+    ],
+    "txt": "맞으면 둘레(반경 100) 적에게 광기 35 축적 (다시 8초)"
+   }
+  },
+  "ef_smith": {
+   "name": "주조공",
+   "t2": {
+    "name": "주조소의 불",
+    "fx": {
+     "fire": 0.06
+    },
+    "txt": "불 속성 피해 +6%"
+   },
+   "t4": {
+    "name": "쇳물 위를 걷는 자",
+    "fx": {
+     "haz_fire": 0.5
+    },
+    "txt": "불 · 쇳물 바닥 피해 −50%"
+   }
+  },
+  "rv_keeper": {
+   "name": "성물지기",
+   "t2": {
+    "name": "세 겹 양털",
+    "fx": {
+     "stRegen": 0.08
+    },
+    "txt": "스태미나 회복 속도 +8%"
+   },
+   "t4": {
+    "name": "빙하 밑 성물고",
+    "fx": {
+     "poise": 8,
+     "abs_frost": 0.05
+    },
+    "txt": "강인도 +8 · 받는 냉기 피해 −5%p"
+   }
+  }
+ }
+}
