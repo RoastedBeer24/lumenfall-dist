@@ -279,16 +279,16 @@
    "hp": 1.4
   },
   "ash_boar": {
-   "dmg": 1.211,
+   "dmg": 1.214,
    "hp": 1.378
   },
   "ash_lizard": {
    "hp": 1.073,
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "ashhound": {
    "hp": 1.3,
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "bandit": {
    "hp": 1.058
@@ -306,10 +306,10 @@
    "hp": 0.794
   },
   "beast_brute": {
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "beastman": {
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "boar": {
    "dmg": 1.165
@@ -335,7 +335,7 @@
   },
   "bone_crawler": {
    "hp": 1.3,
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "bone_mother": {
    "dmg": 1.263
@@ -348,7 +348,7 @@
   },
   "carrion": {
    "hp": 1.3,
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "carrion_crow": {
    "hp": 1.232,
@@ -359,7 +359,7 @@
   },
   "chain_wraith": {
    "hp": 1.3,
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "chanter_lord": {
    "dmg": 1.3
@@ -382,7 +382,7 @@
   },
   "den_shaman": {
    "hp": 1.3,
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "den_warden": {
    "dmg": 1.13
@@ -420,7 +420,7 @@
   },
   "ember_bat": {
    "hp": 1.3,
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "ember_drake": {
    "dmg": 1.274
@@ -474,7 +474,7 @@
   },
   "frenzy_cultist": {
    "hp": 1.226,
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "frost_ape": {
    "dmg": 1.3,
@@ -527,13 +527,13 @@
   },
   "great_skelhound": {
    "hp": 1.073,
-   "dmg": 1.211
+   "dmg": 1.214
   },
   "halkyon": {
    "dmg": 1.249
   },
   "hollow_noble": {
-   "dmg": 1.295
+   "dmg": 1.3
   },
   "hound_skel": {
    "hp": 1.285
@@ -557,7 +557,7 @@
    "dmg": 1.3
   },
   "jailer": {
-   "dmg": 1.295
+   "dmg": 1.3
   },
   "jailer_lord": {
    "dmg": 1.3
@@ -572,7 +572,7 @@
    "dmg": 1.248
   },
   "knight_statue": {
-   "dmg": 1.295
+   "dmg": 1.3
   },
   "lake_lurker": {
    "dmg": 1.272
@@ -743,13 +743,13 @@
    "dmg": 1.3
   },
   "royal_hound": {
-   "dmg": 1.295
+   "dmg": 1.3
   },
   "royal_knight": {
    "hp": 1.428
   },
   "royal_puppet": {
-   "dmg": 1.295
+   "dmg": 1.3
   },
   "rv_skaldir": {
    "dmg": 1.15
@@ -994,7 +994,7 @@
   "over:glass": 1.366,
   "over:sunken": 1.109,
   "spire_1": 1.45,
-  "spire_2": 1.256,
+  "spire_2": 1.269,
   "tower_frost": 1.45,
   "well_sunk": 1.104
  }

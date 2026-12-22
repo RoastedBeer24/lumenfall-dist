@@ -152,6 +152,14 @@
 "why": "강도 궁수의 화살",
 "item": "arrow_heavy",
 "n": 2
+},
+{
+"p": 0.08,
+"cat": "gear",
+"why": "당겨 둔 시위 — 강도 궁수가 손목에 감던 것 (bow 2026-12-23)",
+"item": "tl_taut_string",
+"once": true,
+"n": 1
 }
 ],
 "raider": [
@@ -552,6 +560,14 @@
 "why": "잠긴 궁수의 화살",
 "item": "arrow_heavy",
 "n": 2
+},
+{
+"p": 0.06,
+"cat": "gear",
+"why": "살깃 장인의 깃 묶음 — 잠긴 궁수들의 화살 (도르반 상점에도, 세바르트 뒤) (bow 2026-12-23)",
+"item": "tl_fletch_bundle",
+"once": true,
+"n": 1
 }
 ],
 "palace_guard": [
@@ -1217,11 +1233,39 @@
 "once": true
 }
 ],
+"hunter": [
+{
+"item": "tl_ilen_head",
+"n": 1,
+"once": true
+}
+],
 "austern": [
 {
 "item": "stone_anc",
 "n": 1,
 "once": true
+}
+],
+"ashfur_mother": [
+{
+"item": "wick",
+"n": 1,
+"once": false
+}
+],
+"frost_giant": [
+{
+"item": "wick",
+"n": 1,
+"once": false
+}
+],
+"eyeless_mother": [
+{
+"item": "wick",
+"n": 1,
+"once": false
 }
 ]
 }

@@ -128,6 +128,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "hp": 1360,
+   "dmgK": 0.8
   }
  },
  "wolf": {
@@ -453,6 +457,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 0.85,
+   "hp": 3140
   }
  },
  "eel": {
@@ -878,6 +886,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 0.8,
+   "hp": 4210
   }
  },
  "scorpion": {
@@ -1308,6 +1320,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.079,
+   "hp": 4260
   }
  },
  "ashhound": {
@@ -1491,6 +1507,9 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.249
   }
  },
  "pale_stag": {
@@ -1627,6 +1646,48 @@
     },
     "rec": 1.27
    }
+  },
+  "add": [
+   {
+    "id": "cortege",
+    "_note": "장례 행렬 돌진 뒤 종 물결",
+    "min": 280,
+    "max": 800,
+    "w": 2.2,
+    "cd": 8,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "charge",
+      "low": false,
+      "color": "red",
+      "tele": 1.0,
+      "act": 0.8,
+      "dmg": 34,
+      "speed": 640,
+      "turn": 0,
+      "w": 6,
+      "down": true,
+      "col": "#ffe0a0",
+      "el": "holy"
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.3,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 22,
+      "max": 280,
+      "speed": 300,
+      "el": "holy"
+     }
+    ]
+   }
+  ],
+  "def": {
+   "dmgK": 1.249
   }
  },
  "den_warden": {
@@ -1695,6 +1756,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.067,
+   "hp": 3420
   }
  },
  "ashfur_mother": {
@@ -1763,6 +1828,9 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.229
   }
  },
  "jailer_lord": {
@@ -1807,6 +1875,37 @@
     },
     "rec": 1.27
    }
+  },
+  "add": [
+   {
+    "id": "longhook",
+    "_note": "긴 사슬 갈고리: 멀리서 520px 달려들어 붙잡음",
+    "min": 280,
+    "max": 520,
+    "w": 3.0,
+    "cd": 7,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "grab",
+      "color": "red",
+      "tele": 1.0,
+      "act": 0.42,
+      "dmg": 60,
+      "dist": 520,
+      "r": 52,
+      "hold": 1.2,
+      "col": "#9a6ad0",
+      "status": {
+       "eat": 60
+      },
+      "track": 4
+     }
+    ]
+   }
+  ],
+  "def": {
+   "dmgK": 1.229
   }
  },
  "king_shadow": {
@@ -1818,24 +1917,31 @@
      },
      "1": {
       "tele": 0.4
+     },
+     "2": {
+      "tele": 0.75,
+      "dmg": 40
      }
     },
-    "rec": 1.02
+    "rec": 1.4
    },
    "step": {
     "s": {
      "1": {
-      "tele": 0.65
+      "tele": 0.75
      }
-    }
+    },
+    "cd": 5,
+    "rec": 1.3
    },
    "eclipse": {
     "s": {
      "0": {
-      "tele": 0.9
+      "tele": 0.9,
+      "dmg": 20
      }
     },
-    "rec": 1.25
+    "rec": 1.5
    },
    "verdict": {
     "s": {
@@ -1849,15 +1955,18 @@
       "tele": 0.4
      },
      "3": {
-      "tele": 0.75
+      "tele": 0.95,
+      "dmg": 48
      }
     },
-    "rec": 1.18
+    "rec": 1.6,
+    "cd": 6
    },
    "night": {
     "s": {
      "1": {
-      "tele": 0.25
+      "tele": 0.25,
+      "waves": 2
      }
     },
     "rec": 1.53
@@ -1868,7 +1977,7 @@
       "tele": 0.65
      }
     },
-    "rec": 0.97
+    "rec": 1.3
    },
    "lowhigh": {
     "s": {
@@ -1876,8 +1985,35 @@
       "tele": 0.65
      }
     },
-    "rec": 1.27
+    "rec": 1.4
+   },
+   "wave": {
+    "rec": 1.4,
+    "s": {
+     "1": {
+      "n": 3,
+      "dmg": 14,
+      "track": 2
+     }
+    }
+   },
+   "mirror": {
+    "w": 0.8,
+    "cd": 22,
+    "s": {
+     "0": {
+      "n": 1,
+      "max": 1
+     }
+    }
+   },
+   "royal": {
+    "rec": 1.6
    }
+  },
+  "def": {
+   "dmgK": 1.118,
+   "hp": 5400
   }
  },
  "inv_ivren": {
@@ -2081,7 +2217,52 @@
     },
     "rec": 1.26
    }
-  }
+  },
+  "add": [
+   {
+    "id": "shatterfall",
+    "_note": "떨어져 박살: 뛰어 내려찍고 유리 조각 10발",
+    "min": 280,
+    "max": 650,
+    "w": 1.5,
+    "cd": 12,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "leap",
+      "color": "red",
+      "tele": 1.1,
+      "act": 0.14,
+      "dmg": 34,
+      "down": true,
+      "r": 120,
+      "maxDist": 600,
+      "h": 130,
+      "el": "star"
+     },
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.35,
+      "act": 0.1,
+      "n": 10,
+      "spread": 5.6549,
+      "speed": 340,
+      "dmg": 10,
+      "track": 0,
+      "arrow": false,
+      "home": 0,
+      "pcol": "#bfe8ff",
+      "life": 1.8,
+      "size": 8,
+      "el": "star",
+      "st": {
+       "bleed": 10
+      }
+     }
+    ]
+   }
+  ]
  },
  "spear_soldier": {
   "atk": {
@@ -2986,7 +3167,55 @@
     },
     "rec": 1.05
    }
-  }
+  },
+  "add": [
+   {
+    "id": "swoop",
+    "_note": "원래 swoop 를 바꿔 끼움: 멀 때만 · 자주 · 끝까지 닿게(act 0.5→0.75 = 320→480px) + 닿은 자리에서 독 포자 6발",
+    "min": 280,
+    "max": 560,
+    "w": 2.4,
+    "cd": 5,
+    "rec": 1.4,
+    "steps": [
+     {
+      "kind": "charge",
+      "low": true,
+      "color": "red",
+      "tele": 0.85,
+      "act": 0.75,
+      "dmg": 30,
+      "speed": 640,
+      "turn": 0,
+      "w": 0,
+      "down": true,
+      "col": "#d8a8f8",
+      "st": {
+       "poison": 30
+      }
+     },
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.3,
+      "act": 0.1,
+      "n": 6,
+      "spread": 5.236,
+      "speed": 260,
+      "dmg": 10,
+      "track": 0,
+      "arrow": false,
+      "home": 0,
+      "pcol": "#d8a8f8",
+      "life": 1.6,
+      "size": 8,
+      "st": {
+       "poison": 30
+      }
+     }
+    ]
+   }
+  ]
  },
  "elder_witch": {
   "atk": {
@@ -3082,6 +3311,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "hp": 2550,
+   "dmgK": 1.08
   }
  },
  "beetle_lord": {
@@ -3285,6 +3518,9 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.256
   }
  },
  "ember_drake": {
@@ -3370,6 +3606,9 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.256
   }
  },
  "brute_chief": {
@@ -3398,6 +3637,9 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.256
   }
  },
  "pale_beast": {
@@ -3434,6 +3676,10 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "hp": 2720,
+   "dmgK": 1.08
   }
  },
  "frost_wyrm": {
@@ -3470,6 +3716,9 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.256
   }
  },
  "knight_captain": {
@@ -3525,6 +3774,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.044,
+   "hp": 4320
   }
  },
  "throne_statue": {
@@ -3537,6 +3790,10 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "hp": 4420,
+   "dmgK": 0.999
   }
  },
  "puppeteer": {
@@ -3560,6 +3817,9 @@
     },
     "rec": 1.05
    }
+  },
+  "def": {
+   "dmgK": 1.229
   }
  },
  "fr_apprentice": {
@@ -3747,6 +4007,9 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.44
   }
  },
  "exiled_magus": {
@@ -3765,6 +4028,9 @@
    "copies": {
     "rec": 0.65
    }
+  },
+  "def": {
+   "dmgK": 1.41
   }
  },
  "lake_lurker": {
@@ -3793,6 +4059,9 @@
     },
     "rec": 1.15
    }
+  },
+  "def": {
+   "dmgK": 1.41
   }
  },
  "storm_wraith": {
@@ -3824,6 +4093,9 @@
     },
     "rec": 1.15
    }
+  },
+  "def": {
+   "dmgK": 1.373
   }
  },
  "frost_beast": {
@@ -3879,6 +4151,10 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.199,
+   "hp": 5580
   }
  },
  "crypt_frost": {
@@ -3918,6 +4194,60 @@
     },
     "rec": 1.27
    }
+  },
+  "add": [
+   {
+    "id": "frostdash",
+    "_note": "서리 발도 돌진: 멀리서 곧게 달려와 지나치며 베고, 돌아서 한 번 더",
+    "min": 280,
+    "max": 700,
+    "w": 2.4,
+    "cd": 8,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "charge",
+      "low": false,
+      "color": "red",
+      "tele": 1.0,
+      "act": 0.6,
+      "dmg": 38,
+      "speed": 760,
+      "turn": 0,
+      "w": 5,
+      "down": false,
+      "col": "#bfe8ff",
+      "el": "frost",
+      "st": {
+       "frost": 24
+      }
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.8,
+      "act": 0.14,
+      "dmg": 34,
+      "down": false,
+      "low": false,
+      "track": 3.0,
+      "lunge": 140,
+      "half": 1.0,
+      "r": 150,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "el": "frost",
+      "st": {
+       "frost": 20
+      }
+     }
+    ]
+   }
+  ],
+  "def": {
+   "dmgK": 1.38
   }
  },
  "ice_golem": {
@@ -3929,7 +4259,67 @@
      }
     },
     "rec": 1.26
+   },
+   "stomp": {
+    "_note": "balance: 물결 3번 피해 34→30",
+    "s": {
+     "0": {
+      "dmg": 30
+     }
+    }
    }
+  },
+  "add": [
+   {
+    "id": "avalanche",
+    "_note": "눈사태 낙하: 멀리서 뛰어 내려찍고 냉기 물결",
+    "min": 280,
+    "max": 620,
+    "w": 2.2,
+    "cd": 9,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "leap",
+      "color": "red",
+      "tele": 1.15,
+      "act": 0.14,
+      "dmg": 50,
+      "down": true,
+      "r": 130,
+      "maxDist": 580,
+      "h": 120,
+      "el": "frost",
+      "st": {
+       "frost": 28
+      }
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.3,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 24,
+      "max": 360,
+      "speed": 320,
+      "el": "frost",
+      "st": {
+       "frost": 20
+      }
+     }
+    ]
+   }
+  ],
+  "def": {
+   "hp": 5000,
+   "res": {
+    "phys": 0.8,
+    "frost": 0.1,
+    "fire": 1.4
+   },
+   "dmgK": 1.38
   }
  },
  "watch_captain": {
@@ -3971,6 +4361,9 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.41
   }
  },
  "spire_gate": {
@@ -3999,6 +4392,10 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.224,
+   "hp": 5940
   }
  },
  "veris": {
@@ -4049,6 +4446,9 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.47
   }
  },
  "isolt": {
@@ -4125,6 +4525,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.317,
+   "hp": 4590
   }
  },
  "iver": {
@@ -4161,6 +4565,9 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.55
   }
  },
  "nt_pilgrim": {
@@ -4414,6 +4821,9 @@
     },
     "rec": 1.15
    }
+  },
+  "def": {
+   "dmgK": 1.55
   }
  },
  "nt_bone_lead": {
@@ -4434,6 +4844,9 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.55
   }
  },
  "nt_leech_mother": {
@@ -4462,6 +4875,9 @@
     },
     "rec": 0.95
    }
+  },
+  "def": {
+   "dmgK": 1.55
   }
  },
  "silent_abbot": {
@@ -4493,6 +4909,9 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.55
   }
  },
  "chanter_lord": {
@@ -4508,6 +4927,9 @@
     },
     "rec": 1.1
    }
+  },
+  "def": {
+   "dmgK": 1.55
   }
  },
  "eyeless_mother": {
@@ -4547,6 +4969,9 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.55
   }
  },
  "noeline": {
@@ -4622,6 +5047,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.088,
+   "hp": 7060
   }
  },
  "rite_binder": {
@@ -4812,6 +5241,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.02,
+   "hp": 8450
   }
  },
  "first_awakened": {
@@ -4860,6 +5293,10 @@
     },
     "rec": 1.27
    }
+  },
+  "def": {
+   "dmgK": 1.575,
+   "hp": 8100
   }
  },
  "lost_shard": {
@@ -4899,6 +5336,10 @@
     },
     "rec": 1.73
    }
+  },
+  "def": {
+   "dmgK": 1.62,
+   "hp": 13600
   }
  },
  "_timing": {
@@ -4954,5 +5395,64 @@
    "grab",
    "charge"
   ]
+ },
+ "lull_abbess": {
+  "add": [
+   {
+    "id": "sleepwalk",
+    "_note": "잠결 걸음: 옆으로 순간이동 뒤 잠 쌓는 휘두르기",
+    "min": 280,
+    "max": 800,
+    "w": 2.8,
+    "cd": 7,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.55,
+      "act": 0.25,
+      "dist": 110,
+      "behind": false
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.8,
+      "act": 0.14,
+      "dmg": 40,
+      "down": false,
+      "low": false,
+      "track": 3.5,
+      "lunge": 120,
+      "half": 1.0,
+      "r": 125,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "st": {
+       "sleep": 30
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "md_prophet": {
+  "def": {
+   "dmgK": 0.92
+  }
+ },
+ "ef_forgemaster": {
+  "def": {
+   "dmgK": 0.786,
+   "hp": 4230
+  }
+ },
+ "rv_skaldir": {
+  "def": {
+   "dmgK": 0.915
+  }
  }
 }
