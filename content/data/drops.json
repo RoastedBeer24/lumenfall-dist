@@ -811,7 +811,7 @@
 "p": 0.1,
 "cat": "stone",
 "why": "왕의 마지막 근위병",
-"item": "stone3",
+"item": "stone5",
 "n": 1
 }
 ],
@@ -937,7 +937,7 @@
 "p": 0.08,
 "cat": "stone",
 "why": "골렘",
-"item": "stone3",
+"item": "stone4",
 "n": 1
 }
 ],
@@ -990,10 +990,10 @@
 "n": 1
 },
 {
-"p": 0.04,
+"p": 0.05,
 "cat": "stone",
 "why": "기사",
-"item": "stone3",
+"item": "stone4",
 "n": 1
 }
 ],
@@ -1002,7 +1002,7 @@
 "p": 0.4,
 "cat": "stone",
 "why": "첨탑 파수 석상(둘뿐)",
-"item": "stone3",
+"item": "stone5",
 "n": 1
 }
 ],
@@ -1089,10 +1089,10 @@
 ],
 "fallen_knight": [
 {
-"p": 0.08,
+"p": 0.1,
 "cat": "stone",
 "why": "빛 먹은 기사",
-"item": "stone3",
+"item": "stone5",
 "n": 1
 }
 ],
@@ -1119,7 +1119,7 @@
 "p": 0.5,
 "cat": "stone",
 "why": "빛 결정 거상(둘뿐)",
-"item": "stone3",
+"item": "stone5",
 "n": 1
 }
 ],
@@ -1213,6 +1213,13 @@
 "inv_selia": [
 {
 "item": "thr_red",
+"n": 1,
+"once": true
+}
+],
+"austern": [
+{
+"item": "stone_anc",
 "n": 1,
 "once": true
 }
