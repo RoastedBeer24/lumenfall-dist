@@ -1,0 +1,42 @@
+{
+ "_note": "떠도는 세계 사건 (wevents 2026-12-23, game/world/wevents.gd). groups = 길을 오가는 무리(행렬 · 상인 수레 · 밤 행렬 · 비 오는 밤 기사): path 를 T 초에 한 번 오가며(왕복, 끝마다 dwell 초 쉼) 자리는 하루 시계(S.tod × 1080초)로 셈 — 멀리 있을 때는 몸 없이 셈만. T 는 1080 을 나누어떨어지게. members = [종류, 앞뒤(+앞), 옆(+오른쪽), 덧붙일 opts]. when = 조건(night · day · wx:wet · Cond 글). loot = 지킴이가 다 쓰러지면 수레 상자 [아이템, 수], pick = 그중 하나 더. ambush = 길 위 자리(0..1)에서 한 번 덮치는 무리. hunters = 붉은 망령 사냥꾼(구역 · 조건 · 확률). travellers = 다친 나그네 자리(쉴 때마다 돌아가며). npcs = 도감 NPC 이름(tools/codex_build.py).",
+ "groups": [
+  {"id": "car_order", "name": "잿빛 기사단 보급 행렬", "region": "plain", "place": "숲 어귀 길", "wagon": "order", "T": 216, "dwell": 0, "faction": "order",
+   "path": [[10500, 12350], [11200, 11900], [11750, 11680], [12200, 11250], [12300, 10700], [13500, 10900], [14800, 10700], [15500, 10560]],
+   "members": [["knight", 120, 0], ["shield_soldier", 40, -70], ["shield_soldier", 40, 70], ["spear_soldier", -120, -50], ["archer", -150, 40]],
+   "loot": [["stone1", 3], ["stone2", 1], ["lumen_dust", 2]], "pick": [["shard_s", 1], ["oil", 3], ["arrow_heavy", 10], ["pot_fire", 2]],
+   "ambush": {"at": 0.62, "kinds": ["bandit", "bandit", "bandit_archer"], "faction": "outlaw"}},
+  {"id": "car_crown", "name": "왕가 호송 행렬", "region": "high", "place": "고지 북쪽 길", "wagon": "crown", "T": 270, "dwell": 0, "faction": "crown",
+   "path": [[15350, 4700], [15100, 3300], [15000, 2000], [15000, 400], [14700, -600], [15000, -2200]],
+   "members": [["guard", 120, 0], ["guard", -130, 0], ["royal_xbow", 30, -80], ["royal_xbow", 30, 80]],
+   "loot": [["stone3", 2], ["stone2", 2], ["lumen_dust", 3]], "pick": [["shard_l", 1], ["pot_storm", 3], ["oil_frost", 2], ["arrow_storm", 10]],
+   "ambush": {"at": 0.35, "kinds": ["wolf", "wolf", "wolf"], "faction": "beast"}},
+  {"id": "car_sun", "name": "태양 사제단 순례 수레", "region": "glass", "place": "유리 사막 남쪽 길", "wagon": "sun", "T": 270, "dwell": 0, "faction": "sun",
+   "path": [[23500, 9800], [23300, 10800], [22950, 11800], [21600, 12010], [23800, 12700], [25000, 12400]],
+   "members": [["sunpriest", -120, 0], ["dune_spear", 120, -40], ["dune_spear", 120, 40], ["sun_archer", -60, -90], ["sun_archer", -60, 90]],
+   "loot": [["stone3", 3], ["stone4", 1], ["lumen_dust", 4]], "pick": [["shard_l", 1], ["oil_blood", 2], ["arrow_star", 10], ["pot_holy", 3]],
+   "ambush": {"at": 0.5, "kinds": ["raider", "raider", "raider"], "faction": "outlaw"}},
+  {"id": "cart_torben", "name": "떠돌이 상인 토르벤", "region": "plain", "place": "부서진 이정표 길", "wagon": "cart", "T": 216, "dwell": 40, "shop": "ev_cart", "npc": "reedman",
+   "path": [[10400, 13300], [11600, 13700], [12500, 13860]], "members": []},
+  {"id": "proc_night", "name": "꺼진 등불 행렬", "region": "lake", "place": "가라앉은 마을 서쪽 길 (밤에만)", "wagon": "", "T": 360, "dwell": 0, "faction": "spirit", "when": "night", "tint": "ghost",
+   "path": [[6900, 12150], [5600, 12500], [4650, 13000], [3600, 13700], [2600, 14150]],
+   "members": [["ev_proc_lead", 60, 0], ["ev_proc_pilgrim", 150, -40], ["ev_proc_pilgrim", 150, 40], ["ev_proc_monk", -50, -45], ["ev_proc_monk", -50, 45], ["ev_proc_monk", -140, 0]],
+   "speedK": 0.9},
+  {"id": "rain_halder", "name": "비 오는 밤의 기사", "region": "hill", "place": "언덕 오름길 (비 오는 밤에만)", "wagon": "", "T": 216, "dwell": 30, "faction": "order", "when": ["night", "wx:rain"], "tint": "storm",
+   "path": [[5900, 7300], [5500, 6400], [5000, 5300]],
+   "members": [["ev_rain_halder", 0, 0]]}
+ ],
+ "hunters": [
+  {"id": "ev_hn_corvin", "region": "forest", "x": 14200, "y": 11300, "r": 1300, "when": "lamp:l_east", "chance": 0.35},
+  {"id": "ev_hn_vessa", "region": "sunken", "x": -2500, "y": 12000, "r": 1600, "when": "lamp:l_sunk_e", "chance": 0.35},
+  {"id": "ev_hn_ludrec", "region": "ashvale", "x": 14000, "y": -1800, "r": 1600, "when": "lamp:l_vale_s", "chance": 0.35}
+ ],
+ "travellers": [
+  {"id": "tv_a", "x": 8300, "y": 12400, "region": "plain", "beasts": ["wolf", "wolf"], "give": [["lumen_dust", 2], ["stone1", 2], ["bread", 2]]},
+  {"id": "tv_b", "x": 13000, "y": 10980, "region": "forest", "beasts": ["wolf", "wolf"], "give": [["lumen_dust", 2], ["stone2", 1], ["herb_clear", 2]]},
+  {"id": "tv_c", "x": 5300, "y": 5900, "region": "hill", "beasts": ["wolf", "boar"], "give": [["lumen_dust", 3], ["stone2", 2], ["moss_cure", 2]]},
+  {"id": "tv_d", "x": 15150, "y": 1200, "region": "high", "beasts": ["wolf", "wolf", "wolf"], "give": [["lumen_dust", 3], ["stone3", 1], ["cure_rot", 2]]}
+ ],
+ "traveller_name": "에밀",
+ "npcs": {"ev_cart": {"name": "토르벤", "place": "부서진 이정표 길 (떠돌이 상인)", "reg": "plain", "art": "reedman"}}
+}

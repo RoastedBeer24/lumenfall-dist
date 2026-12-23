@@ -1231,6 +1231,46 @@
 "item": "thr_red",
 "n": 1,
 "once": true
+},
+{
+"item": "pvp_token",
+"n": 1,
+"once": false
+}
+],
+"inv_ivren": [
+{
+"item": "pvp_token",
+"n": 1,
+"once": false
+}
+],
+"inv_drago": [
+{
+"item": "pvp_token",
+"n": 1,
+"once": false
+}
+],
+"inv_marka": [
+{
+"item": "pvp_token",
+"n": 1,
+"once": false
+}
+],
+"nq_delphin_foe": [
+{
+"item": "pvp_token",
+"n": 1,
+"once": false
+}
+],
+"barten": [
+{
+"item": "tal_pouch_barten",
+"n": 1,
+"once": true
 }
 ],
 "hunter": [

@@ -411,7 +411,8 @@
       "tele": 0.65
      }
     },
-    "rec": 1.08
+    "rec": 1.08,
+    "upTo": 1
    },
    "delay": {
     "s": {
@@ -459,9 +460,96 @@
    }
   },
   "def": {
-   "dmgK": 0.85,
-   "hp": 3140
-  }
+   "dmgK": 0.952,
+   "hp": 2450,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 750,
+    "aura": "#ffd890"
+   }
+  },
+  "add": [
+   {
+    "id": "combo2",
+    "min": 0,
+    "max": 180,
+    "w": 3,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 32,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 136,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "el": "holy"
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.48,
+      "act": 0.13,
+      "dmg": 32,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 136,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "el": "holy"
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.85,
+      "act": 0.13,
+      "dmg": 40,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 340,
+      "half": 1.3,
+      "r": 146,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "el": "holy"
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.6,
+      "act": 0.22,
+      "dmg": 36,
+      "track": 3.0,
+      "dist": 320,
+      "len": 140,
+      "w": 26,
+      "el": "holy"
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 combo (+1타)"
+   }
+  ]
  },
  "eel": {
   "atk": {
@@ -690,7 +778,8 @@
    "suck": {
     "s": {
      "0": {
-      "tele": 0.9
+      "tele": 0.9,
+      "dmg": 44
      }
     },
     "rec": 1.25
@@ -698,7 +787,8 @@
    "sweep": {
     "s": {
      "0": {
-      "tele": 0.8
+      "tele": 0.8,
+      "dmg": 30
      }
     },
     "rec": 0.96
@@ -706,11 +796,82 @@
    "lowhigh": {
     "s": {
      "0": {
-      "tele": 0.8
+      "tele": 0.8,
+      "dmg": 30
+     },
+     "1": {
+      "dmg": 40
      }
     },
     "rec": 1.26
+   },
+   "slam": {
+    "w": 1.8
+   },
+   "pool": {
+    "s": {
+     "0": {
+      "dmg": 10
+     }
+    }
+   },
+   "flop": {
+    "s": {
+     "0": {
+      "dmg": 46
+     }
+    }
    }
+  },
+  "add": [
+   {
+    "id": "crush",
+    "_note": "bal7: 내려찍고 피 물결",
+    "min": 0,
+    "max": 200,
+    "w": 2.5,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.85,
+      "act": 0.13,
+      "dmg": 34,
+      "down": true,
+      "low": false,
+      "track": 4.0,
+      "lunge": 150,
+      "half": 0.9,
+      "r": 150,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "st": {
+       "bleed": 30
+      }
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.3,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 24,
+      "max": 300,
+      "speed": 300,
+      "st": {
+       "rot": 20
+      }
+     }
+    ]
+   }
+  ],
+  "def": {
+   "dmgK": 1.2,
+   "hp": 2880
   }
  },
  "root_spider": {
@@ -761,12 +922,14 @@
  "moravel": {
   "atk": {
    "away": {
-    "rec": 0.65
+    "rec": 0.65,
+    "w": 1.2
    },
    "staff": {
     "s": {
      "0": {
-      "tele": 0.65
+      "tele": 0.65,
+      "dmg": 30
      }
     },
     "rec": 0.95
@@ -774,7 +937,8 @@
    "sweep": {
     "s": {
      "0": {
-      "tele": 0.65
+      "tele": 0.65,
+      "dmg": 26
      }
     },
     "rec": 0.97
@@ -782,11 +946,117 @@
    "lowhigh": {
     "s": {
      "0": {
-      "tele": 0.65
+      "tele": 0.65,
+      "dmg": 26
+     },
+     "1": {
+      "dmg": 36
      }
     },
     "rec": 1.27
+   },
+   "bolts": {
+    "s": {
+     "0": {
+      "dmg": 20
+     }
+    }
+   },
+   "beam": {
+    "s": {
+     "0": {
+      "dmg": 10
+     }
+    }
    }
+  },
+  "add": [
+   {
+    "id": "eelstep",
+    "_note": "bal7: 물러나며 썩은 탄",
+    "min": 0,
+    "max": 240,
+    "w": 2,
+    "cd": 5,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.3,
+      "act": 0.25,
+      "dist": 260,
+      "behind": false
+     },
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.6,
+      "act": 0.1,
+      "n": 5,
+      "spread": 0.6,
+      "speed": 400,
+      "dmg": 20,
+      "track": 3,
+      "arrow": false,
+      "home": 0.6,
+      "pcol": "#a8c070",
+      "life": 2.2,
+      "size": 8,
+      "st": {
+       "poison": 18
+      }
+     }
+    ]
+   },
+   {
+    "id": "staffcombo",
+    "_note": "bal7: 지팡이 두 번 휘둘러 밀어냄",
+    "min": 0,
+    "max": 150,
+    "w": 2,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.8,
+      "act": 0.13,
+      "dmg": 30,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 220,
+      "half": 1.15,
+      "r": 120,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.55,
+      "act": 0.13,
+      "dmg": 34,
+      "down": true,
+      "low": false,
+      "track": 3.5,
+      "lunge": 240,
+      "half": 1.2,
+      "r": 125,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     }
+    ]
+   }
+  ],
+  "def": {
+   "dmgK": 1.1,
+   "hp": 2480
   }
  },
  "garmut": {
@@ -854,7 +1124,8 @@
       "tele": 0.65
      }
     },
-    "rec": 1.08
+    "rec": 1.08,
+    "upTo": 1
    },
    "delay": {
     "s": {
@@ -888,9 +1159,89 @@
    }
   },
   "def": {
-   "dmgK": 0.8,
-   "hp": 4210
-  }
+   "dmgK": 0.84,
+   "hp": 3580,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 750,
+    "aura": "#8ad0e8"
+   }
+  },
+  "add": [
+   {
+    "id": "thrusts2",
+    "min": 0,
+    "max": 260,
+    "w": 3,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.65,
+      "act": 0.22,
+      "dmg": 30,
+      "track": 3.5,
+      "dist": 220,
+      "len": 160,
+      "w": 22,
+      "el": "frost"
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.42,
+      "act": 0.22,
+      "dmg": 30,
+      "track": 3.5,
+      "dist": 200,
+      "len": 160,
+      "w": 22,
+      "el": "frost"
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.7,
+      "act": 0.22,
+      "dmg": 40,
+      "track": 3.5,
+      "dist": 360,
+      "len": 170,
+      "w": 26,
+      "st": {
+       "frost": 36
+      },
+      "el": "frost"
+     },
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.9,
+      "dmg": 28,
+      "n": 5,
+      "gap": 70,
+      "r": 46,
+      "delay": 0.07,
+      "track": 3,
+      "col": "#8ad0e8",
+      "down": false,
+      "rows": 1,
+      "fan": 0.5,
+      "el": "frost",
+      "status": {
+       "frost": 20
+      }
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 thrusts (+1타)"
+   }
+  ]
  },
  "scorpion": {
   "atk": {
@@ -1249,10 +1600,11 @@
       "tele": 0.9
      }
     },
-    "rec": 0.95
+    "rec": 1.3
    },
    "drift": {
-    "rec": 0.65
+    "rec": 0.65,
+    "w": 0.8
    },
    "align": {
     "s": {
@@ -1261,6 +1613,15 @@
      }
     },
     "rec": 1.25
+   },
+   "beam": {
+    "rec": 1.4
+   },
+   "comets": {
+    "rec": 1.3
+   },
+   "slam": {
+    "rec": 1.5
    }
   }
  },
@@ -1272,7 +1633,8 @@
       "tele": 0.65
      }
     },
-    "rec": 0.95
+    "rec": 0.95,
+    "upTo": 1
    },
    "blade": {
     "s": {
@@ -1322,9 +1684,95 @@
    }
   },
   "def": {
-   "dmgK": 1.079,
-   "hp": 4260
-  }
+   "dmgK": 1.025,
+   "hp": 4050,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 750,
+    "aura": "#c8d8ff"
+   }
+  },
+  "add": [
+   {
+    "id": "staff2",
+    "min": 0,
+    "max": 170,
+    "w": 2.5,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 28,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 140,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "el": "star"
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.42,
+      "act": 0.13,
+      "dmg": 28,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 140,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "el": "star"
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.3,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 24,
+      "max": 300,
+      "speed": 300,
+      "el": "star"
+     },
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.55,
+      "act": 0.1,
+      "n": 4,
+      "spread": 1.2,
+      "speed": 300,
+      "dmg": 18,
+      "track": 4,
+      "arrow": false,
+      "home": 1.0,
+      "pcol": "#c8d8ff",
+      "life": 2.0,
+      "size": 8,
+      "el": "star"
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 staff (+1타)"
+   }
+  ]
  },
  "ashhound": {
   "atk": {
@@ -1628,7 +2076,8 @@
       "tele": 0.65
      }
     },
-    "rec": 1.08
+    "rec": 1.08,
+    "upTo": 1
    },
    "dirge": {
     "s": {
@@ -1684,10 +2133,89 @@
       "el": "holy"
      }
     ]
+   },
+   {
+    "id": "toll2",
+    "min": 0,
+    "max": 200,
+    "w": 3,
+    "rec": 1.25,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 30,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 130,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "el": "holy"
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.35,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 22,
+      "max": 260,
+      "speed": 300,
+      "el": "holy"
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.6,
+      "act": 0.13,
+      "dmg": 34,
+      "down": false,
+      "low": false,
+      "track": 4.0,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 135,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "el": "holy"
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.55,
+      "act": 0.1,
+      "waves": 2,
+      "gap": 0.55,
+      "dmg": 24,
+      "max": 300,
+      "speed": 300,
+      "el": "holy"
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 toll (+2타)"
    }
   ],
   "def": {
-   "dmgK": 1.249
+   "dmgK": 1.249,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 300,
+    "push": 700,
+    "aura": "#ffe0a0"
+   }
   }
  },
  "den_warden": {
@@ -1923,7 +2451,8 @@
       "dmg": 40
      }
     },
-    "rec": 1.4
+    "rec": 1.4,
+    "upTo": 1
    },
    "step": {
     "s": {
@@ -2013,8 +2542,102 @@
   },
   "def": {
    "dmgK": 1.118,
-   "hp": 5400
-  }
+   "hp": 5400,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 340,
+    "push": 800,
+    "aura": "#9a6ad0"
+   }
+  },
+  "add": [
+   {
+    "id": "combo2",
+    "min": 0,
+    "max": 200,
+    "w": 3,
+    "rec": 1.45,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 36,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 160,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "st": {
+       "eat": 18
+      }
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.4,
+      "act": 0.13,
+      "dmg": 36,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 160,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "st": {
+       "eat": 18
+      }
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.75,
+      "act": 0.22,
+      "dmg": 40,
+      "track": 3.5,
+      "dist": 360,
+      "len": 160,
+      "w": 26,
+      "st": {
+       "eat": 24
+      }
+     },
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.55,
+      "act": 0.1,
+      "n": 3,
+      "spread": 0.9,
+      "speed": 480,
+      "dmg": 14,
+      "track": 2,
+      "arrow": false,
+      "home": 0,
+      "pcol": "#9a6ad0",
+      "life": 2.2,
+      "size": 8,
+      "st": {
+       "eat": 14
+      }
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 combo (+1타)"
+   }
+  ]
  },
  "inv_ivren": {
   "atk": {
@@ -3222,14 +3845,106 @@
    "roots": {
     "s": {
      "0": {
-      "tele": 0.9
+      "tele": 0.9,
+      "dmg": 30
      }
     },
     "rec": 1.05
    },
    "away": {
-    "rec": 0.65
+    "rec": 0.65,
+    "w": 1
+   },
+   "curse": {
+    "s": {
+     "0": {
+      "dmg": 22
+     }
+    }
+   },
+   "bile": {
+    "s": {
+     "0": {
+      "dmg": 10
+     }
+    }
+   },
+   "ripple": {
+    "s": {
+     "0": {
+      "dmg": 24
+     }
+    }
    }
+  },
+  "add": [
+   {
+    "id": "hexstep",
+    "_note": "bal7: 물러나며 저주 — 순간이동 뒤 바로 독 저주 탄",
+    "min": 0,
+    "max": 260,
+    "w": 2,
+    "cd": 5,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.3,
+      "act": 0.25,
+      "dist": 240,
+      "behind": false
+     },
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.6,
+      "act": 0.1,
+      "n": 5,
+      "spread": 0.8,
+      "speed": 380,
+      "dmg": 20,
+      "track": 3,
+      "arrow": false,
+      "home": 0.6,
+      "pcol": "#9ad070",
+      "life": 2.2,
+      "size": 8,
+      "st": {
+       "poison": 30
+      }
+     }
+    ]
+   },
+   {
+    "id": "thornring",
+    "_note": "bal7: 붙으면 가시 고리 물결 두 번",
+    "min": 0,
+    "max": 170,
+    "w": 2.2,
+    "cd": 4,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.85,
+      "act": 0.1,
+      "waves": 2,
+      "gap": 0.45,
+      "dmg": 26,
+      "max": 260,
+      "speed": 320,
+      "st": {
+       "poison": 20
+      }
+     }
+    ]
+   }
+  ],
+  "def": {
+   "dmgK": 1.32,
+   "hp": 2300
   }
  },
  "crab_tyrant": {
@@ -3350,6 +4065,10 @@
     },
     "rec": 1.26
    }
+  },
+  "def": {
+   "dmgK": 1.242,
+   "hp": 3350
   }
  },
  "mirage_knight": {
@@ -3648,6 +4367,9 @@
     "s": {
      "0": {
       "tele": 0.65
+     },
+     "1": {
+      "tele": 0.5
      }
     },
     "rec": 1.05
@@ -3678,8 +4400,8 @@
    }
   },
   "def": {
-   "hp": 2720,
-   "dmgK": 1.08
+   "hp": 2390,
+   "dmgK": 0.95
   }
  },
  "frost_wyrm": {
@@ -3695,7 +4417,8 @@
    "tail": {
     "s": {
      "0": {
-      "tele": 0.8
+      "tele": 0.8,
+      "dmg": 40
      }
     },
     "rec": 1.0
@@ -3715,10 +4438,82 @@
      }
     },
     "rec": 1.26
+   },
+   "breath": {
+    "s": {
+     "0": {
+      "dmg": 18
+     }
+    }
+   },
+   "dive": {
+    "rec": 1.2
    }
   },
+  "add": [
+   {
+    "id": "rend",
+    "_note": "bal7: 물고 또 물고 서리 숨 고리",
+    "min": 0,
+    "max": 220,
+    "w": 2.5,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.8,
+      "act": 0.13,
+      "dmg": 40,
+      "down": false,
+      "low": false,
+      "track": 4.0,
+      "lunge": 260,
+      "half": 0.7,
+      "r": 170,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.55,
+      "act": 0.13,
+      "dmg": 40,
+      "down": false,
+      "low": false,
+      "track": 3.5,
+      "lunge": 220,
+      "half": 0.7,
+      "r": 170,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.35,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 30,
+      "max": 300,
+      "speed": 320,
+      "el": "frost",
+      "st": {
+       "frost": 25
+      }
+     }
+    ]
+   }
+  ],
   "def": {
-   "dmgK": 1.256
+   "dmgK": 1.381,
+   "hp": 4750
   }
  },
  "knight_captain": {
@@ -3732,7 +4527,8 @@
       "tele": 0.4
      }
     },
-    "rec": 1.0
+    "rec": 1.0,
+    "upTo": 1
    },
    "holy": {
     "s": {
@@ -3777,8 +4573,91 @@
   },
   "def": {
    "dmgK": 1.044,
-   "hp": 4320
-  }
+   "hp": 4320,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 750,
+    "aura": "#ffe8b0"
+   }
+  },
+  "add": [
+   {
+    "min": 0,
+    "max": 180,
+    "w": 3,
+    "rec": 1.2,
+    "id": "combo2",
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 34,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 140,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.4,
+      "act": 0.13,
+      "dmg": 34,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 140,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.5,
+      "act": 0.22,
+      "dmg": 40,
+      "track": 3.5,
+      "dist": 300,
+      "len": 118,
+      "w": 22
+     },
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.9,
+      "dmg": 28,
+      "n": 6,
+      "gap": 70,
+      "r": 46,
+      "delay": 0.07,
+      "track": 3,
+      "col": "#fff1b8",
+      "down": false,
+      "rows": 1,
+      "fan": 0.5,
+      "el": "holy"
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 combo (+1타)"
+   }
+  ]
  },
  "throne_statue": {
   "atk": {
@@ -3801,23 +4680,138 @@
    "pull": {
     "s": {
      "0": {
-      "tele": 0.9
+      "tele": 0.9,
+      "dmg": 52
      }
     },
     "rec": 1.05
    },
    "away": {
-    "rec": 0.65
+    "rec": 0.65,
+    "w": 1
    },
    "web": {
     "s": {
      "0": {
-      "tele": 0.9
+      "tele": 0.9,
+      "dmg": 28
      }
     },
     "rec": 1.05
+   },
+   "threads": {
+    "s": {
+     "0": {
+      "dmg": 24
+     }
+    }
+   },
+   "ripple": {
+    "s": {
+     "0": {
+      "dmg": 26
+     }
+    }
    }
   },
+  "add": [
+   {
+    "id": "veilstep",
+    "_note": "bal7: 물러나며 실 탄",
+    "min": 0,
+    "max": 240,
+    "w": 2,
+    "cd": 5,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.3,
+      "act": 0.25,
+      "dist": 240,
+      "behind": false
+     },
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.6,
+      "act": 0.1,
+      "n": 6,
+      "spread": 0.7,
+      "speed": 500,
+      "dmg": 24,
+      "track": 3,
+      "arrow": false,
+      "home": 0,
+      "pcol": "#ffd890",
+      "life": 2.2,
+      "size": 8
+     }
+    ]
+   },
+   {
+    "id": "wirecut",
+    "_note": "bal7: 실 칼날 세 번",
+    "min": 0,
+    "max": 200,
+    "w": 2.2,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.8,
+      "act": 0.13,
+      "dmg": 38,
+      "down": false,
+      "low": false,
+      "track": 4.0,
+      "lunge": 200,
+      "half": 1.2,
+      "r": 160,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.5,
+      "act": 0.13,
+      "dmg": 38,
+      "down": false,
+      "low": false,
+      "track": 4.0,
+      "lunge": 200,
+      "half": 1.2,
+      "r": 160,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.7,
+      "act": 0.13,
+      "dmg": 46,
+      "down": true,
+      "low": false,
+      "track": 3.0,
+      "lunge": 260,
+      "half": 1.3,
+      "r": 170,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     }
+    ]
+   }
+  ],
   "def": {
    "dmgK": 1.229
   }
@@ -4049,7 +5043,7 @@
       "tele": 0.8
      }
     },
-    "rec": 1.1
+    "rec": 1.0
    },
    "shards": {
     "s": {
@@ -4058,8 +5052,104 @@
      }
     },
     "rec": 1.15
+   },
+   "breath": {
+    "s": {
+     "0": {
+      "dmg": 14
+     }
+    }
    }
   },
+  "add": [
+   {
+    "id": "thrash",
+    "_note": "bal7: 찌르고 휘감고 내려침",
+    "min": 0,
+    "max": 220,
+    "w": 2.5,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.8,
+      "act": 0.22,
+      "dmg": 40,
+      "track": 3.0,
+      "dist": 280,
+      "len": 140,
+      "w": 60,
+      "st": {
+       "frost": 24
+      },
+      "el": "frost"
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.55,
+      "act": 0.13,
+      "dmg": 40,
+      "down": false,
+      "low": false,
+      "track": 3.5,
+      "lunge": 200,
+      "half": 1.2,
+      "r": 180,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "red",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 48,
+      "down": true,
+      "low": false,
+      "track": 3.0,
+      "lunge": 240,
+      "half": 1.1,
+      "r": 190,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     }
+    ]
+   },
+   {
+    "id": "surge",
+    "_note": "bal7: 물살 타고 곧게 돌진 (멀 때)",
+    "min": 200,
+    "max": 700,
+    "w": 2,
+    "cd": 6,
+    "rec": 1.4,
+    "steps": [
+     {
+      "kind": "charge",
+      "low": false,
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.9,
+      "dmg": 46,
+      "speed": 600,
+      "turn": 0,
+      "w": 6,
+      "down": true,
+      "col": "#bfe8ff",
+      "el": "frost",
+      "st": {
+       "frost": 25
+      }
+     }
+    ]
+   }
+  ],
   "def": {
    "dmgK": 1.41
   }
@@ -4363,7 +5453,8 @@
    }
   },
   "def": {
-   "dmgK": 1.41
+   "dmgK": 1.241,
+   "hp": 3870
   }
  },
  "spire_gate": {
@@ -4536,10 +5627,14 @@
    "slam": {
     "s": {
      "1": {
-      "tele": 0.25
+      "tele": 0.25,
+      "dmg": 32
+     },
+     "0": {
+      "dmg": 58
      }
     },
-    "rec": 1.38
+    "rec": 1.2
    },
    "orbit": {
     "s": {
@@ -4560,14 +5655,60 @@
    "lowhigh": {
     "s": {
      "0": {
-      "tele": 0.65
+      "tele": 0.65,
+      "dmg": 46
+     },
+     "1": {
+      "dmg": 64
      }
     },
     "rec": 1.27
    }
   },
+  "add": [
+   {
+    "id": "crush",
+    "_note": "bal7: 붙으면 별 무게로 내려찍고 짧은 고리",
+    "min": 0,
+    "max": 200,
+    "w": 2,
+    "cd": 5,
+    "rec": 1.3,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.8,
+      "act": 0.13,
+      "dmg": 52,
+      "down": true,
+      "low": false,
+      "track": 4.0,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 180,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.3,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 34,
+      "max": 240,
+      "speed": 300
+     }
+    ]
+   }
+  ],
   "def": {
-   "dmgK": 1.55
+   "dmgK": 1.597,
+   "hp": 6320
   }
  },
  "nt_pilgrim": {
@@ -4857,7 +5998,7 @@
       "tele": 0.9
      }
     },
-    "rec": 1.25
+    "rec": 1.05
    },
    "thrash": {
     "s": {
@@ -4870,12 +6011,100 @@
    "drink": {
     "s": {
      "0": {
-      "tele": 0.9
+      "tele": 0.9,
+      "dmg": 11
      }
     },
     "rec": 0.95
+   },
+   "spew": {
+    "s": {
+     "0": {
+      "dmg": 14
+     }
+    }
    }
   },
+  "add": [
+   {
+    "id": "crush",
+    "_note": "bal7: 덮쳐 내려앉고 피 물결",
+    "min": 0,
+    "max": 400,
+    "w": 2,
+    "cd": 6,
+    "rec": 1.3,
+    "steps": [
+     {
+      "kind": "leap",
+      "color": "red",
+      "tele": 0.95,
+      "act": 0.12,
+      "dmg": 56,
+      "down": true,
+      "r": 150,
+      "maxDist": 380,
+      "h": 100
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.3,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 30,
+      "max": 320,
+      "speed": 300
+     }
+    ]
+   },
+   {
+    "id": "thrash2",
+    "_note": "bal7: 휘감아 돌고 한 번 더 후려침",
+    "min": 0,
+    "max": 240,
+    "w": 2,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "red",
+      "tele": 0.8,
+      "act": 0.32,
+      "dmg": 38,
+      "down": false,
+      "low": false,
+      "track": 1.5,
+      "lunge": 0,
+      "spin": true,
+      "r": 230,
+      "half": 3.141592653589793,
+      "swing": [
+       1.5,
+       1.5
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.55,
+      "act": 0.13,
+      "dmg": 44,
+      "down": true,
+      "low": false,
+      "track": 3.5,
+      "lunge": 200,
+      "half": 1.3,
+      "r": 200,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     }
+    ]
+   }
+  ],
   "def": {
    "dmgK": 1.55
   }
@@ -4888,7 +6117,8 @@
       "tele": 0.25
      }
     },
-    "rec": 1.25
+    "rec": 1.25,
+    "upTo": 1
    },
    "peal": {
     "s": {
@@ -4911,25 +6141,183 @@
    }
   },
   "def": {
-   "dmgK": 1.55
-  }
+   "dmgK": 1.55,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 750,
+    "aura": "#fff1b8"
+   }
+  },
+  "add": [
+   {
+    "min": 0,
+    "max": 220,
+    "w": 3,
+    "rec": 1.5,
+    "id": "bell2",
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.8,
+      "act": 0.13,
+      "dmg": 46,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 170,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.25,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 24,
+      "max": 280,
+      "speed": 300,
+      "el": "holy"
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.6,
+      "act": 0.13,
+      "dmg": 36,
+      "down": false,
+      "low": false,
+      "track": 4.0,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 170,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.55,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 22,
+      "max": 300,
+      "speed": 300,
+      "el": "holy"
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 bell (+2타)"
+   }
+  ]
  },
  "chanter_lord": {
   "atk": {
    "away": {
-    "rec": 0.65
+    "rec": 0.65,
+    "w": 1
    },
    "choir": {
     "s": {
      "0": {
-      "tele": 0.9
+      "tele": 0.9,
+      "dmg": 30
      }
     },
     "rec": 1.1
+   },
+   "ripple": {
+    "s": {
+     "0": {
+      "dmg": 28
+     }
+    }
+   },
+   "dirge": {
+    "s": {
+     "0": {
+      "dmg": 28
+     }
+    }
    }
   },
+  "add": [
+   {
+    "id": "veilstep",
+    "_note": "bal7: 물러나며 만가 탄",
+    "min": 0,
+    "max": 260,
+    "w": 2,
+    "cd": 5,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.3,
+      "act": 0.25,
+      "dist": 240,
+      "behind": false
+     },
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.6,
+      "act": 0.1,
+      "n": 5,
+      "spread": 0.6,
+      "speed": 460,
+      "dmg": 28,
+      "track": 3,
+      "arrow": false,
+      "home": 0.5,
+      "pcol": "#c8b8e8",
+      "life": 2.2,
+      "size": 8,
+      "st": {
+       "eat": 20
+      }
+     }
+    ]
+   },
+   {
+    "id": "requiem",
+    "_note": "bal7: 붙으면 진혼 고리 두 번",
+    "min": 0,
+    "max": 220,
+    "w": 2.2,
+    "cd": 5,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.85,
+      "act": 0.1,
+      "waves": 2,
+      "gap": 0.5,
+      "dmg": 32,
+      "max": 300,
+      "speed": 320
+     }
+    ]
+   }
+  ],
   "def": {
-   "dmgK": 1.55
+   "dmgK": 1.86,
+   "hp": 6210
   }
  },
  "eyeless_mother": {
@@ -4985,7 +6373,8 @@
       "tele": 0.4
      }
     },
-    "rec": 0.95
+    "rec": 0.95,
+    "upTo": 1
    },
    "drift": {
     "s": {
@@ -5050,8 +6439,102 @@
   },
   "def": {
    "dmgK": 1.088,
-   "hp": 7060
-  }
+   "hp": 7060,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 750,
+    "aura": "#a08ad0"
+   }
+  },
+  "add": [
+   {
+    "min": 0,
+    "max": 220,
+    "w": 3,
+    "rec": 1.1,
+    "id": "veil2",
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 34,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 150,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "st": {
+       "eat": 20
+      }
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.4,
+      "act": 0.13,
+      "dmg": 34,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 150,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "st": {
+       "eat": 20
+      }
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.45,
+      "act": 0.22,
+      "dmg": 42,
+      "track": 3.5,
+      "dist": 300,
+      "len": 120,
+      "w": 22,
+      "st": {
+       "eat": 30
+      }
+     },
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.9,
+      "dmg": 30,
+      "n": 6,
+      "gap": 70,
+      "r": 46,
+      "delay": 0.07,
+      "track": 3,
+      "col": "#8a7aa8",
+      "down": false,
+      "rows": 1,
+      "fan": 0.5,
+      "status": {
+       "eat": 24
+      }
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 veil (+1타)"
+   }
+  ]
  },
  "rite_binder": {
   "atk": {
@@ -5185,7 +6668,8 @@
       "tele": 0.65
      }
     },
-    "rec": 1.17
+    "rec": 1.17,
+    "upTo": 1
    },
    "leap": {
     "s": {
@@ -5244,8 +6728,98 @@
   },
   "def": {
    "dmgK": 1.02,
-   "hp": 8450
-  }
+   "hp": 8450,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 340,
+    "push": 800,
+    "aura": "#ffd890"
+   }
+  },
+  "add": [
+   {
+    "min": 0,
+    "max": 240,
+    "w": 3,
+    "rec": 1.3,
+    "id": "reign2",
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 50,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 200,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.45,
+      "act": 0.13,
+      "dmg": 50,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 200,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.6,
+      "act": 0.13,
+      "dmg": 64,
+      "down": true,
+      "low": false,
+      "track": 4.5,
+      "lunge": 300,
+      "half": 1.15,
+      "r": 220,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "el": "holy"
+     },
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.9,
+      "dmg": 36,
+      "n": 8,
+      "gap": 70,
+      "r": 46,
+      "delay": 0.07,
+      "track": 3,
+      "col": "#ffd890",
+      "down": false,
+      "rows": 2,
+      "fan": 0.4,
+      "el": "holy"
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 reign (+1타)"
+   }
+  ]
  },
  "first_awakened": {
   "atk": {
@@ -5342,6 +6916,985 @@
    "hp": 13600
   }
  },
+ "storm_hound": {
+  "atk": {
+   "bite2": {
+    "s": {
+     "1": {
+      "tele": 0.4
+     }
+    },
+    "rec": 0.88
+   },
+   "pounce": {
+    "s": {
+     "0": {
+      "tele": 0.8
+     }
+    },
+    "rec": 0.91
+   }
+  }
+ },
+ "storm_knight": {
+  "atk": {
+   "sweep": {
+    "s": {
+     "0": {
+      "tele": 0.7
+     }
+    },
+    "rec": 0.98
+   }
+  }
+ },
+ "storm_priest": {
+  "atk": {
+   "blink": {
+    "rec": 0.6
+   }
+  }
+ },
+ "dream_shroom": {
+  "atk": {
+   "slap": {
+    "s": {
+     "0": {
+      "tele": 0.7
+     }
+    },
+    "rec": 0.95
+   }
+  }
+ },
+ "frenzy_cultist": {
+  "atk": {
+   "step": {
+    "rec": 0.6
+   }
+  }
+ },
+ "rot_blob": {
+  "atk": {
+   "slap": {
+    "s": {
+     "0": {
+      "tele": 0.7
+     }
+    },
+    "rec": 0.95
+   }
+  }
+ },
+ "storm_captain": {
+  "atk": {
+   "combo": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 1.08,
+    "upTo": 1
+   },
+   "sweep": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 0.97
+   },
+   "lowhigh": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 1.27
+   }
+  },
+  "def": {
+   "hp": 2510,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 300,
+    "push": 700,
+    "aura": "#9fb8ff"
+   }
+  },
+  "add": [
+   {
+    "id": "combo2",
+    "min": 0,
+    "max": 170,
+    "w": 3,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 30,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 140,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "el": "lightning"
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.5,
+      "act": 0.13,
+      "dmg": 30,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 140,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "el": "lightning"
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.85,
+      "act": 0.13,
+      "dmg": 40,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 320,
+      "half": 1.3,
+      "r": 150,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "el": "lightning"
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 24,
+      "max": 300,
+      "speed": 300,
+      "el": "lightning"
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 combo (+1타)"
+   },
+   {
+    "id": "skyfall",
+    "_note": "phase: 뛰어올라 내려찍고 벼락 비",
+    "min": 160,
+    "max": 600,
+    "w": 1.6,
+    "cd": 9,
+    "rec": 1.3,
+    "steps": [
+     {
+      "kind": "leap",
+      "color": "red",
+      "tele": 1.0,
+      "act": 0.12,
+      "dmg": 40,
+      "down": true,
+      "r": 120,
+      "maxDist": 560,
+      "h": 120,
+      "el": "lightning"
+     },
+     {
+      "kind": "rain",
+      "color": "red",
+      "tele": 0.65,
+      "act": 0.2,
+      "n": 4,
+      "r": 58,
+      "spread": 200,
+      "dmg": 28,
+      "down": false,
+      "el": "lightning",
+      "fx": "#f6f070",
+      "zone": null
+     }
+    ],
+    "p2": true
+   }
+  ]
+ },
+ "dream_monk": {
+  "atk": {
+   "palms": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     },
+     "1": {
+      "tele": 0.4
+     }
+    },
+    "rec": 0.86
+   },
+   "kick": {
+    "s": {
+     "0": {
+      "tele": 0.7
+     }
+    },
+    "rec": 0.95
+   },
+   "listen": {
+    "rec": 0.6
+   }
+  }
+ },
+ "lull_abbess": {
+  "atk": {
+   "drift": {
+    "rec": 0.65
+   },
+   "choir": {
+    "s": {
+     "0": {
+      "tele": 0.9
+     }
+    },
+    "rec": 1.08
+   },
+   "toll": {
+    "upTo": 1
+   }
+  },
+  "add": [
+   {
+    "id": "sleepwalk",
+    "_note": "잠결 걸음: 옆으로 순간이동 뒤 잠 쌓는 휘두르기",
+    "min": 280,
+    "max": 800,
+    "w": 2.8,
+    "cd": 7,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.55,
+      "act": 0.25,
+      "dist": 110,
+      "behind": false
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.8,
+      "act": 0.14,
+      "dmg": 40,
+      "down": false,
+      "low": false,
+      "track": 3.5,
+      "lunge": 120,
+      "half": 1.0,
+      "r": 125,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "st": {
+       "sleep": 30
+      }
+     }
+    ]
+   },
+   {
+    "id": "toll2",
+    "min": 0,
+    "max": 170,
+    "w": 2.6,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.14,
+      "dmg": 26,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 160,
+      "half": 1.15,
+      "r": 120,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.95,
+      "act": 0.13,
+      "dmg": 36,
+      "down": true,
+      "low": false,
+      "track": 3.5,
+      "lunge": 110,
+      "half": 0.8,
+      "r": 130,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "st": {
+       "sleep": 18
+      }
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 16,
+      "max": 280,
+      "speed": 300,
+      "st": {
+       "sleep": 16
+      }
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 toll (+1타)"
+   }
+  ],
+  "def": {
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 280,
+    "push": 650,
+    "aura": "#c8b0ff"
+   }
+  }
+ },
+ "md_prophet": {
+  "atk": {
+   "staff": {
+    "s": {
+     "0": {
+      "tele": 0.8
+     }
+    },
+    "rec": 1.06
+   },
+   "away": {
+    "rec": 0.65
+   }
+  },
+  "def": {
+   "dmgK": 0.892,
+   "hp": 4660
+  }
+ },
+ "ef_forgemaster": {
+  "atk": {
+   "hammer": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 1.08
+   },
+   "furrow": {
+    "s": {
+     "0": {
+      "tele": 0.9
+     }
+    },
+    "rec": 1.08
+   },
+   "sweep": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 0.98
+   },
+   "grab": {
+    "s": {
+     "0": {
+      "tele": 0.9
+     }
+    },
+    "rec": 1.27
+   },
+   "forge": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     },
+     "1": {
+      "tele": 0.4
+     },
+     "2": {
+      "tele": 0.4
+     },
+     "3": {
+      "tele": 0.55
+     }
+    },
+    "rec": 1.27
+   }
+  },
+  "def": {
+   "dmgK": 0.786,
+   "hp": 4230
+  }
+ },
+ "rv_skaldir": {
+  "atk": {
+   "oath": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 1.05
+   },
+   "pillars": {
+    "s": {
+     "0": {
+      "tele": 0.9
+     }
+    },
+    "rec": 1.08
+   },
+   "bash": {
+    "s": {
+     "0": {
+      "tele": 0.8
+     }
+    },
+    "rec": 0.82
+   },
+   "sweep": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 0.97
+   },
+   "lowhigh": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 1.27
+   }
+  },
+  "def": {
+   "dmgK": 0.915
+  }
+ },
+ "rv_rime_monk": {
+  "atk": {
+   "palms": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     },
+     "1": {
+      "tele": 0.4
+     }
+    },
+    "rec": 0.85
+   },
+   "listen": {
+    "rec": 0.6
+   }
+  }
+ },
+ "nq_delphin_foe": {
+  "atk": {
+   "cuts": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     },
+     "1": {
+      "tele": 0.35
+     },
+     "2": {
+      "tele": 0.35
+     }
+    },
+    "rec": 0.8
+   },
+   "roll": {
+    "rec": 0.55
+   },
+   "flame": {
+    "s": {
+     "0": {
+      "tele": 0.7
+     }
+    },
+    "rec": 0.83
+   }
+  }
+ },
+ "nq_isad_foe": {
+  "atk": {
+   "roll": {
+    "rec": 0.55
+   },
+   "thrusts": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     },
+     "1": {
+      "tele": 0.35
+     }
+    }
+   }
+  }
+ },
+ "nq_felis_foe": {
+  "atk": {
+   "bolts": {
+    "s": {
+     "0": {
+      "tele": 0.5
+     }
+    }
+   },
+   "blade": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     }
+    },
+    "rec": 0.85
+   },
+   "away": {
+    "rec": 0.55
+   }
+  }
+ },
+ "ev_hn_corvin": {
+  "atk": {
+   "cuts": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     },
+     "1": {
+      "tele": 0.35
+     },
+     "2": {
+      "tele": 0.35
+     }
+    },
+    "rec": 0.8
+   },
+   "lunge": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     }
+    }
+   },
+   "art": {
+    "s": {
+     "0": {
+      "tele": 0.75
+     }
+    },
+    "rec": 1.03
+   },
+   "roll": {
+    "rec": 0.55
+   },
+   "flask": {
+    "rec": 0.55
+   }
+  }
+ },
+ "ev_hn_vessa": {
+  "atk": {
+   "bolts": {
+    "s": {
+     "0": {
+      "tele": 0.5
+     }
+    }
+   },
+   "blade": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     }
+    },
+    "rec": 0.88
+   },
+   "roll": {
+    "rec": 0.55
+   },
+   "flask": {
+    "rec": 0.55
+   }
+  }
+ },
+ "ev_hn_ludrec": {
+  "atk": {
+   "jump": {
+    "s": {
+     "0": {
+      "tele": 0.75
+     }
+    },
+    "rec": 1.03
+   },
+   "art": {
+    "s": {
+     "0": {
+      "tele": 0.75
+     }
+    },
+    "rec": 0.82
+   },
+   "roll": {
+    "rec": 0.55
+   },
+   "flask": {
+    "rec": 0.55
+   }
+  }
+ },
+ "ev_proc_lead": {
+  "atk": {
+   "swing": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     }
+    },
+    "rec": 0.88
+   },
+   "away": {
+    "rec": 0.55
+   }
+  }
+ },
+ "ev_proc_pilgrim": {
+  "atk": {
+   "candle": {
+    "s": {
+     "0": {
+      "tele": 0.55
+     }
+    },
+    "rec": 0.88
+   }
+  }
+ },
+ "ev_rain_halder": {
+  "atk": {
+   "leap": {
+    "s": {
+     "0": {
+      "tele": 0.75
+     }
+    },
+    "rec": 1.17
+   }
+  }
+ },
+ "gl_kesrin": {
+  "atk": {
+   "combo3": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     },
+     "1": {
+      "tele": 0.4
+     }
+    },
+    "rec": 0.95
+   },
+   "combo2": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    }
+   },
+   "sweep": {
+    "s": {
+     "0": {
+      "tele": 0.8
+     }
+    },
+    "rec": 0.86
+   },
+   "flurry": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     },
+     "1": {
+      "tele": 0.4
+     },
+     "2": {
+      "tele": 0.4
+     }
+    },
+    "rec": 0.95
+   },
+   "thrustLeap": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 1.19
+   },
+   "lowhigh": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 1.27
+   }
+  },
+  "def": {
+   "hp": 1150,
+   "dmgK": 0.68
+  }
+ },
+ "gl_osval": {
+  "atk": {
+   "combo": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     },
+     "1": {
+      "tele": 0.4
+     }
+    },
+    "rec": 1.0
+   },
+   "blinkcut": {
+    "s": {
+     "1": {
+      "tele": 0.65
+     }
+    },
+    "rec": 0.98
+   },
+   "twin": {
+    "s": {
+     "0": {
+      "tele": 0.8
+     },
+     "2": {
+      "tele": 0.8
+     }
+    },
+    "rec": 0.98
+   },
+   "sweep": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 0.97
+   },
+   "lowhigh": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 1.27
+   }
+  },
+  "def": {
+   "hp": 2590,
+   "dmgK": 1.215
+  }
+ },
+ "rl_mordik": {
+  "atk": {
+   "lowhigh": {
+    "s": {
+     "0": {
+      "tele": 0.8
+     }
+    },
+    "rec": 1.26
+   }
+  },
+  "def": {
+   "hp": 3000,
+   "dmgK": 1.215
+  }
+ },
+ "tc_brenik": {
+  "atk": {
+   "grab": {
+    "s": {
+     "0": {
+      "tele": 0.9
+     }
+    },
+    "rec": 1.35
+   },
+   "frenzy": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     },
+     "1": {
+      "tele": 0.4
+     },
+     "2": {
+      "tele": 0.4
+     },
+     "3": {
+      "tele": 0.55
+     }
+    },
+    "rec": 1.45
+   },
+   "sweep": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 0.97
+   },
+   "lowhigh": {
+    "s": {
+     "0": {
+      "tele": 0.65
+     }
+    },
+    "rec": 1.27
+   }
+  }
+ },
+ "scarlet_tree": {
+  "def": {
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 650,
+    "aura": "#e0604a"
+   }
+  },
+  "add": [
+   {
+    "id": "double2",
+    "min": 0,
+    "max": 200,
+    "w": 1.8,
+    "rec": 1.35,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.7,
+      "act": 0.15,
+      "dmg": 34,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 120,
+      "half": 1.1,
+      "r": 160,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.95,
+      "act": 0.13,
+      "dmg": 46,
+      "down": true,
+      "low": false,
+      "track": 3.5,
+      "lunge": 90,
+      "half": 0.7,
+      "r": 170,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 24,
+      "max": 320,
+      "speed": 300,
+      "st": {
+       "rot": 14
+      }
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 double (+1타)"
+   }
+  ],
+  "atk": {
+   "double": {
+    "upTo": 1
+   }
+  }
+ },
  "_timing": {
   "first": {
    "poke": 0.45,
@@ -5395,64 +7948,5 @@
    "grab",
    "charge"
   ]
- },
- "lull_abbess": {
-  "add": [
-   {
-    "id": "sleepwalk",
-    "_note": "잠결 걸음: 옆으로 순간이동 뒤 잠 쌓는 휘두르기",
-    "min": 280,
-    "max": 800,
-    "w": 2.8,
-    "cd": 7,
-    "rec": 1.5,
-    "steps": [
-     {
-      "kind": "blink",
-      "color": "white",
-      "tele": 0.55,
-      "act": 0.25,
-      "dist": 110,
-      "behind": false
-     },
-     {
-      "kind": "melee",
-      "color": "orange",
-      "tele": 0.8,
-      "act": 0.14,
-      "dmg": 40,
-      "down": false,
-      "low": false,
-      "track": 3.5,
-      "lunge": 120,
-      "half": 1.0,
-      "r": 125,
-      "swing": [
-       1.9,
-       -1.7
-      ],
-      "st": {
-       "sleep": 30
-      }
-     }
-    ]
-   }
-  ]
- },
- "md_prophet": {
-  "def": {
-   "dmgK": 0.92
-  }
- },
- "ef_forgemaster": {
-  "def": {
-   "dmgK": 0.786,
-   "hp": 4230
-  }
- },
- "rv_skaldir": {
-  "def": {
-   "dmgK": 0.915
-  }
  }
 }

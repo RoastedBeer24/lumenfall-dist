@@ -1,0 +1,841 @@
+{
+ "_note": "고저차 턱 · 구덩이 (elevation 2026-12-23): 지도 겹치기 (data.gd _ovl_merge). 그림 없는 것은 game/combat/elev.gd build 가 코드로 그림. 만든 도구: elevation 작업 scratchpad place.py — 손으로 고쳐도 됨",
+ "castle": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 2444,
+    "y": 4567,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "W",
+     "drop": 160
+    },
+    "_g": [
+     "dog",
+     "dog",
+     "dog"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 746,
+    "y": 3232,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "grave_puppet",
+     "ghoul",
+     "ghoul"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 3477,
+    "y": 5050,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 110
+    },
+    "_g": [
+     "soldier",
+     "spear_soldier"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 1572,
+    "y": 3055,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "skeleton",
+     "grave_puppet",
+     "wolf"
+    ]
+   }
+  ]
+ },
+ "storm_keep": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 2370,
+    "y": 2621,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "N",
+     "drop": 110
+    },
+    "_g": [
+     "storm_priest"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 593,
+    "y": 3426,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "W",
+     "drop": 110
+    },
+    "_g": [
+     "dream_shroom"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 1544,
+    "y": 2718,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "storm_hound",
+     "storm_hound",
+     "storm_hound"
+    ]
+   }
+  ]
+ },
+ "palace_bog": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 2850,
+    "y": 5924,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "leech",
+     "leech",
+     "leech"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 900,
+    "y": 2275,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "N",
+     "drop": 110
+    },
+    "_g": [
+     "tidepriest",
+     "drowned_archer"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 5150,
+    "y": 2437,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "bog_witch"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 4280,
+    "y": 5058,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "tidepriest"
+    ]
+   }
+  ]
+ },
+ "deep": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 4182,
+    "y": 4400,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 160
+    },
+    "_g": [
+     "royal_hound",
+     "great_skelhound"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 3950,
+    "y": 2137,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "frenzy_cultist"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 5466,
+    "y": 3917,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "royal_xbow"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 1022,
+    "y": 5597,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "royal_puppet"
+    ]
+   }
+  ]
+ },
+ "fall": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 5547,
+    "y": 1250,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 110
+    },
+    "_g": [
+     "shard_hollow"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 7480,
+    "y": 2407,
+    "w": 240,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "fallen_mage"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 7780,
+    "y": 6927,
+    "w": 240,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "N",
+     "drop": 110
+    },
+    "_g": [
+     "burning_pilgrim"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 6961,
+    "y": 1978,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "lumen_hound",
+     "lumen_hound",
+     "lumen_hound"
+    ]
+   }
+  ]
+ },
+ "night": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 7166,
+    "y": 3113,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "N",
+     "drop": 160
+    },
+    "_g": [
+     "nt_eyes",
+     "nt_spider"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 9810,
+    "y": 2677,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "nt_monk",
+     "nt_singer"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 5754,
+    "y": 5181,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "skeleton",
+     "nt_chanter"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 921,
+    "y": 954,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "W",
+     "drop": 110
+    },
+    "_g": [
+     "nt_pilgrim"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 6695,
+    "y": 3463,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "nt_hound",
+     "nt_hound"
+    ]
+   }
+  ]
+ },
+ "den": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 1953,
+    "y": 5354,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "W",
+     "drop": 160
+    },
+    "_g": [
+     "carrion",
+     "bone_crawler"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 997,
+    "y": 4550,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "W",
+     "drop": 110
+    },
+    "_g": [
+     "ashhound",
+     "ash_boar"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 3450,
+    "y": 5637,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "N",
+     "drop": 110
+    },
+    "_g": [
+     "carrion"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 5337,
+    "y": 5130,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "W",
+     "drop": 110
+    },
+    "_g": [
+     "bone_crawler"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 1667,
+    "y": 5967,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "ashhound",
+     "ash_boar"
+    ]
+   }
+  ]
+ },
+ "ember_forge": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 1896,
+    "y": 3737,
+    "w": 240,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "N",
+     "drop": 110
+    },
+    "_g": [
+     "torchbearer",
+     "ash_lizard"
+    ]
+   }
+  ]
+ },
+ "spire_1": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 2850,
+    "y": 5837,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "N",
+     "drop": 110
+    },
+    "_g": [
+     "fr_apprentice"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 4437,
+    "y": 3750,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 110
+    },
+    "_g": [
+     "fr_summoner"
+    ]
+   }
+  ]
+ },
+ "spire_2": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 1350,
+    "y": 4437,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "spire_scholar"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 4350,
+    "y": 4797,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "N",
+     "drop": 110
+    },
+    "_g": [
+     "spire_scholar"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 2940,
+    "y": 4268,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "fr_mage"
+    ]
+   }
+  ]
+ },
+ "observatory": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 2787,
+    "y": 5375,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "W",
+     "drop": 110
+    },
+    "_g": [
+     "shardling",
+     "shardling"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 1080,
+    "y": 2247,
+    "w": 240,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "N",
+     "drop": 110
+    },
+    "_g": [
+     "acolyte"
+    ]
+   }
+  ]
+ },
+ "cata_royal": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 2622,
+    "y": 719,
+    "w": 240,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "hollow_noble",
+     "skeleton",
+     "royal_hound"
+    ]
+   }
+  ]
+ },
+ "over": {
+  "statics": [
+   {
+    "k": "wall",
+    "x": 7064,
+    "y": 11269,
+    "w": 240,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 160
+    },
+    "_g": [
+     "bandit",
+     "soldier",
+     "bandit_archer",
+     "grave_puppet"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 2433,
+    "y": 8656,
+    "w": 26,
+    "h": 240,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 160
+    },
+    "_g": [
+     "rock_lizard",
+     "rat",
+     "soldier",
+     "xbow"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 8984,
+    "y": 13970,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 110
+    },
+    "_g": [
+     "soldier",
+     "rat",
+     "rock_lizard"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 3267,
+    "y": 4384,
+    "w": 300,
+    "h": 26,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "S",
+     "drop": 110
+    },
+    "_g": [
+     "storm_hound",
+     "pale_wolf",
+     "storm_hound"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 7821,
+    "y": 17938,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 110
+    },
+    "_g": [
+     "bandit",
+     "soldier",
+     "xbow"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 14812,
+    "y": -624,
+    "w": 26,
+    "h": 240,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 110
+    },
+    "_g": [
+     "ashhound",
+     "ashhound",
+     "carrion"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 14605,
+    "y": -5166,
+    "w": 26,
+    "h": 300,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 110
+    },
+    "_g": [
+     "ash_lizard",
+     "ash_boar",
+     "ashhound"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 4062,
+    "y": -208,
+    "w": 26,
+    "h": 240,
+    "solid": true,
+    "elev": true,
+    "ledge": {
+     "dir": "E",
+     "drop": 110
+    },
+    "_g": [
+     "snow_wolf",
+     "snow_wolf",
+     "snow_wolf"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 11828,
+    "y": 11052,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "hound_skel",
+     "dog",
+     "hound_skel"
+    ]
+   },
+   {
+    "k": "wall",
+    "x": 17113,
+    "y": -2395,
+    "w": 120,
+    "h": 84,
+    "solid": true,
+    "elev": true,
+    "pit": 170,
+    "_g": [
+     "bone_crawler",
+     "carrion",
+     "bone_crawler"
+    ]
+   }
+  ]
+ }
+}

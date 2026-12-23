@@ -418,6 +418,10 @@
   "es_wander_treant": "construct",
   "es_mire_turtle": "vermin",
   "es_karnas_whelp": "vermin",
-  "es_shard_warden": "stargazer"
+  "es_shard_warden": "stargazer",
+  "gl_kesrin": "order",
+  "gl_osval": "sun",
+  "rl_mordik": "dead",
+  "tc_brenik": "order"
  }
 }

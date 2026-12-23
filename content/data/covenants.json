@@ -1,0 +1,58 @@
+{
+"_doc": "서약 (covenant 2026-12-23). 게임: game/core/covenant.gd · 도감: codex.gd(시스템 「서약」) · 출처: tools/codex_build.py 가 rewards · token 을 읽음. ranks = 그 단계까지 바친 증표 수(누적). passive = 서약 중 늘 켜지는 부적 효과(fx 열쇠). pacify = 먼저 덤비지 않는 적 세력(factions.json). from = 증표 얻는 길: kill(세력 · 확률 · 보스는 boss 개) · lamp(처음 밝힌 등불마다) · offer(바치는 재료 → 증표 1).",
+"order": ["valor", "astela", "lumiel", "nocturne"],
+"leave_keep": 0.5,
+"valor": {
+  "name": "발로르 서약", "sub": "망령 사냥꾼", "col": "#ff7a5a", "npc": ["veila"],
+  "where": "얼어붙은 골짜기의 베일라",
+  "theme": "오래전 등불지기를 지키던 망령 사냥꾼들의 서약. 첫 사냥꾼 발로르의 이름을 딴다.\n남의 불씨를 빼앗아 태우는 [c=fire]붉은 망령[/c]을 쫓고, 침입해 온 자를 물리친다.",
+  "token": "pvp_token",
+  "how": "붉은 망령(이브렌 · 셀리아 · 드라고 · 마르카 · 붉은 망령이 된 델핀)을 쓰러뜨리거나, 함께하기 대전에서 침입자를 물리치면(마지막 일격) · 침입해서 이기면",
+  "from": {},
+  "ranks": [1, 3, 6],
+  "rewards": ["tl_cv_valor_thread", "sp_cv_valor_ray", "tl_cv_valor_ring"],
+  "passive": {"riposte": 0.08},
+  "extra": ["대전 상대(결투 · 침입자)에게 받는 피해 -10%"],
+  "pvp_in": 0.9,
+  "pacify": []
+},
+"astela": {
+  "name": "아스텔라 서약", "sub": "별지기 회랑", "col": "#9fc8ff", "npc": ["seren"],
+  "where": "별지기 수도원의 세렌",
+  "theme": "하늘이 비어 가는 것을 끝까지 세던 별지기들의 서약. 첫 관측자 아스텔라의 이름을 딴다.\n밤의 순례자들이 수도원을 불태운 뒤로, 회랑은 그들을 셈에서 지우기로 맹세했다.",
+  "token": "cv_tok_astela",
+  "how": "서약 중에 밤의 순례자 무리(광신도 · 순례자 · 밤의 수도사 …)를 쓰러뜨리면 가끔 (보스는 늘 3개)",
+  "from": {"kill": ["pilgrim"], "p": 0.14, "boss": 3},
+  "ranks": [3, 9, 18],
+  "rewards": ["tl_cv_astela_lens", "sp_cv_astela_three", "tl_cv_astela_chart"],
+  "passive": {"star": 0.05, "fpRegen": 0.3},
+  "extra": ["별지기 회랑의 적이 먼저 덤비지 않는다 (때리면 그 무리는 다시 적이 된다)"],
+  "pacify": ["stargazer"]
+},
+"lumiel": {
+  "name": "루미엘 서약", "sub": "등불지기", "col": "#ffcf8a", "npc": ["moira"],
+  "where": "가라앉은 호숫가의 모이라",
+  "theme": "꺼져 가는 등불을 하나라도 더 지키려는 등불지기들의 서약. 물에 잠긴 왕궁의 마지막 등불지기 루미엘의 이름을 딴다.\n등불을 밝히고, 잔광 가루를 바쳐 심지를 잇는다.",
+  "token": "cv_tok_lumiel",
+  "how": "서약 중에 처음 밝히는 등불마다 2개 · 모이라에게 잔광 가루 3개를 바치면 1개",
+  "from": {"lamp": 2, "offer": {"lumen_dust": 3}},
+  "ranks": [3, 9, 18],
+  "rewards": ["tl_cv_lumiel_wick", "sp_cv_lumiel_breath", "tl_cv_lumiel_glass"],
+  "passive": {"flask": 0.06, "light": 120},
+  "extra": [],
+  "pacify": []
+},
+"nocturne": {
+  "name": "녹테른 서약", "sub": "밤의 순례자", "col": "#b08ae0", "npc": ["brigen", "brigen_g"],
+  "where": "바람 언덕의 브리겐 (나중엔 유리 사막의 밤)",
+  "theme": "해가 지지 않는 하늘을 버리고 밤을 찾아 떠난 순례자들의 서약. 처음 밤을 노래한 녹테른의 이름을 딴다.\n빛을 퍼뜨리는 것과 하늘을 세는 자들을 꺼뜨려, 바라던 밤을 되찾으려 한다.",
+  "token": "cv_tok_nocturne",
+  "how": "서약 중에 별지기 회랑 · 빛 먹은 것들을 쓰러뜨리면 가끔 (보스는 늘 3개)",
+  "from": {"kill": ["stargazer", "lumen"], "p": 0.2, "boss": 3},
+  "ranks": [3, 9, 18],
+  "rewards": ["tl_cv_noct_veil", "sp_cv_noct_orb", "tl_cv_noct_bell"],
+  "passive": {"night": 0.08, "stealth": 0.25},
+  "extra": ["밤의 순례자 무리가 먼저 덤비지 않는다 (때리면 그 무리는 다시 적이 된다)"],
+  "pacify": ["pilgrim"]
+}
+}
