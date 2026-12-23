@@ -74,7 +74,8 @@
       "tele": 0.4
      }
     },
-    "rec": 0.95
+    "rec": 0.95,
+    "upTo": 1
    },
    "combo2": {
     "s": {
@@ -131,8 +132,101 @@
   },
   "def": {
    "hp": 1360,
-   "dmgK": 0.8
-  }
+   "dmgK": 0.8,
+   "res": {
+    "phys": 0.85,
+    "holy": 1.0
+   },
+   "stage": {
+    "tele": 1.5,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 260,
+    "push": 600,
+    "aura": "#8fb4ff"
+   }
+  },
+  "add": [
+   {
+    "id": "combo3b",
+    "min": 0,
+    "max": 175,
+    "w": 3,
+    "rec": 1.4,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 26,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 108,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.4,
+      "act": 0.13,
+      "dmg": 26,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 240,
+      "half": 1.15,
+      "r": 108,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.66,
+      "act": 0.13,
+      "dmg": 36,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 330,
+      "half": 1.45,
+      "r": 124,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.8,
+      "act": 0.13,
+      "dmg": 30,
+      "down": false,
+      "low": false,
+      "track": 4.0,
+      "lunge": 200,
+      "half": 1.2,
+      "r": 130,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 combo3 (+1타)"
+   }
+  ]
  },
  "wolf": {
   "atk": {
@@ -256,15 +350,18 @@
    "bite": {
     "s": {
      "0": {
-      "tele": 0.65
+      "tele": 0.65,
+      "dmg": 40
      }
     },
-    "rec": 0.98
+    "rec": 0.98,
+    "upTo": 1
    },
    "tail": {
     "s": {
      "0": {
-      "tele": 0.8
+      "tele": 0.8,
+      "dmg": 36
      }
     },
     "rec": 1.05
@@ -272,12 +369,74 @@
    "lowhigh": {
     "s": {
      "0": {
-      "tele": 0.8
+      "tele": 0.8,
+      "dmg": 34
+     },
+     "1": {
+      "dmg": 45
      }
     },
     "rec": 1.26
    }
-  }
+  },
+  "def": {
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 340,
+    "push": 750,
+    "aura": "#ff7a3a"
+   }
+  },
+  "add": [
+   {
+    "id": "bite2",
+    "min": 0,
+    "max": 200,
+    "w": 3,
+    "rec": 1.35,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 40,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "lunge": 260,
+      "half": 0.7,
+      "r": 140,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "el": "fire"
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.6,
+      "act": 0.13,
+      "dmg": 30,
+      "down": false,
+      "low": false,
+      "track": 4.0,
+      "lunge": 160,
+      "half": 1.6,
+      "r": 170,
+      "swing": [
+       -1.9,
+       1.7
+      ]
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 bite (+1타)"
+   }
+  ]
  },
  "twin_lea": {
   "atk": {
@@ -4447,7 +4606,7 @@
     }
    },
    "dive": {
-    "rec": 1.2
+    "rec": 1.5
    }
   },
   "add": [
@@ -4512,8 +4671,8 @@
    }
   ],
   "def": {
-   "dmgK": 1.381,
-   "hp": 4750
+   "dmgK": 1.547,
+   "hp": 3800
   }
  },
  "knight_captain": {
@@ -5000,11 +5159,68 @@
      }
     },
     "rec": 1.26
+   },
+   "smash": {
+    "upTo": 1
    }
   },
   "def": {
-   "dmgK": 1.44
-  }
+   "dmgK": 1.44,
+   "hp": 6660,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 360,
+    "push": 800,
+    "aura": "#d8e8ff"
+   }
+  },
+  "add": [
+   {
+    "min": 0,
+    "max": 240,
+    "w": 3,
+    "rec": 1.5,
+    "id": "smash2",
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 1.05,
+      "act": 0.13,
+      "dmg": 56,
+      "down": true,
+      "low": false,
+      "track": 4.5,
+      "lunge": 120,
+      "half": 0.8,
+      "r": 220,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.55,
+      "dmg": 24,
+      "max": 340,
+      "speed": 300,
+      "el": "frost",
+      "st": {
+       "frost": 24
+      }
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 smash (+1타)"
+   }
+  ]
  },
  "exiled_magus": {
   "atk": {
@@ -5619,8 +5835,57 @@
   },
   "def": {
    "dmgK": 1.317,
-   "hp": 4590
-  }
+   "hp": 4590,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 300,
+    "push": 700,
+    "aura": "#a8dcff",
+    "absorb": {
+     "from": "iver",
+     "tele": 1.7,
+     "r": 340,
+     "push": 800,
+     "aura": "#e0ecff",
+     "aura2": "#c8d8ff",
+     "sub": "별의 반쪽을 삼켰다"
+    }
+   }
+  },
+  "add": [
+   {
+    "id": "halfstar",
+    "ph": 3,
+    "_note": "phase2: 쓰러진 이베르에게서 이어받은 별 조각",
+    "min": 100,
+    "max": 800,
+    "w": 2,
+    "cd": 6,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.8,
+      "act": 0.1,
+      "n": 5,
+      "spread": 0.6,
+      "speed": 420,
+      "dmg": 24,
+      "track": 5,
+      "arrow": false,
+      "home": 0.7,
+      "pcol": "#c8d8ff",
+      "life": 2.2,
+      "size": 8,
+      "el": "star"
+     }
+    ],
+    "p2": true
+   }
+  ]
  },
  "iver": {
   "atk": {
@@ -5704,11 +5969,61 @@
       "speed": 300
      }
     ]
+   },
+   {
+    "id": "halffrost",
+    "ph": 3,
+    "_note": "phase2: 쓰러진 이솔트에게서 이어받은 서리 가시",
+    "min": 120,
+    "max": 800,
+    "w": 2,
+    "cd": 6,
+    "rec": 1.3,
+    "steps": [
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 0.86,
+      "act": 0.9,
+      "dmg": 40,
+      "n": 9,
+      "gap": 70,
+      "r": 46,
+      "delay": 0.07,
+      "track": 4,
+      "col": "#a8dcff",
+      "down": false,
+      "el": "frost",
+      "status": {
+       "frost": 28
+      },
+      "rows": 2,
+      "fan": 0.3
+     }
+    ],
+    "p2": true
    }
   ],
   "def": {
    "dmgK": 1.597,
-   "hp": 6320
+   "hp": 6320,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 750,
+    "aura": "#c8d8ff",
+    "absorb": {
+     "from": "isolt",
+     "tele": 1.7,
+     "r": 360,
+     "push": 800,
+     "aura": "#e0ecff",
+     "aura2": "#a8dcff",
+     "sub": "서리의 반쪽을 삼켰다"
+    }
+   }
   }
  },
  "nt_pilgrim": {
@@ -5926,15 +6241,18 @@
    "gore": {
     "s": {
      "0": {
-      "tele": 0.65
+      "tele": 0.65,
+      "dmg": 54
      }
     },
-    "rec": 0.95
+    "rec": 0.95,
+    "upTo": 1
    },
    "kick": {
     "s": {
      "0": {
-      "tele": 0.8
+      "tele": 0.8,
+      "dmg": 42
      }
     },
     "rec": 0.8
@@ -5964,8 +6282,63 @@
    }
   },
   "def": {
-   "dmgK": 1.55
-  }
+   "dmgK": 1.55,
+   "hp": 6080,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 340,
+    "push": 750,
+    "aura": "#8a7aa8"
+   }
+  },
+  "add": [
+   {
+    "min": 0,
+    "max": 260,
+    "w": 3,
+    "rec": 1.2,
+    "id": "gore2",
+    "steps": [
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.65,
+      "act": 0.22,
+      "dmg": 54,
+      "track": 3.5,
+      "dist": 380,
+      "len": 120,
+      "w": 50,
+      "st": {
+       "eat": 30
+      }
+     },
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.9,
+      "dmg": 30,
+      "n": 7,
+      "gap": 70,
+      "r": 46,
+      "delay": 0.07,
+      "track": 3,
+      "col": "#8a7aa8",
+      "down": false,
+      "rows": 1,
+      "fan": 0.5,
+      "status": {
+       "eat": 24
+      }
+     }
+    ],
+    "p2": true,
+    "_note": "phase: 2단계 gore (+1타)"
+   }
+  ]
  },
  "nt_bone_lead": {
   "atk": {
@@ -6028,9 +6401,9 @@
   "add": [
    {
     "id": "crush",
-    "_note": "bal7: 덮쳐 내려앉고 피 물결",
+    "_note": "bal7: 덮쳐 내려앉고 피 물결 (bal8: 고르는 거리 400 → 280 — 멀리 선 주문 빌드를 덮치지 않음)",
     "min": 0,
-    "max": 400,
+    "max": 280,
     "w": 2,
     "cd": 6,
     "rec": 1.3,
@@ -6106,7 +6479,8 @@
    }
   ],
   "def": {
-   "dmgK": 1.55
+   "dmgK": 1.659,
+   "hp": 6300
   }
  },
  "silent_abbot": {
@@ -7316,7 +7690,15 @@
   },
   "def": {
    "dmgK": 0.892,
-   "hp": 4660
+   "hp": 4660,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 300,
+    "push": 700,
+    "aura": "#ffc020"
+   }
   }
  },
  "ef_forgemaster": {
@@ -7768,8 +8150,8 @@
    }
   },
   "def": {
-   "hp": 3000,
-   "dmgK": 1.215
+   "hp": 2330,
+   "dmgK": 1.337
   }
  },
  "tc_brenik": {
