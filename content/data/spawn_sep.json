@@ -15,6 +15,17 @@
 			"l_cata_pilgrim"
 		]
 	},
+	"roll_frost": {
+		"ice_wisp@2376@2472": [
+			"l_roll_frost_m"
+		],
+		"snow_wolf@1224@2184": [
+			"l_roll_frost_m"
+		],
+		"snow_wolf@1320@2568": [
+			"l_roll_frost_m"
+		]
+	},
 	"sun_tomb": {
 		"mirage@3660@647": [
 			"l_sun_tomb_b"

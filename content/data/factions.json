@@ -422,6 +422,11 @@
   "gl_kesrin": "order",
   "gl_osval": "sun",
   "rl_mordik": "dead",
-  "tc_brenik": "order"
+  "tc_brenik": "order",
+  "tc_kaleb": "construct",
+  "gl_iska": "order",
+  "rl_bordan": "sunken",
+  "rl_yarkun": "beast",
+  "tc_salvat": "pilgrim"
  }
 }
