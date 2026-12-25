@@ -2155,7 +2155,8 @@
  "hunter": {
   "atk": {
    "mist": {
-    "rec": 0.55
+    "rec": 0.55,
+    "w": 0.7
    },
    "knife": {
     "s": {
@@ -2166,6 +2167,21 @@
       "tele": 0.4
      }
     }
+   },
+   "shot": {
+    "w": 1.5
+   },
+   "triple": {
+    "w": 1.1
+   },
+   "volley": {
+    "w": 0.9
+   },
+   "slip": {
+    "w": 2.4
+   },
+   "fulldraw": {
+    "w": 1.0
    }
   },
   "remove": [
@@ -2295,9 +2311,9 @@
    {
     "id": "snare",
     "min": 0,
-    "max": 170,
-    "w": 1.6,
-    "rec": 1.0,
+    "max": 340,
+    "w": 1.9,
+    "rec": 1.05,
     "steps": [
      {
       "kind": "rain",
@@ -2316,15 +2332,22 @@
       "down": false
      },
      {
-      "kind": "blink",
+      "kind": "thrust",
       "color": "white",
-      "tele": 0.35,
-      "act": 0.25,
-      "dist": 260,
-      "behind": false
+      "tele": 0.65,
+      "act": 0.2,
+      "dmg": 17,
+      "dist": 240,
+      "len": 50,
+      "w": 18,
+      "track": 3.5,
+      "st": {
+       "bleed": 22
+      },
+      "vfx": "sting"
      }
     ],
-    "cd": 7
+    "cd": 5
    },
    {
     "id": "fulldraw",
@@ -2473,6 +2496,94 @@
       }
      }
     ]
+   },
+   {
+    "id": "fogknife",
+    "min": 0,
+    "max": 360,
+    "w": 3.2,
+    "rec": 0.9,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.45,
+      "act": 0.25,
+      "dist": 100,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 17,
+      "r": 74,
+      "half": 1.15,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 240,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "st": {
+       "bleed": 22
+      }
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.45,
+      "act": 0.13,
+      "dmg": 17,
+      "r": 74,
+      "half": 1.15,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "lunge": 240,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "st": {
+       "bleed": 22
+      },
+      "br": [
+       {
+        "on": "miss",
+        "p": 0.4,
+        "to": "heel",
+        "rec": 0.95
+       }
+      ]
+     }
+    ],
+    "cd": 2,
+    "seq": {
+     "heel": [
+      {
+       "kind": "melee",
+       "color": "white",
+       "tele": 0.6,
+       "act": 0.13,
+       "dmg": 14,
+       "r": 90,
+       "half": 1.4,
+       "swing": [
+        1.9,
+        -1.7
+       ],
+       "lunge": 120,
+       "down": false,
+       "low": true,
+       "track": 4.5,
+       "vfx": "tail"
+      }
+     ]
+    }
    }
   ],
   "def": {
@@ -2485,7 +2596,7 @@
     "push": 600,
     "aura": "#a8c8ff"
    },
-   "dmgK": 0.74,
+   "dmgK": 0.851,
    "hp": 1260
   }
  },
@@ -2847,7 +2958,7 @@
   "atk": {
    "blink": {
     "rec": 0.65,
-    "w": 2.2
+    "w": 1.0
    },
    "nova": {
     "w": 1.2
@@ -3239,6 +3350,69 @@
       "life": 2.2
      }
     ]
+   },
+   {
+    "id": "starstep",
+    "min": 0,
+    "max": 420,
+    "w": 2.2,
+    "rec": 0.95,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.4,
+      "act": 0.25,
+      "dist": 110,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 16,
+      "r": 118,
+      "half": 1.3,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 230,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "el": "star",
+      "vfx": {
+       "name": "arc",
+       "pal": "star"
+      },
+      "br": [
+       {
+        "on": "hit",
+        "p": 0.5,
+        "to": "press"
+       }
+      ]
+     }
+    ],
+    "cd": 3,
+    "seq": {
+     "press": [
+      {
+       "kind": "nova",
+       "color": "red",
+       "tele": 0.65,
+       "dmg": 14,
+       "max": 200,
+       "waves": 1,
+       "gap": 0.55,
+       "speed": 300,
+       "el": "star",
+       "act": 0.1
+      }
+     ]
+    }
    }
   ],
   "def": {
@@ -3251,7 +3425,7 @@
     "aura": "#c8d8ff"
    },
    "hp": 1590,
-   "dmgK": 0.958
+   "dmgK": 1.035
   }
  },
  "chained": {
@@ -5267,6 +5441,17 @@
   }
  },
  "mosq_queen": {
+  "atk": {
+   "prick": {
+    "w": 2.2,
+    "s": {
+     "1": {
+      "behind": true,
+      "dist": 110
+     }
+    }
+   }
+  },
   "remove": [
    "swoop"
   ],
@@ -5622,6 +5807,80 @@
       }
      }
     ]
+   },
+   {
+    "id": "latch",
+    "min": 0,
+    "max": 240,
+    "w": 2.2,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.4,
+      "act": 0.25,
+      "dist": 80,
+      "behind": true
+     },
+     {
+      "kind": "grab",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.28,
+      "dmg": 26,
+      "dist": 150,
+      "r": 38,
+      "hold": 1.0,
+      "col": "#c84a5a",
+      "track": 4,
+      "st": {
+       "bleed": 26
+      },
+      "br": [
+       {
+        "on": "hit",
+        "p": 0.7,
+        "to": "bloat"
+       },
+       {
+        "on": "miss",
+        "p": 0.4,
+        "end": 1.3
+       }
+      ]
+     }
+    ],
+    "cd": 6,
+    "seq": {
+     "bloat": [
+      {
+       "kind": "melee",
+       "color": "red",
+       "tele": 0.8,
+       "act": 0.28,
+       "dmg": 20,
+       "r": 130,
+       "half": 3.141592653589793,
+       "spin": true,
+       "track": 1.5,
+       "swing": [
+        1.5,
+        1.5
+       ],
+       "lunge": 0,
+       "down": true,
+       "low": true,
+       "st": {
+        "bleed": 14
+       },
+       "vfx": {
+        "name": "sweep",
+        "pal": "blood"
+       }
+      }
+     ]
+    }
    }
   ],
   "def": {
@@ -5634,7 +5893,7 @@
     "aura": "#e05060"
    },
    "hp": 2440,
-   "dmgK": 1.2
+   "dmgK": 1.392
   }
  },
  "lantern_eater": {
@@ -6828,7 +7087,7 @@
   "atk": {
    "away": {
     "rec": 0.65,
-    "w": 1.2
+    "w": 0.6
    },
    "staff": {
     "s": {
@@ -6986,36 +7245,45 @@
    {
     "id": "eelstep",
     "min": 0,
-    "max": 240,
-    "w": 1.6,
-    "rec": 0.9,
+    "max": 255,
+    "w": 2.4,
+    "rec": 1.05,
     "steps": [
      {
       "kind": "blink",
-      "tele": 0.4,
+      "color": "white",
+      "tele": 0.5,
       "act": 0.25,
-      "dist": 250,
-      "behind": false,
-      "color": "white"
+      "dist": 100,
+      "behind": true
      },
      {
-      "kind": "spit",
-      "tele": 0.75,
-      "dmg": 6,
-      "n": 2,
-      "r": 78,
-      "life": 5,
-      "col": "#8ab040",
-      "spread": 130,
+      "kind": "melee",
+      "color": "red",
+      "tele": 0.8,
+      "act": 0.28,
+      "dmg": 20,
+      "r": 135,
+      "half": 3.141592653589793,
+      "spin": true,
+      "track": 1.5,
+      "swing": [
+       1.5,
+       1.5
+      ],
+      "lunge": 0,
+      "down": true,
+      "low": true,
       "st": {
        "poison": 22
       },
-      "color": "red",
-      "act": 0.1,
-      "track": 4
+      "vfx": {
+       "name": "sweep",
+       "pal": "venom"
+      }
      }
     ],
-    "cd": 6
+    "cd": 4
    },
    {
     "id": "staffcombo",
@@ -7244,10 +7512,50 @@
       "life": 2.2
      }
     ]
+   },
+   {
+    "id": "wellrise",
+    "min": 280,
+    "max": 900,
+    "w": 2.6,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.7,
+      "act": 0.25,
+      "dist": 90,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.85,
+      "act": 0.13,
+      "dmg": 26,
+      "r": 130,
+      "half": 0.9,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 160,
+      "down": true,
+      "low": false,
+      "track": 4.5,
+      "trk": "late",
+      "st": {
+       "poison": 18
+      },
+      "vfx": "heavy"
+     }
+    ],
+    "cd": 6
    }
   ],
   "def": {
-   "dmgK": 1.265,
+   "dmgK": 1.328,
    "hp": 2330,
    "stage": {
     "tele": 1.3,
@@ -11534,7 +11842,12 @@
     "aura": "#9fc8ff"
    },
    "hp": 3530,
-   "dmgK": 1.71
+   "dmgK": 1.778,
+   "dtres": {
+    "slash": 0.93,
+    "pierce": 0.88,
+    "strike": 1.15
+   }
   }
  },
  "halkyon": {
@@ -16614,7 +16927,11 @@
     "push": 750,
     "aura": "#9a6ad0"
    },
-   "hp": 4400
+   "hp": 4400,
+   "dtres": {
+    "slash": 0.93,
+    "strike": 1.12
+   }
   },
   "remove": [
    "sweep",
@@ -16800,6 +17117,10 @@
     "r": 340,
     "push": 800,
     "aura": "#9a6ad0"
+   },
+   "dtres": {
+    "slash": 0.97,
+    "strike": 1.1
    }
   },
   "add": [
@@ -17248,6 +17569,9 @@
       "tele": 0.7
      }
     }
+   },
+   "roll": {
+    "w": 0.9
    }
   },
   "add": [
@@ -17510,13 +17834,51 @@
       }
      }
     ]
+   },
+   {
+    "id": "wallkick",
+    "min": 0,
+    "max": 200,
+    "w": 2.2,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.12,
+      "act": 0.25,
+      "dist": 200,
+      "behind": false
+     },
+     {
+      "kind": "leap",
+      "color": "red",
+      "tele": 0.75,
+      "act": 0.12,
+      "dmg": 22,
+      "r": 82,
+      "maxDist": 340,
+      "h": 130,
+      "down": false,
+      "st": {
+       "bleed": 20
+      }
+     }
+    ],
+    "cd": 3
    }
   ],
   "def": {
-   "hp": 1710
+   "hp": 1710,
+   "dmgK": 1.539
   }
  },
  "inv_selia": {
+  "atk": {
+   "away": {
+    "w": 1.0
+   }
+  },
   "remove": [
    "sweep"
   ],
@@ -17762,10 +18124,59 @@
       "zone": null
      }
     ]
+   },
+   {
+    "id": "falsestar",
+    "min": 0,
+    "max": 400,
+    "w": 2.6,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.15,
+      "act": 0.25,
+      "dist": 280,
+      "behind": false
+     },
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.45,
+      "act": 0.25,
+      "dist": 110,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.6,
+      "act": 0.13,
+      "dmg": 28,
+      "r": 150,
+      "half": 1.2,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 270,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "el": "star",
+      "vfx": {
+       "name": "arc",
+       "pal": "star"
+      }
+     }
+    ],
+    "cd": 3
    }
   ],
   "def": {
-   "hp": 1870
+   "hp": 1870,
+   "dmgK": 1.525
   }
  },
  "inv_drago": {
@@ -17786,7 +18197,8 @@
     }
    },
    "roll": {
-    "rec": 0.55
+    "rec": 0.55,
+    "w": 0.7
    },
    "ashpot": {
     "s": {
@@ -17952,8 +18364,63 @@
      }
     ],
     "cd": 7
+   },
+   {
+    "id": "horn_shove",
+    "min": 0,
+    "max": 220,
+    "w": 2.4,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "charge",
+      "color": "orange",
+      "tele": 0.75,
+      "act": 0.28,
+      "dmg": 28,
+      "speed": 560,
+      "w": 0,
+      "turn": 0,
+      "col": "#ffb060",
+      "down": false,
+      "low": false,
+      "br": [
+       {
+        "on": "near",
+        "p": 0.45,
+        "to": "hook"
+       }
+      ]
+     }
+    ],
+    "cd": 3,
+    "seq": {
+     "hook": [
+      {
+       "kind": "melee",
+       "color": "white",
+       "tele": 0.6,
+       "act": 0.13,
+       "dmg": 30,
+       "r": 140,
+       "half": 0.8,
+       "swing": [
+        1.9,
+        -1.7
+       ],
+       "lunge": 200,
+       "down": false,
+       "low": false,
+       "track": 4.5,
+       "vfx": "heavy"
+      }
+     ]
+    }
    }
-  ]
+  ],
+  "def": {
+   "dmgK": 1.445
+  }
  },
  "inv_marka": {
   "atk": {
@@ -17967,7 +18434,8 @@
     "rec": 0.9
    },
    "roll": {
-    "rec": 0.55
+    "rec": 0.55,
+    "w": 1.2
    },
    "dark": {
     "s": {
@@ -17976,6 +18444,9 @@
      }
     },
     "rec": 0.97
+   },
+   "snuff": {
+    "w": 1.8
    }
   },
   "add": [
@@ -18040,7 +18511,7 @@
        "half": 1.3,
        "lunge": 80,
        "low": true,
-       "vfx": "sweep",
+       "vfx": "tail",
        "act": 0.13,
        "track": 4.5,
        "swing": [
@@ -18204,11 +18675,122 @@
       "speed": 340
      }
     ]
+   },
+   {
+    "id": "lamprush",
+    "min": 280,
+    "max": 760,
+    "w": 3.2,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "charge",
+      "color": "orange",
+      "tele": 0.8,
+      "act": 0.85,
+      "dmg": 26,
+      "speed": 700,
+      "w": 0,
+      "turn": 0,
+      "col": "#8a6ad0",
+      "down": false,
+      "low": false
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.6,
+      "act": 0.13,
+      "dmg": 24,
+      "r": 165,
+      "half": 1.3,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 200,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "st": {
+       "eat": 20
+      },
+      "vfx": "arc",
+      "br": [
+       {
+        "on": "far",
+        "p": 0.5,
+        "to": "again",
+        "d": 150
+       }
+      ]
+     }
+    ],
+    "cd": 3.5,
+    "seq": {
+     "again": [
+      {
+       "kind": "charge",
+       "color": "orange",
+       "tele": 0.75,
+       "act": 0.6,
+       "dmg": 24,
+       "speed": 700,
+       "w": 0,
+       "turn": 0,
+       "col": "#8a6ad0",
+       "down": false,
+       "low": false
+      }
+     ]
+    }
+   },
+   {
+    "id": "wickstep",
+    "min": 0,
+    "max": 420,
+    "w": 3.2,
+    "rec": 0.9,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.35,
+      "act": 0.25,
+      "dist": 100,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 22,
+      "r": 150,
+      "half": 0.8,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 120,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "st": {
+       "eat": 14
+      },
+      "vfx": {
+       "name": "arc",
+       "pal": "shadow"
+      }
+     }
+    ],
+    "cd": 2.5
    }
   ],
   "def": {
    "hp": 4320,
-   "dmgK": 2.04
+   "dmgK": 2.142
   }
  },
  "odel": {
@@ -19315,7 +19897,7 @@
       "half": 1.3,
       "lunge": 40,
       "low": true,
-      "vfx": "sweep",
+      "vfx": "tail",
       "act": 0.13,
       "track": 4.5,
       "swing": [
@@ -19656,7 +20238,6 @@
       "spin": true,
       "lunge": 0,
       "track": 0,
-      "vfx": "kick",
       "swing": [
        1.9,
        -1.7
@@ -19998,7 +20579,7 @@
       "r": 74,
       "half": 1.3,
       "lunge": -520,
-      "vfx": "force",
+      "vfx": "bash",
       "act": 0.13,
       "track": 4.5,
       "swing": [
@@ -20709,7 +21290,7 @@
       "r": 108,
       "half": 1.3,
       "lunge": -540,
-      "vfx": "force",
+      "vfx": "bash",
       "act": 0.13,
       "track": 4.5,
       "swing": [
@@ -21410,7 +21991,6 @@
       "lunge": 0,
       "track": 0,
       "down": true,
-      "vfx": "kick",
       "swing": [
        1.9,
        -1.7
@@ -21999,11 +22579,115 @@
      }
     ],
     "cd": 5
+   },
+   {
+    "id": "surrender",
+    "min": 0,
+    "max": 260,
+    "w": 2.2,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "wait",
+      "color": "white",
+      "tele": 1.0,
+      "act": 0.05
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.6,
+      "act": 0.13,
+      "dmg": 9,
+      "r": 125,
+      "half": 0.7,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 40,
+      "down": false,
+      "low": true,
+      "track": 4.5,
+      "vfx": {
+       "name": "arc",
+       "pal": "sand"
+      }
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.65,
+      "act": 0.2,
+      "dmg": 30,
+      "dist": 240,
+      "len": 100,
+      "w": 16,
+      "track": 3.5,
+      "vfx": "lance",
+      "st": {
+       "bleed": 20
+      },
+      "br": [
+       {
+        "on": "hit",
+        "p": 0.6,
+        "to": "gloat"
+       },
+       {
+        "on": "miss",
+        "p": 0.6,
+        "end": 1.5
+       }
+      ]
+     }
+    ],
+    "p2": true,
+    "cd": 8,
+    "seq": {
+     "gloat": [
+      {
+       "kind": "melee",
+       "color": "white",
+       "tele": 0.65,
+       "act": 0.13,
+       "dmg": 22,
+       "r": 140,
+       "half": 1.0,
+       "swing": [
+        1.9,
+        -1.7
+       ],
+       "lunge": 200,
+       "down": false,
+       "low": false,
+       "track": 4.5,
+       "vfx": "arc"
+      }
+     ]
+    }
    }
   ],
   "def": {
    "hp": 820,
-   "dmgK": 1.09
+   "dmgK": 1.145,
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 230,
+    "push": 550,
+    "aura": "#c8a070",
+    "fx": [
+     [
+      "impact",
+      "sand",
+      110,
+      "ground"
+     ]
+    ]
+   }
   }
  },
  "moth_queen": {
@@ -22442,11 +23126,77 @@
       }
      ]
     }
+   },
+   {
+    "id": "collapse",
+    "min": 130,
+    "max": 700,
+    "w": 2.8,
+    "rec": 2.3,
+    "steps": [
+     {
+      "kind": "charge",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.85,
+      "dmg": 34,
+      "speed": 640,
+      "w": 0,
+      "turn": 0,
+      "col": "#c8b8a0",
+      "down": true,
+      "low": false
+     },
+     {
+      "kind": "melee",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.28,
+      "dmg": 26,
+      "r": 150,
+      "half": 3.141592653589793,
+      "spin": true,
+      "track": 1.5,
+      "swing": [
+       1.5,
+       1.5
+      ],
+      "lunge": 0,
+      "down": true,
+      "low": false,
+      "vfx": {
+       "name": "sweep",
+       "dust": "earth"
+      }
+     }
+    ],
+    "p2": true,
+    "cd": 5
    }
   ],
   "def": {
-   "dmgK": 1.085,
-   "hp": 1420
+   "dmgK": 1.172,
+   "hp": 1420,
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 260,
+    "push": 650,
+    "aura": "#c8a878",
+    "shift": {
+     "speed": 0.8
+    },
+    "fx": [
+     [
+      "impact",
+      "stone",
+      150,
+      "ground"
+     ]
+    ]
+   }
   }
  },
  "bat_mother": {
@@ -22734,11 +23484,103 @@
       "h": 90
      }
     ]
+   },
+   {
+    "id": "roost",
+    "min": 0,
+    "max": 420,
+    "w": 2.6,
+    "rec": 1.25,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.45,
+      "act": 0.25,
+      "dist": 260,
+      "behind": false
+     },
+     {
+      "kind": "rain",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.2,
+      "dmg": 13,
+      "n": 5,
+      "r": 42,
+      "spread": 150,
+      "fx": "#a8907a",
+      "vfx": "rock",
+      "down": false
+     },
+     {
+      "kind": "leap",
+      "color": "red",
+      "tele": 0.85,
+      "act": 0.12,
+      "dmg": 27,
+      "r": 98,
+      "maxDist": 440,
+      "h": 170,
+      "down": true,
+      "br": [
+       {
+        "on": "near",
+        "p": 0.45,
+        "to": "snap"
+       }
+      ]
+     }
+    ],
+    "p2": true,
+    "cd": 7,
+    "seq": {
+     "snap": [
+      {
+       "kind": "melee",
+       "color": "white",
+       "tele": 0.6,
+       "act": 0.13,
+       "dmg": 18,
+       "r": 125,
+       "half": 0.8,
+       "swing": [
+        1.9,
+        -1.7
+       ],
+       "lunge": 200,
+       "down": false,
+       "low": false,
+       "track": 4.5,
+       "vfx": "bite",
+       "st": {
+        "bleed": 14
+       }
+      }
+     ]
+    }
    }
   ],
   "def": {
    "hp": 1420,
-   "dmgK": 1.229
+   "dmgK": 1.168,
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 260,
+    "push": 600,
+    "aura": "#9a5a70",
+    "fx": [
+     [
+      "uprock",
+      "stone",
+      80,
+      "ground"
+     ]
+    ]
+   }
   }
  },
  "castle_headsman": {
@@ -23034,11 +23876,104 @@
       "w": 40
      }
     ]
+   },
+   {
+    "id": "count",
+    "min": 0,
+    "max": 210,
+    "w": 2.6,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.7,
+      "act": 0.13,
+      "dmg": 10,
+      "r": 120,
+      "half": 0.7,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 60,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "vfx": "bash"
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.7,
+      "act": 0.13,
+      "dmg": 10,
+      "r": 120,
+      "half": 0.7,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "lunge": 60,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "vfx": "bash"
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 1.1,
+      "act": 0.13,
+      "dmg": 50,
+      "r": 190,
+      "half": 0.5,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 200,
+      "down": true,
+      "low": false,
+      "track": 4.5,
+      "trk": "late",
+      "vfx": {
+       "name": "heavy",
+       "with": "slam"
+      },
+      "br": [
+       {
+        "on": "miss",
+        "p": 0.6,
+        "end": 1.9
+       }
+      ]
+     }
+    ],
+    "p2": true,
+    "cd": 5
    }
   ],
   "def": {
-   "dmgK": 1.241,
-   "hp": 2020
+   "dmgK": 1.266,
+   "hp": 2020,
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 260,
+    "push": 650,
+    "aura": "#c86a5a",
+    "fx": [
+     [
+      "toll",
+      "blood",
+      150,
+      "ground"
+     ]
+    ]
+   }
   }
  },
  "toad_king": {
@@ -24505,9 +25440,9 @@
   ],
   "def": {
    "hp": 2690,
-   "dmgK": 1.247,
+   "dmgK": 1.347,
    "res": {
-    "phys": 0.76,
+    "phys": 0.86,
     "frost": 1.25,
     "fire": 1.12
    }
@@ -24881,11 +25816,40 @@
    }
   },
   "def": {
-   "dmgK": 1.606,
+   "dmgK": 1.734,
    "hp": 2810,
    "res": {
     "phys": 0.78,
     "frost": 1.3
+   },
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 300,
+    "push": 700,
+    "aura": "#e8c860",
+    "shift": {
+     "speed": 1.4,
+     "res": {
+      "phys": 0.9
+     },
+     "dtres": {
+      "slash": 1.05,
+      "pierce": 1.05,
+      "strike": 1.05
+     },
+     "temper": "stalker"
+    },
+    "fx": [
+     [
+      "shed",
+      "earth",
+      170,
+      "top"
+     ]
+    ]
    }
   },
   "remove": [
@@ -25084,6 +26048,71 @@
       "track": 4
      }
     ]
+   },
+   {
+    "id": "flight",
+    "min": 0,
+    "max": 560,
+    "w": 2.4,
+    "rec": 1.45,
+    "steps": [
+     {
+      "kind": "leap",
+      "color": "red",
+      "tele": 0.95,
+      "act": 0.12,
+      "dmg": 24,
+      "r": 120,
+      "maxDist": 520,
+      "h": 170,
+      "down": true,
+      "vfx": {
+       "name": "land",
+       "dust": "earth"
+      }
+     },
+     {
+      "kind": "leap",
+      "color": "red",
+      "tele": 0.8,
+      "act": 0.12,
+      "dmg": 24,
+      "r": 120,
+      "maxDist": 420,
+      "h": 150,
+      "down": true,
+      "vfx": {
+       "name": "land",
+       "dust": "earth"
+      },
+      "br": [
+       {
+        "on": "far",
+        "p": 0.5,
+        "to": "dart"
+       }
+      ]
+     }
+    ],
+    "p2": true,
+    "cd": 6,
+    "seq": {
+     "dart": [
+      {
+       "kind": "charge",
+       "color": "red",
+       "tele": 0.75,
+       "act": 0.6,
+       "dmg": 26,
+       "speed": 640,
+       "w": 0,
+       "turn": 0,
+       "col": "#e8c860",
+       "down": true,
+       "low": false
+      }
+     ]
+    }
    }
   ]
  },
@@ -25532,6 +26561,82 @@
       ]
      }
     ]
+   },
+   {
+    "id": "afterimage",
+    "min": 0,
+    "max": 230,
+    "w": 2.4,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 22,
+      "r": 145,
+      "half": 1.0,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 220,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "vfx": {
+       "name": "arc",
+       "pal": "fire"
+      }
+     },
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.3,
+      "act": 0.25,
+      "dist": 220,
+      "behind": false
+     },
+     {
+      "kind": "rain",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.2,
+      "dmg": 28,
+      "n": 1,
+      "r": 96,
+      "spread": 0,
+      "fx": "#ffb060",
+      "el": "fire",
+      "vfx": "flame",
+      "down": false
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.65,
+      "act": 0.2,
+      "dmg": 28,
+      "dist": 280,
+      "len": 100,
+      "w": 20,
+      "track": 3.5,
+      "vfx": {
+       "name": "lance",
+       "pal": "fire"
+      },
+      "br": [
+       {
+        "on": "miss",
+        "p": 0.5,
+        "end": 1.4
+       }
+      ]
+     }
+    ],
+    "p2": true,
+    "cd": 6
    }
   ],
   "def": {
@@ -25541,6 +26646,23 @@
     "fire": 0.5,
     "frost": 1.25,
     "phys": 0.94
+   },
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 260,
+    "push": 650,
+    "aura": "#ffb060",
+    "fx": [
+     [
+      "ember-burst",
+      "fire",
+      60,
+      "top"
+     ]
+    ]
    }
   }
  },
@@ -26841,12 +27963,29 @@
  },
  "tusk_king": {
   "def": {
-   "dmgK": 1.005,
+   "dmgK": 1.035,
    "hp": 5260,
    "res": {
     "fire": 0.4,
     "frost": 1.3,
     "holy": 1.24
+   },
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 750,
+    "aura": "#ff6a2a",
+    "fx": [
+     [
+      "blaze",
+      "fire",
+      90,
+      "ground"
+     ]
+    ]
    }
   },
   "remove": [
@@ -27231,6 +28370,57 @@
       }
      }
     ]
+   },
+   {
+    "id": "firelanes",
+    "min": 0,
+    "max": 640,
+    "w": 2.2,
+    "rec": 1.45,
+    "steps": [
+     {
+      "kind": "charge",
+      "color": "orange",
+      "tele": 0.85,
+      "act": 0.75,
+      "dmg": 32,
+      "speed": 660,
+      "w": 0,
+      "turn": 0,
+      "col": "#ff6a2a",
+      "down": false,
+      "low": false,
+      "trail": {
+       "r": 46,
+       "dmg": 5,
+       "life": 4,
+       "col": "#ff6a2a"
+      },
+      "el": "fire"
+     },
+     {
+      "kind": "charge",
+      "color": "red",
+      "tele": 0.75,
+      "act": 0.75,
+      "dmg": 32,
+      "speed": 660,
+      "w": 0,
+      "turn": 0,
+      "col": "#ff6a2a",
+      "down": true,
+      "low": false,
+      "trail": {
+       "r": 46,
+       "dmg": 5,
+       "life": 4,
+       "col": "#ff6a2a"
+      },
+      "el": "fire"
+     }
+    ],
+    "p2": true,
+    "cd": 9
    }
   ]
  },
@@ -28638,7 +29828,12 @@
   },
   "def": {
    "hp": 2390,
-   "dmgK": 1.045
+   "dmgK": 1.045,
+   "res": {
+    "frost": 0.3,
+    "fire": 1.3,
+    "holy": 1.2
+   }
   },
   "remove": [
    "sweep",
@@ -29883,9 +31078,46 @@
   ]
  },
  "throne_statue": {
+  "atk": {
+   "heavy": {
+    "upTo": 1
+   },
+   "grind": {
+    "upTo": 1
+   }
+  },
   "def": {
    "hp": 4140,
-   "dmgK": 1.219
+   "dmgK": 1.317,
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 300,
+    "push": 750,
+    "aura": "#ffe0a0",
+    "shift": {
+     "speed": 1.5,
+     "res": {
+      "phys": 0.75
+     },
+     "dtres": {
+      "slash": 1.2,
+      "pierce": 1.05,
+      "strike": 1.0
+     },
+     "temper": "duelist"
+    },
+    "fx": [
+     [
+      "shed",
+      "stone",
+      190,
+      "top"
+     ]
+    ]
+   }
   },
   "remove": [
    "lowhigh"
@@ -30245,6 +31477,72 @@
       ]
      }
     ]
+   },
+   {
+    "id": "bared",
+    "min": 0,
+    "max": 250,
+    "w": 3.0,
+    "rec": 1.15,
+    "steps": [
+     {
+      "kind": "thrust",
+      "color": "white",
+      "tele": 0.7,
+      "act": 0.2,
+      "dmg": 26,
+      "dist": 130,
+      "len": 120,
+      "w": 24,
+      "track": 3.5,
+      "vfx": "lance"
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.6,
+      "act": 0.13,
+      "dmg": 26,
+      "r": 190,
+      "half": 1.1,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "lunge": 260,
+      "down": false,
+      "low": true,
+      "track": 4.5,
+      "vfx": "arc"
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.8,
+      "act": 0.13,
+      "dmg": 34,
+      "r": 200,
+      "half": 0.7,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 300,
+      "down": true,
+      "low": false,
+      "track": 4.5,
+      "vfx": "heavy",
+      "br": [
+       {
+        "on": "miss",
+        "p": 0.5,
+        "end": 1.4
+       }
+      ]
+     }
+    ],
+    "p2": true,
+    "basic": true
    }
   ]
  },
@@ -30870,7 +32168,6 @@
       "lunge": 0,
       "track": 0,
       "el": "frost",
-      "vfx": "kick",
       "st": {
        "frost": 20
       },
@@ -31137,6 +32434,10 @@
       "rad": 92,
       "col": "#e8dcc0",
       "size": 14,
+      "vfx": {
+       "name": "orb",
+       "pal": "sand"
+      },
       "color": "red",
       "spin": 2.0,
       "grow": 0,
@@ -31190,7 +32491,7 @@
    }
   },
   "def": {
-   "dmgK": 1.739,
+   "dmgK": 1.704,
    "hp": 5190,
    "stage": {
     "tele": 1.3,
@@ -31203,6 +32504,10 @@
    "res": {
     "frost": 0.4,
     "fire": 1.4
+   },
+   "dtres": {
+    "slash": 0.97,
+    "strike": 1.1
    }
   },
   "add": [
@@ -34429,6 +35734,11 @@
     "r": 340,
     "push": 750,
     "aura": "#a8dcff"
+   },
+   "dtres": {
+    "slash": 0.93,
+    "pierce": 0.9,
+    "strike": 1.15
    }
   },
   "remove": [
@@ -34436,8 +35746,17 @@
   ]
  },
  "watch_captain": {
+  "atk": {
+   "kick": {
+    "s": {
+     "1": {
+      "dist": 130
+     }
+    }
+   }
+  },
   "def": {
-   "dmgK": 0.98,
+   "dmgK": 1.058,
    "hp": 5530,
    "stage": {
     "tele": 1.3,
@@ -34789,12 +36108,95 @@
       "el": "frost"
      }
     ]
+   },
+   {
+    "id": "ropearrow",
+    "min": 0,
+    "max": 520,
+    "w": 3.4,
+    "rec": 0.95,
+    "steps": [
+     {
+      "kind": "shards",
+      "color": "white",
+      "tele": 0.7,
+      "dmg": 16,
+      "n": 1,
+      "spread": 0,
+      "speed": 820,
+      "home": 0,
+      "size": 8,
+      "pcol": "#d8c8a0",
+      "track": 5,
+      "arrow": true,
+      "act": 0.1,
+      "life": 2.2
+     },
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.45,
+      "act": 0.25,
+      "dist": 90,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 28,
+      "r": 104,
+      "half": 1.2,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 180,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "vfx": "bash",
+      "br": [
+       {
+        "on": "hit",
+        "p": 0.5,
+        "to": "loose2"
+       }
+      ]
+     }
+    ],
+    "cd": 4,
+    "seq": {
+     "loose2": [
+      {
+       "kind": "shards",
+       "color": "white",
+       "tele": 0.65,
+       "dmg": 26,
+       "n": 1,
+       "spread": 0,
+       "speed": 700,
+       "home": 0,
+       "size": 8,
+       "pcol": "#bfe0ff",
+       "track": 5,
+       "arrow": true,
+       "el": "frost",
+       "st": {
+        "frost": 12
+       },
+       "act": 0.1,
+       "life": 2.2
+      }
+     ]
+    }
    }
   ]
  },
  "spire_gate": {
   "def": {
-   "dmgK": 1.472,
+   "dmgK": 1.546,
    "hp": 5700,
    "stage": {
     "tele": 1.3,
@@ -34809,6 +36211,11 @@
     "star": 0.4,
     "fire": 1.2,
     "holy": 0.8
+   },
+   "dtres": {
+    "slash": 0.98,
+    "pierce": 0.95,
+    "strike": 1.1
    }
   },
   "remove": [
@@ -38294,6 +39701,9 @@
       "lunge": 120
      }
     }
+   },
+   "march": {
+    "upTo": 1
    }
   },
   "def": {
@@ -38302,6 +39712,27 @@
    "res": {
     "holy": 0.9,
     "phys": 0.85
+   },
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 750,
+    "aura": "#d8c8ff",
+    "shift": {
+     "speed": 1.35,
+     "temper": "duelist"
+    },
+    "fx": [
+     [
+      "upghost",
+      "ghostly",
+      80,
+      "ground"
+     ]
+    ]
    }
   },
   "remove": [
@@ -38678,6 +40109,75 @@
       "down": false
      }
     ]
+   },
+   {
+    "id": "lastrow",
+    "min": 0,
+    "max": 520,
+    "w": 2.2,
+    "rec": 1.4,
+    "steps": [
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 1.1,
+      "act": 0.78,
+      "dmg": 22,
+      "n": 9,
+      "rows": 5,
+      "fan": 2.2,
+      "gap": 66,
+      "r": 44,
+      "delay": 0.07,
+      "col": "#d8c8ff",
+      "down": false,
+      "track": 4,
+      "vfx": "hands"
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 34,
+      "r": 185,
+      "half": 1.2,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 260,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "vfx": "heavy",
+      "br": [
+       {
+        "on": "far",
+        "p": 0.6,
+        "to": "stride"
+       }
+      ]
+     }
+    ],
+    "p2": true,
+    "cd": 8,
+    "seq": {
+     "stride": [
+      {
+       "kind": "thrust",
+       "color": "orange",
+       "tele": 0.65,
+       "act": 0.2,
+       "dmg": 32,
+       "dist": 260,
+       "len": 120,
+       "w": 22,
+       "track": 3.5,
+       "vfx": "lance"
+      }
+     ]
+    }
    }
   ]
  },
@@ -40111,7 +41611,11 @@
     "push": 700,
     "aura": "#c8ff9a"
    },
-   "hp": 6390
+   "hp": 6390,
+   "dtres": {
+    "slash": 1.21,
+    "pierce": 1.1
+   }
   },
   "remove": [
    "sweep",
@@ -45152,7 +46656,8 @@
     "phys": 1.0,
     "frost": 1.0,
     "lightning": 1.0
-   }
+   },
+   "keepDist": 225
   }
  },
  "md_prophet": {
@@ -45687,6 +47192,10 @@
     "r": 320,
     "push": 750,
     "aura": "#ff7a2a"
+   },
+   "dtres": {
+    "slash": 0.97,
+    "strike": 1.1
    }
   },
   "remove": [
@@ -47550,7 +49059,7 @@
        "lunge": 40,
        "low": true,
        "vfx": {
-        "name": "sweep",
+        "name": "tail",
         "pal": "frost"
        },
        "el": "frost",
@@ -47928,6 +49437,9 @@
   "atk": {
    "flask": {
     "rec": 0.55
+   },
+   "roll": {
+    "w": 0.9
    }
   },
   "add": [
@@ -48188,13 +49700,75 @@
       "behind": false
      }
     ]
+   },
+   {
+    "id": "underpass",
+    "min": 0,
+    "max": 200,
+    "w": 2.0,
+    "rec": 0.95,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.2,
+      "act": 0.25,
+      "dist": 90,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.6,
+      "act": 0.13,
+      "dmg": 18,
+      "r": 98,
+      "half": 1.2,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 180,
+      "down": false,
+      "low": true,
+      "track": 4.5,
+      "vfx": "arc",
+      "st": {
+       "bleed": 14
+      }
+     },
+     {
+      "kind": "thrust",
+      "color": "white",
+      "tele": 0.5,
+      "act": 0.2,
+      "dmg": 18,
+      "dist": 110,
+      "len": 100,
+      "w": 14,
+      "track": 3.5,
+      "st": {
+       "bleed": 14
+      }
+     }
+    ],
+    "cd": 3
    }
   ],
   "def": {
-   "hp": 1600
+   "hp": 1600,
+   "dmgK": 1.07
   }
  },
  "ev_hn_vessa": {
+  "atk": {
+   "roll": {
+    "w": 0.7
+   },
+   "darts": {
+    "w": 2.2
+   }
+  },
   "remove": [
    "bolts",
    "glass"
@@ -48464,16 +50038,99 @@
       "act": 0.2
      }
     ]
+   },
+   {
+    "id": "glassreturn",
+    "min": 0,
+    "max": 258,
+    "w": 3.2,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.15,
+      "act": 0.25,
+      "dist": 260,
+      "behind": false
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.75,
+      "act": 0.2,
+      "dmg": 30,
+      "dist": 320,
+      "len": 90,
+      "w": 18,
+      "track": 3.5,
+      "el": "star",
+      "vfx": {
+       "name": "lance",
+       "pal": "glass"
+      }
+     }
+    ],
+    "cd": 3
+   },
+   {
+    "id": "glassflight",
+    "min": 280,
+    "max": 520,
+    "w": 2.6,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.45,
+      "act": 0.25,
+      "dist": 210,
+      "behind": false
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.8,
+      "act": 0.2,
+      "dmg": 30,
+      "dist": 330,
+      "len": 90,
+      "w": 18,
+      "track": 3.5,
+      "el": "star",
+      "vfx": {
+       "name": "lance",
+       "pal": "glass"
+      },
+      "br": [
+       {
+        "on": "miss",
+        "p": 0.5,
+        "end": 1.4
+       }
+      ]
+     }
+    ],
+    "cd": 4
    }
   ],
   "def": {
-   "hp": 1840
+   "hp": 1840,
+   "keepDist": 200,
+   "dmgK": 1.16
   }
  },
  "ev_hn_ludrec": {
   "atk": {
    "flask": {
     "rec": 0.55
+   },
+   "roll": {
+    "w": 0.7
+   },
+   "art": {
+    "w": 1.8
    }
   },
   "remove": [
@@ -48695,10 +50352,43 @@
       "behind": false
      }
     ]
+   },
+   {
+    "id": "ashtackle",
+    "min": 0,
+    "max": 200,
+    "w": 3.2,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.15,
+      "act": 0.25,
+      "dist": 190,
+      "behind": false
+     },
+     {
+      "kind": "charge",
+      "color": "orange",
+      "tele": 0.75,
+      "act": 0.36,
+      "dmg": 34,
+      "speed": 620,
+      "w": 0,
+      "turn": 0,
+      "col": "#ff8a4a",
+      "down": true,
+      "low": false,
+      "el": "fire"
+     }
+    ],
+    "cd": 3
    }
   ],
   "def": {
-   "hp": 3240
+   "hp": 3240,
+   "dmgK": 1.334
   }
  },
  "ev_proc_lead": {
@@ -51097,8 +52787,133 @@
       ]
      }
     ]
+   },
+   {
+    "id": "stutter",
+    "min": 0,
+    "max": 180,
+    "w": 2.4,
+    "rec": 1.75,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 16,
+      "r": 108,
+      "half": 0.95,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 190,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "vfx": "arc"
+     },
+     {
+      "kind": "wait",
+      "color": "white",
+      "tele": 0.5,
+      "act": 0.05
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.55,
+      "act": 0.13,
+      "dmg": 18,
+      "r": 108,
+      "half": 0.95,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "lunge": 200,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "vfx": "arc"
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.55,
+      "act": 0.13,
+      "dmg": 18,
+      "r": 108,
+      "half": 0.95,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 160,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "vfx": "arc"
+     },
+     {
+      "kind": "wait",
+      "color": "white",
+      "tele": 0.7,
+      "act": 0.05
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.55,
+      "act": 0.13,
+      "dmg": 28,
+      "r": 122,
+      "half": 0.8,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "lunge": 280,
+      "down": true,
+      "low": false,
+      "track": 4.5,
+      "vfx": "heavy",
+      "br": [
+       {
+        "on": "miss",
+        "p": 0.6,
+        "end": 2.1
+       }
+      ]
+     }
+    ],
+    "p2": true,
+    "cd": 6
    }
-  ]
+  ],
+  "def": {
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 230,
+    "push": 600,
+    "aura": "#e8c878",
+    "shift": {
+     "temper": "feral"
+    },
+    "fx": [
+     [
+      "shard",
+      "iron",
+      90,
+      "top"
+     ]
+    ]
+   },
+   "dmgK": 1.05
+  }
  },
  "gl_iska": {
   "atk": {
@@ -51444,8 +53259,100 @@
       }
      }
     ]
+   },
+   {
+    "id": "floodlance",
+    "min": 0,
+    "max": 300,
+    "w": 2.6,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "thrust",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.2,
+      "dmg": 22,
+      "dist": 190,
+      "len": 130,
+      "w": 18,
+      "track": 3.5,
+      "vfx": {
+       "name": "lance",
+       "pal": "tide"
+      }
+     },
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 0.6,
+      "act": 0.57,
+      "dmg": 19,
+      "n": 6,
+      "rows": 1,
+      "fan": 0.0,
+      "gap": 64,
+      "r": 40,
+      "delay": 0.07,
+      "col": "#7ac0d8",
+      "down": false,
+      "track": 4,
+      "el": "tide"
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.7,
+      "act": 0.13,
+      "dmg": 24,
+      "r": 160,
+      "half": 1.3,
+      "swing": [
+       -1.9,
+       1.7
+      ],
+      "lunge": 60,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "vfx": {
+       "name": "arc",
+       "pal": "tide"
+      },
+      "br": [
+       {
+        "on": "far",
+        "p": 0.6,
+        "end": 1.2,
+        "d": 170
+       }
+      ]
+     }
+    ],
+    "p2": true,
+    "cd": 5
    }
-  ]
+  ],
+  "def": {
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 260,
+    "push": 650,
+    "aura": "#7ac0d8",
+    "fx": [
+     [
+      "gore",
+      "tide",
+      100,
+      "ground"
+     ]
+    ]
+   },
+   "dmgK": 1.03
+  }
  },
  "rl_bordan": {
   "atk": {
@@ -51753,13 +53660,99 @@
       "vfx": "slam"
      }
     ]
+   },
+   {
+    "id": "moored",
+    "min": 60,
+    "max": 620,
+    "w": 2.6,
+    "rec": 1.8,
+    "steps": [
+     {
+      "kind": "orbit",
+      "color": "red",
+      "tele": 1.0,
+      "act": 2.0,
+      "dmg": 22,
+      "n": 3,
+      "rad": 250,
+      "size": 20,
+      "spin": 2.4,
+      "grow": 0,
+      "col": "#8a94a0",
+      "move": 0
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.65,
+      "act": 0.2,
+      "dmg": 24,
+      "dist": 10,
+      "len": 330,
+      "w": 22,
+      "track": 3.5,
+      "vfx": "chainsnap"
+     }
+    ],
+    "p2": true,
+    "cd": 7
    }
-  ]
+  ],
+  "def": {
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 300,
+    "push": 750,
+    "aura": "#8aa0b0",
+    "shift": {
+     "speed": 0.45
+    },
+    "fx": [
+     [
+      "smash",
+      "iron",
+      80,
+      "ground"
+     ]
+    ]
+   },
+   "dmgK": 1.04
+  }
  },
  "rl_yarkun": {
   "def": {
    "dmgK": 1.509,
-   "hp": 5410
+   "hp": 5410,
+   "phases": true,
+   "stage": {
+    "tele": 1.3,
+    "act": 0.6,
+    "rec": 0.9,
+    "r": 320,
+    "push": 800,
+    "aura": "#d8ecff",
+    "shift": {
+     "speed": 0.8,
+     "res": {
+      "phys": 0.9,
+      "fire": 1.7,
+      "frost": 0.1
+     },
+     "temper": "bulwark"
+    },
+    "fx": [
+     [
+      "upice",
+      "frost",
+      110,
+      "ground"
+     ]
+    ]
+   }
   },
   "add": [
    {
@@ -52342,6 +54335,50 @@
       "vfx": "slam"
      }
     ]
+   },
+   {
+    "id": "snowroll",
+    "min": 100,
+    "max": 620,
+    "w": 2.0,
+    "rec": 1.75,
+    "steps": [
+     {
+      "kind": "charge",
+      "color": "red",
+      "tele": 1.0,
+      "act": 0.9,
+      "dmg": 38,
+      "speed": 480,
+      "w": 0,
+      "turn": 0,
+      "col": "#e8f4ff",
+      "down": true,
+      "low": false,
+      "vfx": {
+       "trail": "frosttrail"
+      },
+      "el": "frost",
+      "status": {
+       "frost": 18
+      }
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.6,
+      "dmg": 22,
+      "max": 230,
+      "waves": 1,
+      "gap": 0.55,
+      "speed": 280,
+      "el": "frost",
+      "vfx": "ice",
+      "act": 0.1
+     }
+    ],
+    "p2": true,
+    "cd": 8
    }
   ]
  },
@@ -52366,6 +54403,690 @@
   },
   "def": {
    "dmgK": 1.55
+  }
+ },
+ "nq_ravinel_foe": {
+  "remove": [
+   "cuts",
+   "roll"
+  ],
+  "add": [
+   {
+    "id": "sounding",
+    "min": 0,
+    "max": 210,
+    "w": 3,
+    "rec": 0.9,
+    "steps": [
+     {
+      "kind": "thrust",
+      "color": "white",
+      "tele": 0.6,
+      "dmg": 19,
+      "dist": 110,
+      "len": 150,
+      "w": 20,
+      "act": 0.16,
+      "track": 3.5
+     },
+     {
+      "kind": "thrust",
+      "color": "white",
+      "tele": 0.42,
+      "dmg": 19,
+      "dist": 120,
+      "len": 150,
+      "w": 20,
+      "act": 0.16,
+      "track": 3.5
+     }
+    ],
+    "br": [
+     {
+      "on": "miss",
+      "p": 0.5,
+      "to": "drag_back",
+      "rec": 1.05
+     },
+     {
+      "on": "hit",
+      "p": 0.35,
+      "to": "push_off",
+      "rec": 0.9
+     }
+    ],
+    "seq": {
+     "drag_back": [
+      {
+       "kind": "melee",
+       "color": "orange",
+       "tele": 0.6,
+       "dmg": 17,
+       "r": 150,
+       "half": 1.3,
+       "lunge": -260,
+       "low": true,
+       "vfx": "tail",
+       "act": 0.13,
+       "track": 4.5,
+       "swing": [
+        1.9,
+        -1.7
+       ]
+      }
+     ],
+     "push_off": [
+      {
+       "kind": "melee",
+       "color": "white",
+       "tele": 0.5,
+       "dmg": 12,
+       "r": 110,
+       "half": 1.0,
+       "lunge": -560,
+       "vfx": "arc",
+       "act": 0.13,
+       "track": 4.5,
+       "swing": [
+        1.9,
+        -1.7
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "gaff",
+    "min": 100,
+    "max": 300,
+    "w": 1.4,
+    "rec": 1.25,
+    "steps": [
+     {
+      "kind": "grab",
+      "tele": 0.95,
+      "dmg": 18,
+      "dist": 270,
+      "r": 42,
+      "hold": 0.6,
+      "col": "#5fc0b0",
+      "vfx": "chainsnap",
+      "color": "red",
+      "act": 0.3,
+      "track": 4
+     }
+    ],
+    "cd": 8
+   },
+   {
+    "id": "ebb_wave",
+    "min": 0,
+    "max": 270,
+    "w": 1.3,
+    "rec": 1.3,
+    "steps": [
+     {
+      "kind": "nova",
+      "tele": 0.95,
+      "dmg": 16,
+      "max": 270,
+      "speed": 260,
+      "waves": 2,
+      "gap": 0.75,
+      "el": "frost",
+      "st": {
+       "frost": 14
+      },
+      "color": "red",
+      "act": 0.1
+     }
+    ],
+    "cd": 8
+   },
+   {
+    "id": "mast_fall",
+    "min": 0,
+    "max": 190,
+    "w": 1.2,
+    "rec": 1.7,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 1.25,
+      "dmg": 36,
+      "r": 160,
+      "half": 0.36,
+      "lunge": 260,
+      "swing": [
+       -2.6,
+       0.4
+      ],
+      "vfx": {
+       "name": "heavy",
+       "pal": "frost"
+      },
+      "act": 0.13,
+      "track": 4.5
+     }
+    ],
+    "cd": 7
+   }
+  ],
+  "def": {
+   "hp": 2000,
+   "dmgK": 1.33
+  }
+ },
+ "nq_ottor_foe": {
+  "remove": [
+   "cuts",
+   "roll"
+  ],
+  "add": [
+   {
+    "id": "three_beats",
+    "min": 0,
+    "max": 170,
+    "w": 3,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.75,
+      "dmg": 22,
+      "r": 112,
+      "half": 0.9,
+      "lunge": 200,
+      "act": 0.13,
+      "track": 4.5,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "dmg": 22,
+      "r": 112,
+      "half": 0.9,
+      "lunge": 200,
+      "br": [
+       {
+        "on": [
+         "miss",
+         "far"
+        ],
+        "p": 0.6,
+        "end": 1.1,
+        "d": 110
+       }
+      ],
+      "act": 0.13,
+      "track": 4.5,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 1.0,
+      "dmg": 30,
+      "r": 124,
+      "half": 0.7,
+      "lunge": 260,
+      "vfx": "heavy",
+      "act": 0.13,
+      "track": 4.5,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     }
+    ]
+   },
+   {
+    "id": "elbow",
+    "min": 0,
+    "max": 90,
+    "w": 1.4,
+    "rec": 0.95,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "red",
+      "tele": 0.7,
+      "dmg": 12,
+      "r": 76,
+      "half": 1.2,
+      "lunge": 300,
+      "down": true,
+      "vfx": "bash",
+      "act": 0.13,
+      "track": 4.5,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     }
+    ]
+   },
+   {
+    "id": "low_toll",
+    "min": 0,
+    "max": 250,
+    "w": 1.3,
+    "rec": 1.5,
+    "steps": [
+     {
+      "kind": "nova",
+      "tele": 1.05,
+      "dmg": 20,
+      "max": 250,
+      "speed": 250,
+      "vfx": "toll",
+      "color": "red",
+      "act": 0.1,
+      "waves": 1,
+      "gap": 0.5
+     }
+    ],
+    "cd": 8,
+    "br": [
+     {
+      "on": "near",
+      "p": 0.45,
+      "to": "ladle",
+      "rec": 1.3
+     }
+    ],
+    "seq": {
+     "ladle": [
+      {
+       "kind": "melee",
+       "color": "orange",
+       "tele": 0.7,
+       "dmg": 18,
+       "r": 120,
+       "half": 1.4,
+       "lunge": 80,
+       "low": true,
+       "vfx": {
+        "name": "tail",
+        "pal": "fire"
+       },
+       "el": "fire",
+       "act": 0.13,
+       "track": 4.5,
+       "swing": [
+        1.9,
+        -1.7
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "last_strike",
+    "min": 0,
+    "max": 170,
+    "w": 1.2,
+    "rec": 1.9,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 1.4,
+      "dmg": 44,
+      "r": 140,
+      "half": 0.45,
+      "lunge": 240,
+      "swing": [
+       -2.6,
+       0.4
+      ],
+      "vfx": {
+       "name": "heavy",
+       "pal": "iron"
+      },
+      "act": 0.13,
+      "track": 4.5
+     }
+    ],
+    "cd": 8
+   },
+   {
+    "id": "slag",
+    "min": 150,
+    "max": 460,
+    "w": 1.4,
+    "rec": 1.1,
+    "steps": [
+     {
+      "kind": "spit",
+      "tele": 0.85,
+      "dmg": 16,
+      "n": 3,
+      "r": 40,
+      "col": "#ff9a4a",
+      "el": "fire",
+      "color": "red",
+      "act": 0.1,
+      "life": 3,
+      "spread": 0,
+      "track": 4
+     }
+    ],
+    "cd": 6
+   }
+  ],
+  "def": {
+   "hp": 1800,
+   "dmgK": 0.92
+  }
+ },
+ "nq_romilo_foe": {
+  "atk": {
+   "roll": {
+    "rec": 0.55
+   }
+  },
+  "remove": [
+   "cuts"
+  ],
+  "add": [
+   {
+    "id": "smile_cuts",
+    "min": 0,
+    "max": 130,
+    "w": 3,
+    "rec": 0.8,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.55,
+      "dmg": 21,
+      "r": 86,
+      "half": 1.1,
+      "lunge": 260,
+      "st": {
+       "bleed": 18
+      },
+      "act": 0.13,
+      "track": 4.5,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.36,
+      "dmg": 21,
+      "r": 86,
+      "half": 1.1,
+      "lunge": 260,
+      "st": {
+       "bleed": 18
+      },
+      "br": [
+       {
+        "on": [
+         "miss",
+         "far"
+        ],
+        "p": 0.55,
+        "end": 0.75,
+        "d": 80
+       }
+      ],
+      "act": 0.13,
+      "track": 4.5,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 0.4,
+      "dmg": 24,
+      "r": 90,
+      "half": 1.2,
+      "lunge": 280,
+      "st": {
+       "bleed": 22
+      },
+      "act": 0.13,
+      "track": 4.5,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     }
+    ],
+    "br": [
+     {
+      "on": "hit",
+      "p": 0.4,
+      "to": "pickpocket",
+      "rec": 0.8
+     }
+    ],
+    "seq": {
+     "pickpocket": [
+      {
+       "kind": "melee",
+       "color": "white",
+       "tele": 0.45,
+       "dmg": 14,
+       "r": 90,
+       "half": 0.9,
+       "lunge": -560,
+       "st": {
+        "bleed": 16
+       },
+       "act": 0.13,
+       "track": 4.5,
+       "swing": [
+        1.9,
+        -1.7
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "sand_in_eyes",
+    "min": 0,
+    "max": 160,
+    "w": 1.5,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "red",
+      "tele": 0.75,
+      "act": 0.4,
+      "dmg": 6,
+      "r": 150,
+      "half": 0.7,
+      "multi": true,
+      "vfx": "breath_sand",
+      "track": 4.5,
+      "lunge": 0,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     }
+    ],
+    "cd": 7,
+    "br": [
+     {
+      "on": "hit",
+      "p": 0.7,
+      "to": "behind",
+      "rec": 1.0
+     },
+     {
+      "on": "block",
+      "p": 0.6,
+      "to": "behind",
+      "rec": 1.0
+     }
+    ],
+    "seq": {
+     "behind": [
+      {
+       "kind": "blink",
+       "tele": 0.25,
+       "dist": 90,
+       "behind": true,
+       "color": "white",
+       "act": 0.1
+      },
+      {
+       "kind": "melee",
+       "color": "orange",
+       "tele": 0.7,
+       "dmg": 30,
+       "r": 96,
+       "half": 0.8,
+       "lunge": 200,
+       "vfx": "sting",
+       "st": {
+        "bleed": 30
+       },
+       "act": 0.13,
+       "track": 4.5,
+       "swing": [
+        1.9,
+        -1.7
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "scared_back",
+    "min": 0,
+    "max": 240,
+    "w": 1.3,
+    "rec": 1.05,
+    "steps": [
+     {
+      "kind": "wait",
+      "tele": 0.45,
+      "color": "white",
+      "act": 0.05
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.45,
+      "dmg": 8,
+      "r": 70,
+      "half": 0.8,
+      "lunge": -480,
+      "act": 0.13,
+      "track": 4.5,
+      "swing": [
+       1.9,
+       -1.7
+      ]
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.6,
+      "dmg": 27,
+      "dist": 260,
+      "len": 60,
+      "w": 20,
+      "vfx": "lance",
+      "st": {
+       "bleed": 24
+      },
+      "act": 0.16,
+      "track": 3.5
+     }
+    ],
+    "cd": 6
+   },
+   {
+    "id": "friends_gift",
+    "min": 180,
+    "max": 620,
+    "w": 1.5,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "shards",
+      "tele": 0.7,
+      "dmg": 15,
+      "n": 3,
+      "spread": 0.4,
+      "speed": 560,
+      "pcol": "#e0c080",
+      "size": 8,
+      "st": {
+       "bleed": 14
+      },
+      "color": "white",
+      "act": 0.1,
+      "track": 4,
+      "arrow": false,
+      "home": 0,
+      "life": 2.2
+     }
+    ],
+    "cd": 4
+   },
+   {
+    "id": "honest_one",
+    "min": 0,
+    "max": 140,
+    "w": 1.2,
+    "rec": 1.6,
+    "steps": [
+     {
+      "kind": "melee",
+      "color": "orange",
+      "tele": 1.2,
+      "dmg": 46,
+      "r": 112,
+      "half": 0.6,
+      "lunge": 300,
+      "swing": [
+       -2.6,
+       0.4
+      ],
+      "vfx": {
+       "name": "heavy",
+       "pal": "sand"
+      },
+      "st": {
+       "bleed": 40
+      },
+      "act": 0.13,
+      "track": 4.5
+     }
+    ],
+    "cd": 7
+   }
+  ],
+  "def": {
+   "hp": 2530,
+   "dmgK": 1.5
   }
  },
  "scarlet_tree": {
@@ -55664,7 +58385,7 @@
       "half": 1.5,
       "lunge": 60,
       "low": true,
-      "vfx": "sweep",
+      "vfx": "tail",
       "act": 0.13,
       "track": 4.5,
       "swing": [
@@ -56313,10 +59034,16 @@
       "r": 104,
       "half": 0.7,
       "lunge": 200,
-      "vfx": {
-       "name": "slam",
-       "pal": "frost"
-      },
+      "vfx": [
+       {
+        "name": "bash",
+        "pal": "frost"
+       },
+       {
+        "name": "slam",
+        "pal": "frost"
+       }
+      ],
       "el": "frost",
       "st": {
        "frost": 30
@@ -56488,7 +59215,7 @@
       "dist": 20,
       "len": 360,
       "w": 20,
-      "vfx": "chain",
+      "vfx": "chainsnap",
       "st": {
        "eat": 20
       },
@@ -56510,7 +59237,10 @@
        "r": 120,
        "half": 0.6,
        "lunge": 120,
-       "vfx": "slam",
+       "vfx": [
+        "bash",
+        "slam"
+       ],
        "act": 0.13,
        "track": 4.5,
        "swing": [
@@ -56550,6 +59280,11 @@
       "down": false,
       "col": "#ff9a5a",
       "el": "fire",
+      "vfx": {
+       "name": "kick",
+       "pal": "fire",
+       "dust": "ash"
+      },
       "trail": {
        "r": 30,
        "dmg": 5,
@@ -56611,7 +59346,7 @@
       "half": 1.4,
       "lunge": 60,
       "low": true,
-      "vfx": "sweep",
+      "vfx": "tail",
       "act": 0.13,
       "track": 4.5,
       "swing": [
