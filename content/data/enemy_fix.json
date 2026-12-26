@@ -11851,8 +11851,13 @@
   }
  },
  "halkyon": {
+  "atk": {
+   "away": {
+    "w": 0.6
+   }
+  },
   "def": {
-   "dmgK": 1.034,
+   "dmgK": 1.22,
    "hp": 4170,
    "stage": {
     "tele": 1.3,
@@ -12002,7 +12007,7 @@
     "min": 0,
     "max": 700,
     "w": 1.8,
-    "rec": 1.23,
+    "rec": 1.48,
     "steps": [
      {
       "kind": "rain",
@@ -12227,7 +12232,7 @@
     "min": 0,
     "max": 700,
     "w": 1.6,
-    "rec": 1.19,
+    "rec": 1.43,
     "steps": [
      {
       "kind": "shards",
@@ -12405,7 +12410,7 @@
     "min": 150,
     "max": 800,
     "w": 2.5,
-    "rec": 1.09,
+    "rec": 1.31,
     "steps": [
      {
       "kind": "shards",
@@ -12460,7 +12465,7 @@
     "max": 800,
     "w": 2.5,
     "cd": 4,
-    "rec": 0.99,
+    "rec": 1.19,
     "steps": [
      {
       "kind": "shards",
@@ -12514,7 +12519,7 @@
     "max": 500,
     "w": 2,
     "cd": 8,
-    "rec": 1.06,
+    "rec": 1.27,
     "steps": [
      {
       "kind": "aura",
@@ -12551,7 +12556,7 @@
     "max": 900,
     "w": 2.5,
     "cd": 7,
-    "rec": 1.19,
+    "rec": 1.43,
     "steps": [
      {
       "kind": "rain",
@@ -12595,7 +12600,7 @@
     "max": 600,
     "w": 2,
     "cd": 6,
-    "rec": 0.97,
+    "rec": 1.16,
     "steps": [
      {
       "kind": "orbit",
@@ -12638,7 +12643,7 @@
     "max": 900,
     "w": 2,
     "cd": 8,
-    "rec": 1.29,
+    "rec": 1.55,
     "steps": [
      {
       "kind": "beam",
@@ -12663,7 +12668,7 @@
     "max": 900,
     "w": 1.2,
     "cd": 14,
-    "rec": 1.51,
+    "rec": 1.81,
     "steps": [
      {
       "kind": "aura",
@@ -12709,6 +12714,97 @@
       "behind": false
      }
     ]
+   },
+   {
+    "id": "starwalk",
+    "min": 0,
+    "max": 255,
+    "w": 3.0,
+    "rec": 1.05,
+    "steps": [
+     {
+      "kind": "rain",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.2,
+      "dmg": 18,
+      "n": 1,
+      "r": 84,
+      "spread": 0,
+      "fx": "#c8d8ff",
+      "el": "star",
+      "down": false
+     },
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.3,
+      "act": 0.25,
+      "dist": 95,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.65,
+      "act": 0.13,
+      "dmg": 26,
+      "r": 150,
+      "half": 1.2,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 200,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "el": "star",
+      "vfx": {
+       "name": "arc",
+       "pal": "star"
+      }
+     }
+    ],
+    "cd": 3
+   },
+   {
+    "id": "descent",
+    "min": 280,
+    "max": 900,
+    "w": 2.4,
+    "rec": 1.44,
+    "steps": [
+     {
+      "kind": "leap",
+      "color": "red",
+      "tele": 1.0,
+      "act": 0.12,
+      "dmg": 34,
+      "r": 125,
+      "maxDist": 620,
+      "h": 200,
+      "down": true,
+      "el": "star",
+      "vfx": {
+       "name": "land",
+       "pal": "star"
+      }
+     },
+     {
+      "kind": "nova",
+      "color": "red",
+      "tele": 0.45,
+      "dmg": 16,
+      "max": 250,
+      "waves": 1,
+      "gap": 0.55,
+      "speed": 280,
+      "el": "star",
+      "act": 0.1
+     }
+    ],
+    "cd": 5
    }
   ],
   "remove": [
@@ -16457,7 +16553,7 @@
     "max": 520,
     "w": 3.0,
     "cd": 7,
-    "rec": 1.5,
+    "rec": 1.8,
     "steps": [
      {
       "kind": "grab",
@@ -16680,7 +16776,7 @@
     "min": 0,
     "max": 380,
     "w": 1.6,
-    "rec": 1.4,
+    "rec": 1.68,
     "steps": [
      {
       "kind": "thrust",
@@ -16737,7 +16833,7 @@
     "max": 700,
     "w": 2.5,
     "cd": 5,
-    "rec": 1,
+    "rec": 1.2,
     "steps": [
      {
       "kind": "beam",
@@ -16778,7 +16874,7 @@
     "min": 0,
     "max": 300,
     "w": 2,
-    "rec": 1.25,
+    "rec": 1.5,
     "steps": [
      {
       "kind": "grab",
@@ -16839,7 +16935,7 @@
     "max": 900,
     "w": 2.5,
     "cd": 6,
-    "rec": 1.15,
+    "rec": 1.38,
     "steps": [
      {
       "kind": "line",
@@ -16884,7 +16980,7 @@
     "max": 400,
     "w": 1.5,
     "cd": 10,
-    "rec": 1.25,
+    "rec": 1.5,
     "steps": [
      {
       "kind": "aura",
@@ -16915,10 +17011,29 @@
       "track": 3.5
      }
     ]
+   },
+   {
+    "id": "cells",
+    "min": 0,
+    "max": 900,
+    "w": 1.2,
+    "cd": 16,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "summon",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.4,
+      "what": "chain_wraith",
+      "n": 2,
+      "max": 3
+     }
+    ]
    }
   ],
   "def": {
-   "dmgK": 1.131,
+   "dmgK": 1.255,
    "stage": {
     "tele": 1.3,
     "act": 0.6,
@@ -31550,7 +31665,34 @@
   "atk": {
    "away": {
     "rec": 0.65,
-    "w": 1
+    "w": 1.8,
+    "seq": {
+     "dropin": [
+      {
+       "kind": "leap",
+       "color": "red",
+       "tele": 0.95,
+       "act": 0.12,
+       "dmg": 30,
+       "r": 100,
+       "maxDist": 480,
+       "h": 220,
+       "down": true,
+       "vfx": {
+        "name": "land",
+        "dust": "earth"
+       }
+      }
+     ]
+    },
+    "br": [
+     {
+      "on": "any",
+      "p": 0.9,
+      "to": "dropin",
+      "rec": 1.0
+     }
+    ]
    },
    "wirecut": {
     "s": {
@@ -31736,7 +31878,7 @@
     "min": 0,
     "max": 330,
     "w": 1.5,
-    "rec": 1.1,
+    "rec": 1.32,
     "steps": [
      {
       "kind": "line",
@@ -31763,7 +31905,7 @@
     "min": 0,
     "max": 330,
     "w": 1.6,
-    "rec": 1.3,
+    "rec": 1.56,
     "steps": [
      {
       "kind": "rain",
@@ -31827,7 +31969,7 @@
     "min": 80,
     "max": 600,
     "w": 3,
-    "rec": 1.1,
+    "rec": 1.32,
     "id": "threads",
     "steps": [
      {
@@ -31868,7 +32010,7 @@
     "min": 80,
     "max": 400,
     "w": 2,
-    "rec": 1.05,
+    "rec": 1.26,
     "id": "pull",
     "cd": 6,
     "steps": [
@@ -31890,7 +32032,7 @@
     "min": 0,
     "max": 600,
     "w": 2,
-    "rec": 1.05,
+    "rec": 1.26,
     "id": "web",
     "p2": true,
     "cd": 7,
@@ -31927,10 +32069,29 @@
       "vfx": "spike"
      }
     ]
+   },
+   {
+    "min": 0,
+    "max": 900,
+    "w": 1.5,
+    "rec": 1.32,
+    "id": "dolls",
+    "cd": 14,
+    "steps": [
+     {
+      "kind": "summon",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.4,
+      "what": "royal_puppet",
+      "n": 2,
+      "max": 3
+     }
+    ]
    }
   ],
   "def": {
-   "dmgK": 1.254,
+   "dmgK": 1.442,
    "stage": {
     "tele": 1.3,
     "act": 0.6,
@@ -32919,10 +33080,8 @@
  "exiled_magus": {
   "atk": {
    "away": {
-    "rec": 0.65
-   },
-   "copies": {
-    "rec": 0.65
+    "rec": 0.65,
+    "w": 0.6
    },
    "rap": {
     "s": {
@@ -32933,7 +33092,7 @@
    }
   },
   "def": {
-   "dmgK": 1.283,
+   "dmgK": 1.45,
    "stage": {
     "tele": 1.3,
     "act": 0.6,
@@ -33098,7 +33257,7 @@
     "min": 0,
     "max": 600,
     "w": 1.5,
-    "rec": 1.1,
+    "rec": 1.32,
     "steps": [
      {
       "kind": "rain",
@@ -33195,7 +33354,7 @@
     "min": 0,
     "max": 800,
     "w": 1.6,
-    "rec": 1.35,
+    "rec": 1.62,
     "steps": [
      {
       "kind": "shards",
@@ -33265,7 +33424,7 @@
     "min": 100,
     "max": 800,
     "w": 3,
-    "rec": 1.1,
+    "rec": 1.32,
     "id": "lances",
     "steps": [
      {
@@ -33314,7 +33473,7 @@
     "min": 0,
     "max": 700,
     "w": 2.5,
-    "rec": 1.15,
+    "rec": 1.38,
     "id": "spikes",
     "cd": 4,
     "steps": [
@@ -33389,7 +33548,7 @@
     "min": 0,
     "max": 900,
     "w": 2,
-    "rec": 1.3,
+    "rec": 1.56,
     "id": "comet",
     "p2": true,
     "cd": 7,
@@ -33410,6 +33569,115 @@
        "frost": 50
       },
       "el": "frost"
+     }
+    ]
+   },
+   {
+    "id": "iceroad",
+    "min": 0,
+    "max": 258,
+    "w": 3.0,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.57,
+      "dmg": 20,
+      "n": 6,
+      "rows": 1,
+      "fan": 0.0,
+      "gap": 58,
+      "r": 42,
+      "delay": 0.07,
+      "col": "#bfe8ff",
+      "down": false,
+      "track": 4,
+      "el": "frost",
+      "vfx": "ice"
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.65,
+      "act": 0.2,
+      "dmg": 26,
+      "dist": 250,
+      "len": 90,
+      "w": 20,
+      "track": 3.5,
+      "el": "frost",
+      "st": {
+       "frost": 14
+      },
+      "vfx": {
+       "name": "lance",
+       "pal": "frost"
+      }
+     }
+    ],
+    "cd": 3
+   },
+   {
+    "id": "iceroad2",
+    "min": 280,
+    "max": 760,
+    "w": 2.4,
+    "rec": 1.32,
+    "steps": [
+     {
+      "kind": "line",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.78,
+      "dmg": 20,
+      "n": 9,
+      "rows": 1,
+      "fan": 0.0,
+      "gap": 62,
+      "r": 42,
+      "delay": 0.07,
+      "col": "#bfe8ff",
+      "down": false,
+      "track": 4,
+      "el": "frost",
+      "vfx": "ice"
+     },
+     {
+      "kind": "charge",
+      "color": "orange",
+      "tele": 0.75,
+      "act": 0.6,
+      "dmg": 28,
+      "speed": 660,
+      "w": 0,
+      "turn": 0,
+      "col": "#bfe8ff",
+      "down": false,
+      "low": false,
+      "el": "frost"
+     }
+    ],
+    "cd": 5
+   },
+   {
+    "min": 0,
+    "max": 900,
+    "w": 1.2,
+    "rec": 0.78,
+    "id": "copies",
+    "p2": true,
+    "cd": 14,
+    "steps": [
+     {
+      "kind": "summon",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.4,
+      "what": "fr_phantom",
+      "n": 3,
+      "max": 3
      }
     ]
    }
@@ -33925,7 +34193,33 @@
  "storm_wraith": {
   "atk": {
    "drift": {
-    "rec": 0.65
+    "rec": 0.65,
+    "seq": {
+     "gather": [
+      {
+       "kind": "charge",
+       "color": "orange",
+       "tele": 0.8,
+       "act": 0.5,
+       "dmg": 26,
+       "speed": 640,
+       "w": 0,
+       "turn": 0,
+       "col": "#d8ecff",
+       "down": false,
+       "low": false,
+       "el": "frost"
+      }
+     ]
+    },
+    "br": [
+     {
+      "on": "any",
+      "p": 0.85,
+      "to": "gather",
+      "rec": 1.0
+     }
+    ]
    }
   },
   "def": {
@@ -35750,13 +36044,14 @@
    "kick": {
     "s": {
      "1": {
-      "dist": 130
+      "dist": 95,
+      "behind": true
      }
     }
    }
   },
   "def": {
-   "dmgK": 1.058,
+   "dmgK": 1.196,
    "hp": 5530,
    "stage": {
     "tele": 1.3,
@@ -35777,7 +36072,7 @@
     "min": 120,
     "max": 700,
     "w": 2,
-    "rec": 0.94,
+    "rec": 1.13,
     "steps": [
      {
       "kind": "shards",
@@ -35958,7 +36253,7 @@
     "min": 150,
     "max": 800,
     "w": 0.8,
-    "rec": 1.1,
+    "rec": 1.32,
     "steps": [
      {
       "kind": "shards",
@@ -36022,7 +36317,7 @@
     "min": 120,
     "max": 900,
     "w": 3,
-    "rec": 0.9,
+    "rec": 1.08,
     "id": "shot",
     "steps": [
      {
@@ -36085,7 +36380,7 @@
     "min": 0,
     "max": 900,
     "w": 2,
-    "rec": 1.2,
+    "rec": 1.44,
     "id": "volley",
     "p2": true,
     "cd": 7,
@@ -36114,7 +36409,7 @@
     "min": 0,
     "max": 520,
     "w": 3.4,
-    "rec": 0.95,
+    "rec": 1.14,
     "steps": [
      {
       "kind": "shards",
@@ -36699,8 +36994,26 @@
   ]
  },
  "veris": {
+  "atk": {
+   "copies": {
+    "w": 1.8,
+    "s": {
+     "1": {
+      "dist": 120,
+      "behind": true
+     }
+    }
+   },
+   "behind": {
+    "s": {
+     "0": {
+      "dist": 115
+     }
+    }
+   }
+  },
   "def": {
-   "dmgK": 1.44,
+   "dmgK": 1.627,
    "stage": {
     "tele": 1.3,
     "act": 0.6,
@@ -37195,6 +37508,11 @@
   ]
  },
  "isolt": {
+  "atk": {
+   "behind": {
+    "max": 280
+   }
+  },
   "def": {
    "dmgK": 1.172,
    "hp": 4640,
@@ -37999,6 +38317,80 @@
       "el": "frost"
      }
     ]
+   },
+   {
+    "id": "icepath",
+    "min": 280,
+    "max": 640,
+    "w": 2.6,
+    "rec": 0.95,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.35,
+      "act": 0.25,
+      "dist": 112,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.7,
+      "act": 0.13,
+      "dmg": 33,
+      "r": 150,
+      "half": 1.1,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 220,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "el": "frost",
+      "st": {
+       "frost": 14
+      },
+      "vfx": {
+       "name": "arc",
+       "pal": "frost"
+      },
+      "br": [
+       {
+        "on": "far",
+        "p": 0.5,
+        "to": "glideon",
+        "d": 170
+       }
+      ]
+     }
+    ],
+    "cd": 3,
+    "seq": {
+     "glideon": [
+      {
+       "kind": "thrust",
+       "color": "orange",
+       "tele": 0.6,
+       "act": 0.2,
+       "dmg": 28,
+       "dist": 320,
+       "len": 120,
+       "w": 22,
+       "track": 3.5,
+       "el": "frost",
+       "st": {
+        "frost": 14
+       },
+       "vfx": {
+        "name": "lance",
+        "pal": "frost"
+       }
+      }
+     ]
+    }
    }
   ],
   "remove": [
@@ -38462,6 +38854,45 @@
       "every": 0.18
      }
     ]
+   },
+   {
+    "id": "herstep",
+    "min": 200,
+    "max": 900,
+    "w": 2.6,
+    "rec": 1.2,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.45,
+      "act": 0.25,
+      "dist": 110,
+      "behind": true
+     },
+     {
+      "kind": "thrust",
+      "color": "orange",
+      "tele": 0.75,
+      "act": 0.2,
+      "dmg": 34,
+      "dist": 90,
+      "len": 120,
+      "w": 22,
+      "track": 3.5,
+      "el": "frost",
+      "st": {
+       "frost": 14
+      },
+      "vfx": {
+       "name": "lance",
+       "pal": "frost"
+      }
+     }
+    ],
+    "ph": 3,
+    "p2": true,
+    "cd": 5
    }
   ],
   "def": {
@@ -41127,7 +41558,14 @@
   "atk": {
    "away": {
     "rec": 0.65,
-    "w": 1
+    "w": 0.4
+   },
+   "veilstep": {
+    "s": {
+     "0": {
+      "dist": 140
+     }
+    }
    }
   },
   "add": [
@@ -41582,10 +42020,83 @@
       "down": false
      }
     ]
+   },
+   {
+    "id": "intheear",
+    "min": 0,
+    "max": 520,
+    "w": 3.0,
+    "rec": 1.0,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.45,
+      "act": 0.25,
+      "dist": 100,
+      "behind": true
+     },
+     {
+      "kind": "melee",
+      "color": "white",
+      "tele": 0.75,
+      "act": 0.13,
+      "dmg": 26,
+      "r": 140,
+      "half": 1.1,
+      "swing": [
+       1.9,
+       -1.7
+      ],
+      "lunge": 160,
+      "down": false,
+      "low": false,
+      "track": 4.5,
+      "st": {
+       "eat": 14
+      },
+      "vfx": {
+       "name": "arc",
+       "pal": "ghostly"
+      },
+      "br": [
+       {
+        "on": "hit",
+        "p": 0.4,
+        "to": "lastword"
+       },
+       {
+        "on": "far",
+        "p": 0.8,
+        "to": "lastword",
+        "d": 150
+       }
+      ]
+     }
+    ],
+    "cd": 3,
+    "seq": {
+     "lastword": [
+      {
+       "kind": "nova",
+       "color": "red",
+       "tele": 0.7,
+       "dmg": 20,
+       "max": 340,
+       "waves": 1,
+       "gap": 0.55,
+       "speed": 320,
+       "st": {
+        "eat": 14
+       },
+       "act": 0.1
+      }
+     ]
+    }
    }
   ],
   "def": {
-   "dmgK": 1.488,
+   "dmgK": 1.726,
    "hp": 6620,
    "stage": {
     "tele": 1.3,
@@ -41594,7 +42105,8 @@
     "r": 300,
     "push": 750,
     "aura": "#c8b8e8"
-   }
+   },
+   "keepDist": 300
   },
   "remove": [
    "ripple"
@@ -41602,7 +42114,7 @@
  },
  "eyeless_mother": {
   "def": {
-   "dmgK": 1.516,
+   "dmgK": 1.713,
    "stage": {
     "tele": 1.3,
     "act": 0.6,
@@ -41666,7 +42178,7 @@
     "min": 0,
     "max": 560,
     "w": 1.9,
-    "rec": 1.14,
+    "rec": 1.37,
     "steps": [
      {
       "kind": "wait",
@@ -41844,7 +42356,7 @@
     "min": 0,
     "max": 620,
     "w": 1.6,
-    "rec": 1.19,
+    "rec": 1.43,
     "steps": [
      {
       "kind": "blink",
@@ -42013,7 +42525,7 @@
     "min": 200,
     "max": 900,
     "w": 2,
-    "rec": 0.8,
+    "rec": 0.96,
     "id": "drop",
     "cd": 4,
     "steps": [
@@ -42042,7 +42554,7 @@
     "min": 100,
     "max": 600,
     "w": 2,
-    "rec": 0.92,
+    "rec": 1.1,
     "id": "web",
     "cd": 5,
     "steps": [
@@ -42058,6 +42570,26 @@
       "col": "#d0d0e0",
       "spread": 240,
       "track": 4
+     }
+    ]
+   },
+   {
+    "min": 0,
+    "max": 900,
+    "w": 1.5,
+    "rec": 0.96,
+    "id": "brood",
+    "p2": true,
+    "cd": 14,
+    "steps": [
+     {
+      "kind": "summon",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.4,
+      "what": "nt_spider",
+      "n": 3,
+      "max": 4
      }
     ]
    }
@@ -42141,16 +42673,130 @@
     }
    },
    "snuff": {
-    "rec": 0.65
+    "rec": 0.65,
+    "seq": {
+     "darkstep": [
+      {
+       "kind": "blink",
+       "color": "white",
+       "tele": 0.3,
+       "act": 0.25,
+       "dist": 105,
+       "behind": true
+      },
+      {
+       "kind": "thrust",
+       "color": "orange",
+       "tele": 0.65,
+       "act": 0.2,
+       "dmg": 36,
+       "dist": 220,
+       "len": 105,
+       "w": 24,
+       "track": 3.5,
+       "st": {
+        "eat": 18
+       },
+       "vfx": {
+        "name": "lance",
+        "pal": "shadow"
+       }
+      }
+     ]
+    },
+    "br": [
+     {
+      "on": "any",
+      "p": 0.85,
+      "to": "darkstep",
+      "rec": 1.0
+     }
+    ]
    },
    "mend": {
     "rec": 0.65
    },
    "snuff2": {
-    "rec": 0.65
+    "rec": 0.65,
+    "seq": {
+     "darkstep": [
+      {
+       "kind": "blink",
+       "color": "white",
+       "tele": 0.3,
+       "act": 0.25,
+       "dist": 105,
+       "behind": true
+      },
+      {
+       "kind": "thrust",
+       "color": "orange",
+       "tele": 0.65,
+       "act": 0.2,
+       "dmg": 36,
+       "dist": 220,
+       "len": 105,
+       "w": 24,
+       "track": 3.5,
+       "st": {
+        "eat": 18
+       },
+       "vfx": {
+        "name": "lance",
+        "pal": "shadow"
+       }
+      }
+     ]
+    },
+    "br": [
+     {
+      "on": "any",
+      "p": 0.85,
+      "to": "darkstep",
+      "rec": 1.0
+     }
+    ]
    },
    "out": {
-    "rec": 0.65
+    "rec": 0.65,
+    "seq": {
+     "darkstep": [
+      {
+       "kind": "blink",
+       "color": "white",
+       "tele": 0.3,
+       "act": 0.25,
+       "dist": 105,
+       "behind": true
+      },
+      {
+       "kind": "thrust",
+       "color": "orange",
+       "tele": 0.65,
+       "act": 0.2,
+       "dmg": 36,
+       "dist": 220,
+       "len": 105,
+       "w": 24,
+       "track": 3.5,
+       "st": {
+        "eat": 18
+       },
+       "vfx": {
+        "name": "lance",
+        "pal": "shadow"
+       }
+      }
+     ]
+    },
+    "br": [
+     {
+      "on": "any",
+      "p": 0.85,
+      "to": "darkstep",
+      "rec": 1.0
+     }
+    ]
    },
    "veil2": {
     "seq": {
@@ -42223,7 +42869,7 @@
    }
   },
   "def": {
-   "dmgK": 0.925,
+   "dmgK": 1.008,
    "hp": 7910,
    "stage": {
     "tele": 1.3,
@@ -43125,7 +43771,7 @@
  },
  "austern": {
   "def": {
-   "dmgK": 0.969,
+   "dmgK": 1.095,
    "hp": 9130,
    "stage": {
     "tele": 1.3,
@@ -43435,7 +44081,7 @@
     "min": 170,
     "max": 520,
     "w": 1.6,
-    "rec": 1.09,
+    "rec": 1.31,
     "steps": [
      {
       "kind": "grab",
@@ -43772,7 +44418,7 @@
     "min": 100,
     "max": 900,
     "w": 2,
-    "rec": 1.17,
+    "rec": 1.4,
     "id": "royal",
     "cd": 4,
     "steps": [
@@ -43799,7 +44445,7 @@
     "min": 220,
     "max": 700,
     "w": 2,
-    "rec": 1.31,
+    "rec": 1.57,
     "id": "leap",
     "steps": [
      {
@@ -43831,7 +44477,7 @@
     "min": 0,
     "max": 400,
     "w": 2,
-    "rec": 0.9,
+    "rec": 1.08,
     "id": "thrust",
     "steps": [
      {
@@ -43877,7 +44523,7 @@
     "min": 0,
     "max": 900,
     "w": 2.5,
-    "rec": 1.23,
+    "rec": 1.48,
     "id": "ropes",
     "ph": 2,
     "cd": 6,
@@ -43903,7 +44549,7 @@
     "min": 0,
     "max": 900,
     "w": 2,
-    "rec": 1.36,
+    "rec": 1.63,
     "id": "second",
     "ph": 2,
     "cd": 8,
@@ -43942,7 +44588,7 @@
     "min": 0,
     "max": 900,
     "w": 3,
-    "rec": 1.46,
+    "rec": 1.75,
     "id": "fall",
     "ph": 3,
     "cd": 6,
@@ -43971,7 +44617,7 @@
     "min": 0,
     "max": 400,
     "w": 2.5,
-    "rec": 1.31,
+    "rec": 1.57,
     "id": "unbind",
     "ph": 3,
     "steps": [
@@ -44047,7 +44693,7 @@
     "min": 0,
     "max": 900,
     "w": 1.5,
-    "rec": 1.49,
+    "rec": 1.79,
     "id": "crown",
     "ph": 3,
     "cd": 12,
@@ -44074,6 +44720,26 @@
       "max": 900,
       "speed": 300,
       "el": "star"
+     }
+    ]
+   },
+   {
+    "min": 0,
+    "max": 900,
+    "w": 1,
+    "rec": 0.96,
+    "id": "guards",
+    "ph": 2,
+    "cd": 24,
+    "steps": [
+     {
+      "kind": "summon",
+      "color": "red",
+      "tele": 0.9,
+      "act": 0.4,
+      "what": "rite_binder",
+      "n": 2,
+      "max": 2
      }
     ]
    }
@@ -44171,16 +44837,10 @@
       }
      ]
     }
-   },
-   "roll": {
-    "rec": 0.65
-   },
-   "flask": {
-    "rec": 0.65
    }
   },
   "def": {
-   "dmgK": 1.591,
+   "dmgK": 1.655,
    "hp": 7780,
    "stage": {
     "tele": 1.3,
@@ -44316,7 +44976,7 @@
     "min": 0,
     "max": 320,
     "w": 1.7,
-    "rec": 1.15,
+    "rec": 1.32,
     "steps": [
      {
       "kind": "leap",
@@ -44337,7 +44997,7 @@
     "min": 0,
     "max": 300,
     "w": 1.6,
-    "rec": 1.0,
+    "rec": 1.15,
     "steps": [
      {
       "kind": "blink",
@@ -44508,7 +45168,7 @@
     "min": 200,
     "max": 800,
     "w": 1.5,
-    "rec": 1.15,
+    "rec": 1.32,
     "id": "spell",
     "cd": 5,
     "steps": [
@@ -44552,7 +45212,7 @@
     "min": 0,
     "max": 300,
     "w": 2,
-    "rec": 1.29,
+    "rec": 1.48,
     "id": "ember",
     "p2": true,
     "cd": 6,
@@ -44593,7 +45253,7 @@
     "min": 0,
     "max": 900,
     "w": 1.5,
-    "rec": 1.49,
+    "rec": 1.71,
     "id": "last",
     "p2": true,
     "cd": 10,
@@ -44635,12 +45295,80 @@
       "down": false
      }
     ]
+   },
+   {
+    "min": 0,
+    "max": 400,
+    "w": 2,
+    "rec": 0.75,
+    "id": "roll",
+    "cd": 2,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.15,
+      "act": 0.25,
+      "dist": 220,
+      "behind": false
+     }
+    ],
+    "seq": {
+     "rerush": [
+      {
+       "kind": "thrust",
+       "color": "orange",
+       "tele": 0.75,
+       "act": 0.2,
+       "dmg": 34,
+       "dist": 210,
+       "len": 80,
+       "w": 18,
+       "track": 3.5,
+       "vfx": "lance"
+      }
+     ]
+    },
+    "br": [
+     {
+      "on": "any",
+      "p": 0.8,
+      "to": "rerush",
+      "rec": 1.0
+     }
+    ]
+   },
+   {
+    "min": 0,
+    "max": 900,
+    "w": 1,
+    "rec": 0.75,
+    "id": "flask",
+    "cd": 20,
+    "steps": [
+     {
+      "kind": "blink",
+      "color": "white",
+      "tele": 0.15,
+      "act": 0.25,
+      "dist": 300,
+      "behind": false
+     },
+     {
+      "kind": "mend",
+      "color": "white",
+      "tele": 0.3,
+      "act": 1.2,
+      "amt": 0.1,
+      "col": "#ffd890"
+     }
+    ]
    }
   ]
  },
  "lost_shard": {
   "def": {
-   "dmgK": 1.782,
+   "dmgK": 1.942,
    "hp": 12270,
    "stage": {
     "tele": 1.3,
@@ -44770,7 +45498,7 @@
     "min": 0,
     "max": 300,
     "w": 1.3,
-    "rec": 1.46,
+    "rec": 1.68,
     "steps": [
      {
       "kind": "grab",
@@ -44793,7 +45521,7 @@
     "min": 0,
     "max": 420,
     "w": 1.7,
-    "rec": 1.57,
+    "rec": 1.81,
     "steps": [
      {
       "kind": "thrust",
@@ -44917,7 +45645,7 @@
     "min": 0,
     "max": 700,
     "w": 1.7,
-    "rec": 1.93,
+    "rec": 2.22,
     "steps": [
      {
       "kind": "leap",
@@ -45155,7 +45883,7 @@
     "min": 100,
     "max": 900,
     "w": 2.5,
-    "rec": 1.21,
+    "rec": 1.39,
     "id": "rays",
     "cd": 4,
     "steps": [
@@ -45179,7 +45907,7 @@
     "min": 0,
     "max": 900,
     "w": 2,
-    "rec": 1.21,
+    "rec": 1.39,
     "id": "stars",
     "cd": 5,
     "steps": [
@@ -45221,7 +45949,7 @@
     "min": 0,
     "max": 900,
     "w": 2,
-    "rec": 1.17,
+    "rec": 1.35,
     "id": "frost",
     "ph": 2,
     "cd": 6,
@@ -45275,7 +46003,7 @@
     "min": 0,
     "max": 900,
     "w": 2,
-    "rec": 1.32,
+    "rec": 1.52,
     "id": "tide",
     "ph": 2,
     "cd": 7,
@@ -45297,7 +46025,7 @@
     "min": 0,
     "max": 900,
     "w": 2,
-    "rec": 1.17,
+    "rec": 1.35,
     "id": "shadow",
     "ph": 2,
     "cd": 7,
@@ -45349,7 +46077,7 @@
     "min": 0,
     "max": 900,
     "w": 2,
-    "rec": 1.32,
+    "rec": 1.52,
     "id": "crown",
     "ph": 2,
     "cd": 8,
@@ -45400,7 +46128,7 @@
     "min": 0,
     "max": 900,
     "w": 3,
-    "rec": 1.42,
+    "rec": 1.63,
     "id": "pyre",
     "ph": 3,
     "cd": 6,
@@ -45430,7 +46158,7 @@
     "min": 0,
     "max": 520,
     "w": 2.5,
-    "rec": 1.32,
+    "rec": 1.52,
     "id": "breath",
     "ph": 3,
     "cd": 5,
@@ -45458,7 +46186,7 @@
     "min": 0,
     "max": 900,
     "w": 1.5,
-    "rec": 1.75,
+    "rec": 2.01,
     "id": "end",
     "ph": 3,
     "cd": 12,
@@ -45494,7 +46222,7 @@
     "max": 560,
     "w": 1.6,
     "cd": 7,
-    "rec": 1.11,
+    "rec": 1.28,
     "steps": [
      {
       "kind": "charge",
@@ -45534,7 +46262,7 @@
     "min": 0,
     "max": 500,
     "w": 1.5,
-    "rec": 0.72,
+    "rec": 0.83,
     "id": "blink",
     "cd": 3,
     "steps": [
@@ -45545,6 +46273,37 @@
       "act": 0.25,
       "dist": 320,
       "behind": true
+     }
+    ],
+    "seq": {
+     "hersteel": [
+      {
+       "kind": "thrust",
+       "color": "orange",
+       "tele": 0.75,
+       "act": 0.2,
+       "dmg": 26,
+       "dist": 320,
+       "len": 130,
+       "w": 22,
+       "track": 3.5,
+       "el": "frost",
+       "st": {
+        "frost": 14
+       },
+       "vfx": {
+        "name": "lance",
+        "pal": "frost"
+       }
+      }
+     ]
+    },
+    "br": [
+     {
+      "on": "any",
+      "p": 0.85,
+      "to": "hersteel",
+      "rec": 1.1
      }
     ]
    }
@@ -46671,11 +47430,42 @@
     "rec": 1.06
    },
    "away": {
-    "rec": 0.65
+    "rec": 0.65,
+    "w": 2.0,
+    "max": 220,
+    "seq": {
+     "brand": [
+      {
+       "kind": "charge",
+       "color": "orange",
+       "tele": 0.8,
+       "act": 0.42,
+       "dmg": 26,
+       "speed": 620,
+       "w": 0,
+       "turn": 0,
+       "col": "#ff8a4a",
+       "down": false,
+       "low": false,
+       "el": "fire",
+       "st": {
+        "mad": 12
+       }
+      }
+     ]
+    },
+    "br": [
+     {
+      "on": "any",
+      "p": 0.9,
+      "to": "brand",
+      "rec": 1.0
+     }
+    ]
    }
   },
   "def": {
-   "dmgK": 0.937,
+   "dmgK": 1.031,
    "hp": 5080,
    "stage": {
     "tele": 1.3,
